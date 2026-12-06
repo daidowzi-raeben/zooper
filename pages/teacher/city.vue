@@ -1,9 +1,10 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
 import { apiPost } from '@/common/api'
 
 const router = useRouter()
+const route = useRoute()
 const toast = useToast()
 
 // Auth & Data
@@ -18,6 +19,7 @@ const showHud = ref(true)
 const isFullscreen = ref(false)
 
 // Modals
+const isBuildingModalOpen = ref(false)
 const selectedBuilding = ref(null)
 const isScanModalOpen = ref(false)
 const scanQrCode = ref('')
@@ -288,10 +290,15 @@ const openBuildingModal = (lm) => {
     realStage: p ? Number(p.current_stage) : 0,
     contributors: realContribs
   }
+  isBuildingModalOpen.value = true
 }
 
 const fetchCityState = async () => {
-  const tCode = sessionStorage.getItem('t_idnt_code')
+  const queryCode = typeof route.query.idnt_code === 'string' ? route.query.idnt_code : ''
+  if (queryCode && !sessionStorage.getItem('t_idnt_code')) {
+    sessionStorage.setItem('t_idnt_code', queryCode)
+  }
+  const tCode = sessionStorage.getItem('t_idnt_code') || queryCode
   if (!tCode) {
     authError.value = '선생님 로그인 토큰이 필요합니다. 교사 페이지에서 로그인 후 접속해 주세요.'
     isLoading.value = false
@@ -612,14 +619,14 @@ onUnmounted(() => {
     </div>
 
     <!-- 건물 상세 & 공동 건축가 명패 모달 -->
-    <UModal v-model="selectedBuilding">
+    <UModal v-model="isBuildingModalOpen">
       <div v-if="selectedBuilding" class="p-6 space-y-4">
         <div class="flex items-center justify-between">
           <div>
             <UBadge color="amber" variant="soft" :label="`${selectedBuilding.currentStage} / ${selectedBuilding.maxStage} 단계`" />
             <h3 class="text-xl font-black text-gray-800 mt-1">{{ selectedBuilding.name }}</h3>
           </div>
-          <UButton icon="i-heroicons-x-mark" color="gray" variant="ghost" @click="selectedBuilding = null" />
+          <UButton icon="i-heroicons-x-mark" color="gray" variant="ghost" @click="isBuildingModalOpen = false" />
         </div>
 
         <div class="bg-gray-50 rounded-2xl p-4 space-y-2">

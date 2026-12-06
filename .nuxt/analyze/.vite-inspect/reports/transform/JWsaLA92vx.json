@@ -4,8 +4,8 @@
     {
       "name": "commonjs",
       "result": "var xlsx_full_min = {exports: {}}; export {xlsx_full_min as __module}",
-      "start": 1796561191604,
-      "end": 1796561191605
+      "start": 1796561839499,
+      "end": 1796561839499
     }
   ]
 }

@@ -801,6 +801,10 @@ const printStudentQR = () => {
   window.open('/teacher/print?idnt_code=' + sessionStorage.getItem('t_idnt_code'))
 }
 
+const openClassCity = () => {
+  window.open('/teacher/city?idnt_code=' + sessionStorage.getItem('t_idnt_code'), '_blank')
+}
+
 const onClickLogin = () => {
 
   window.open('/teacher/login?id=' + selectedStudent.value)
@@ -1093,7 +1097,7 @@ const onSelectSchool = (school) => {
         <UButton v-if="teacherInfo?.mb_email === 'admin@korea.kr'" label="아바타 아이템 관리" icon="i-heroicons-sparkles"
           color="amber" to="/teacher/avatar" class="rounded-xl px-5 py-2 shadow-md shadow-amber-100 font-bold" />
         <UButton v-if="teacherInfo?.mb_email === 'admin@korea.kr'" label="우리반 도시 (1920×1080)" icon="i-heroicons-building-office-2"
-          color="emerald" to="/teacher/city" class="rounded-xl px-5 py-2 shadow-md shadow-emerald-100 font-bold" />
+          color="emerald" @click="openClassCity" class="rounded-xl px-5 py-2 shadow-md shadow-emerald-100 font-bold" />
       </div>
 
       <!-- 📊 핵심 대시보드 카드 -->

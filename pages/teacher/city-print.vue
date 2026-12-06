@@ -1,9 +1,13 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
-import { apiPost } from '@/common/api'
+import { apiPost, hostUrl } from '@/common/api'
 
 const route = useRoute()
+const resolveImg = (url) => {
+  if (!url) return ''
+  return url.startsWith('http') || url.startsWith('/') ? url : `${hostUrl}${url}`
+}
 const cards = ref([])
 const isLoading = ref(true)
 const authError = ref('')
@@ -115,11 +119,17 @@ const handleClose = () => window.close()
             </span>
           </div>
 
-          <!-- 타이틀 & 심볼 -->
-          <div class="bg-white/90 rounded-xl border-2 border-white/80 shadow-inner h-28 flex flex-col items-center justify-center p-2 my-1 text-center relative">
-            <div class="text-3xl mb-1">{{ catEmoji(card.category) }}</div>
-            <p class="text-[11px] font-black leading-tight line-clamp-2">{{ card.card_name }}</p>
-            <span class="absolute bottom-1 right-1.5 text-[8px] font-black px-1.5 py-0.5 rounded bg-black/70 text-white">
+          <!-- 타이틀 & 블렌더 픽셀 아트워크 -->
+          <div class="bg-white/90 rounded-xl border-2 border-white/80 shadow-inner h-32 flex flex-col items-center justify-between p-1.5 my-1 text-center relative">
+            <img
+              v-if="card.image_url"
+              :src="resolveImg(card.image_url)"
+              :alt="card.card_name"
+              class="pixel-art w-20 h-20 object-contain"
+            />
+            <div v-else class="text-3xl my-auto">{{ catEmoji(card.category) }}</div>
+            <p class="text-[10.5px] font-black leading-tight line-clamp-1 w-full">{{ card.card_name }}</p>
+            <span class="absolute top-1 right-1 text-[8px] font-black px-1.5 py-0.5 rounded bg-black/70 text-white">
               {{ catLabel(card.category) }}
             </span>
           </div>
@@ -153,5 +163,9 @@ const handleClose = () => window.close()
   page-break-inside: avoid;
   -webkit-print-color-adjust: exact !important;
   print-color-adjust: exact !important;
+}
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 </style>

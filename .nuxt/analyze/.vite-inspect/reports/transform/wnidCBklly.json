@@ -4,8 +4,8 @@
     {
       "name": "commonjs",
       "result": "var slugify = {exports: {}}; export {slugify as __module}",
-      "start": 1796561193311,
-      "end": 1796561193311
+      "start": 1796561840979,
+      "end": 1796561840979
     }
   ]
 }

@@ -1595,16 +1595,6 @@ export default {
                                     }
                                   }
                                 },
-                                "title": {
-                                  "name": "title",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -1627,6 +1617,16 @@ export default {
                                 },
                                 "_path": {
                                   "name": "_path",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
+                                "title": {
+                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -3486,16 +3486,6 @@ export default {
                                 }
                               }
                             },
-                            "title": {
-                              "name": "title",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -3518,6 +3508,16 @@ export default {
                             },
                             "_path": {
                               "name": "_path",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
+                            "title": {
+                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -4571,16 +4571,6 @@ export default {
                                     }
                                   }
                                 },
-                                "title": {
-                                  "name": "title",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -4603,6 +4593,16 @@ export default {
                                 },
                                 "_path": {
                                   "name": "_path",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
+                                "title": {
+                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -6391,16 +6391,6 @@ export default {
                                 }
                               }
                             },
-                            "title": {
-                              "name": "title",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -6423,6 +6413,16 @@ export default {
                             },
                             "_path": {
                               "name": "_path",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
+                            "title": {
+                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -70007,8 +70007,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ indicator?: { percent: number; value: number; } | undefined; label?: { percent: number; value: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@608": {
-                                                                                                        "name": "__@SlotSymbol@608",
+                                                                                                      "__@SlotSymbol@613": {
+                                                                                                        "name": "__@SlotSymbol@613",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -71621,8 +71621,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ default?: any[] | undefined; indicator?: { percent: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@608": {
-                                                                                                        "name": "__@SlotSymbol@608",
+                                                                                                      "__@SlotSymbol@613": {
+                                                                                                        "name": "__@SlotSymbol@613",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -119636,16 +119636,6 @@ export default {
                                                                                                                               }
                                                                                                                             }
                                                                                                                           },
-                                                                                                                          "title": {
-                                                                                                                            "name": "title",
-                                                                                                                            "global": false,
-                                                                                                                            "description": "",
-                                                                                                                            "tags": [],
-                                                                                                                            "required": false,
-                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                                                                                                            "declarations": [],
-                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                                                                                                          },
                                                                                                                           "_id": {
                                                                                                                             "name": "_id",
                                                                                                                             "global": false,
@@ -119668,6 +119658,16 @@ export default {
                                                                                                                           },
                                                                                                                           "_path": {
                                                                                                                             "name": "_path",
+                                                                                                                            "global": false,
+                                                                                                                            "description": "",
+                                                                                                                            "tags": [],
+                                                                                                                            "required": false,
+                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                                                                                                            "declarations": [],
+                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                                                                                                          },
+                                                                                                                          "title": {
+                                                                                                                            "name": "title",
                                                                                                                             "global": false,
                                                                                                                             "description": "",
                                                                                                                             "tags": [],

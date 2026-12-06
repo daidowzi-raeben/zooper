@@ -54,7 +54,7 @@ const appConfig0 = defineAppConfig({
 
 const inlineAppConfig = {
   "nuxt": {
-    "buildId": "ec9ae87e-206b-430f-8fc8-e08c881a57ec"
+    "buildId": "419205cb-5827-4187-ac3a-2d5d3c86ffb1"
   },
   "ui": {
     "primary": "green",
@@ -159,7 +159,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1796561148610,
+      "integrity": 1796561790800,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -2729,16 +2729,6 @@ const components = {
                                     }
                                   }
                                 },
-                                "title": {
-                                  "name": "title",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -2761,6 +2751,16 @@ const components = {
                                 },
                                 "_path": {
                                   "name": "_path",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
+                                "title": {
+                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -4620,16 +4620,6 @@ const components = {
                                 }
                               }
                             },
-                            "title": {
-                              "name": "title",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -4652,6 +4642,16 @@ const components = {
                             },
                             "_path": {
                               "name": "_path",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
+                            "title": {
+                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -5705,16 +5705,6 @@ const components = {
                                     }
                                   }
                                 },
-                                "title": {
-                                  "name": "title",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -5737,6 +5727,16 @@ const components = {
                                 },
                                 "_path": {
                                   "name": "_path",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
+                                "title": {
+                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -7525,16 +7525,6 @@ const components = {
                                 }
                               }
                             },
-                            "title": {
-                              "name": "title",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -7557,6 +7547,16 @@ const components = {
                             },
                             "_path": {
                               "name": "_path",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
+                            "title": {
+                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -71141,8 +71141,8 @@ const components = {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ indicator?: { percent: number; value: number; } | undefined; label?: { percent: number; value: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@608": {
-                                                                                                        "name": "__@SlotSymbol@608",
+                                                                                                      "__@SlotSymbol@613": {
+                                                                                                        "name": "__@SlotSymbol@613",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -72755,8 +72755,8 @@ const components = {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ default?: any[] | undefined; indicator?: { percent: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@608": {
-                                                                                                        "name": "__@SlotSymbol@608",
+                                                                                                      "__@SlotSymbol@613": {
+                                                                                                        "name": "__@SlotSymbol@613",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -120770,16 +120770,6 @@ const components = {
                                                                                                                               }
                                                                                                                             }
                                                                                                                           },
-                                                                                                                          "title": {
-                                                                                                                            "name": "title",
-                                                                                                                            "global": false,
-                                                                                                                            "description": "",
-                                                                                                                            "tags": [],
-                                                                                                                            "required": false,
-                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                                                                                                            "declarations": [],
-                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                                                                                                          },
                                                                                                                           "_id": {
                                                                                                                             "name": "_id",
                                                                                                                             "global": false,
@@ -120802,6 +120792,16 @@ const components = {
                                                                                                                           },
                                                                                                                           "_path": {
                                                                                                                             "name": "_path",
+                                                                                                                            "global": false,
+                                                                                                                            "description": "",
+                                                                                                                            "tags": [],
+                                                                                                                            "required": false,
+                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                                                                                                            "declarations": [],
+                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                                                                                                          },
+                                                                                                                          "title": {
+                                                                                                                            "name": "title",
                                                                                                                             "global": false,
                                                                                                                             "description": "",
                                                                                                                             "tags": [],
@@ -218812,7 +218812,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1796561148610.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1796561790800.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
