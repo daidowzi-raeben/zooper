@@ -54,7 +54,7 @@ const appConfig0 = defineAppConfig({
 
 const inlineAppConfig = {
   "nuxt": {
-    "buildId": "6f4b493a-08b2-41cc-a6ce-38b5925094e6"
+    "buildId": "d518a445-7d99-4cca-a8a2-2c098ff33cad"
   },
   "ui": {
     "primary": "green",
@@ -159,7 +159,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1796571059759,
+      "integrity": 1796571649507,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -56452,7 +56452,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -56464,7 +56464,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -56547,7 +56547,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -56559,12 +56559,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>> & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>> & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -57076,7 +57076,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>>, ... 24 more ..., {}>) => unknow...",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>>, ... 24 more ..., {}>) => unknow...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -57088,12 +57088,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>>, ... 24 more ..., {}>) => unknow...",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>>, ... 24 more ..., {}>) => unknow...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>>, ... 24 more ..., {}>): unknown",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }>>, ... 24 more ..., {}>): unknown",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -75376,7 +75376,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -75388,7 +75388,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -75471,7 +75471,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... ...",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... ...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -75483,12 +75483,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... ...",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... ...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -76051,7 +76051,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui...",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -76063,12 +76063,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui...",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -81478,7 +81478,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -81490,7 +81490,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -81573,7 +81573,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -81585,12 +81585,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -82091,7 +82091,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ....",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ....",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -82103,12 +82103,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ....",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ....",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -87561,7 +87561,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -87573,7 +87573,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -87656,7 +87656,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -87668,12 +87668,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -88629,7 +88629,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; }, ... 24 more ..., {...",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; }, ... 24 more ..., {...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -88641,12 +88641,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; }, ... 24 more ..., {...",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; }, ... 24 more ..., {...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -101354,7 +101354,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -101366,7 +101366,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -101449,7 +101449,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -101461,12 +101461,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -102556,7 +102556,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>) =>...",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>) =>...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -102568,12 +102568,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>) =>...",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>) =>...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -127027,7 +127027,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -127039,7 +127039,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -127122,7 +127122,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -127134,12 +127134,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -127451,7 +127451,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -127463,12 +127463,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>): {}",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>): {}",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -131314,7 +131314,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any> | undefined",
+                                                                                              "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any> | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -131326,12 +131326,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any> | undefined",
+                                                                                                "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any> | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "object",
-                                                                                                    "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
+                                                                                                    "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
                                                                                                     "schema": {
                                                                                                       "___isFragment": {
                                                                                                         "name": "___isFragment",
@@ -131414,7 +131414,7 @@ const components = {
                                                                                                         "description": "",
                                                                                                         "tags": [],
                                                                                                         "required": false,
-                                                                                                        "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                        "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                         "declarations": [
                                                                                                           {
                                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -131426,12 +131426,12 @@ const components = {
                                                                                                         ],
                                                                                                         "schema": {
                                                                                                           "kind": "enum",
-                                                                                                          "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                          "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                           "schema": {
                                                                                                             "0": "undefined",
                                                                                                             "1": {
                                                                                                               "kind": "event",
-                                                                                                              "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                              "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...> & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                               "schema": []
                                                                                                             }
                                                                                                           }
@@ -131743,7 +131743,7 @@ const components = {
                                                                                                         "description": "",
                                                                                                         "tags": [],
                                                                                                         "required": false,
-                                                                                                        "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
+                                                                                                        "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
                                                                                                         "declarations": [
                                                                                                           {
                                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -131755,12 +131755,12 @@ const components = {
                                                                                                         ],
                                                                                                         "schema": {
                                                                                                           "kind": "enum",
-                                                                                                          "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
+                                                                                                          "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>) => {}) | u...",
                                                                                                           "schema": {
                                                                                                             "0": "undefined",
                                                                                                             "1": {
                                                                                                               "kind": "event",
-                                                                                                              "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>): {}",
+                                                                                                              "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>> & Readonly<...>, ... 24 more ..., {}>): {}",
                                                                                                               "schema": []
                                                                                                             }
                                                                                                           }
@@ -133632,7 +133632,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "{ code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
+                                                                                              "type": "{ meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -133644,10 +133644,10 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "{ code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
+                                                                                                "type": "{ meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
-                                                                                                  "1": "{ code: string; language: string; filename: string; highlights: number[]; meta: string; }"
+                                                                                                  "1": "{ meta: string; code: string; language: string; filename: string; highlights: number[]; }"
                                                                                                 }
                                                                                               }
                                                                                             },
@@ -136100,7 +136100,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "{ class: string; style: string | Record<string, any>; code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
+                                                                                              "type": "{ class: string; style: string | Record<string, any>; meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -136112,10 +136112,10 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "{ class: string; style: string | Record<string, any>; code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
+                                                                                                "type": "{ class: string; style: string | Record<string, any>; meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
-                                                                                                  "1": "{ class: string; style: string | Record<string, any>; code: string; language: string; filename: string; highlights: number[]; meta: string; }"
+                                                                                                  "1": "{ class: string; style: string | Record<string, any>; meta: string; code: string; language: string; filename: string; highlights: number[]; }"
                                                                                                 }
                                                                                               }
                                                                                             },
@@ -176655,7 +176655,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -176667,7 +176667,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>",
+                                                                                          "type": "DefineComponent<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -176750,7 +176750,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                              "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -176762,12 +176762,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
+                                                                                                "type": "((this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }) => void | ... 2 more ... | Promise<...>) | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
+                                                                                                    "type": "(this: void, props: LooseRequired<Readonly<ExtractPropTypes<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; } & {}>, ctx: { ...; }): void | ... 2 more ... | Promise<...>",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -177491,7 +177491,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; }, ... 24 more .....",
+                                                                                              "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; }, ... 24 more .....",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -177503,12 +177503,12 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; }, ... 24 more .....",
+                                                                                                "type": "((this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; }, ... 24 more .....",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
                                                                                                   "1": {
                                                                                                     "kind": "event",
-                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
+                                                                                                    "type": "(this: CreateComponentPublicInstanceWithMixins<...>, vm: CreateComponentPublicInstanceWithMixins<Readonly<ExtractPropTypes<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }>> & { ...; }, ... 24 more ..., {}>): unknown",
                                                                                                     "schema": []
                                                                                                   }
                                                                                                 }
@@ -197354,7 +197354,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197364,7 +197364,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{ src: { type: (StringConstructor | BooleanConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<{ src: { type: (BooleanConstructor | StringConstructor)[]; default: null; }; alt: { type: StringConstructor; default: null; }; ... 8 more ...; ui: { ...; }; }, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyUAvatarGroup": {
                                                                                         "name": "LazyUAvatarGroup",
@@ -197588,7 +197588,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197598,7 +197598,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | ObjectConstructor | NumberConstructor)[]; default: null; }; ... 11 more ...; ui: { ...; }; }, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyUForm": {
                                                                                         "name": "LazyUForm",
@@ -197660,7 +197660,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197670,7 +197670,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (StringConstructor | BooleanConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<{ id: { type: StringConstructor; default: () => null; }; value: { type: (BooleanConstructor | StringConstructor | NumberConstructor)[]; default: null; }; ... 9 more ...; ui: { ...; }; }, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyURadioGroup": {
                                                                                         "name": "LazyURadioGroup",
@@ -197732,7 +197732,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197742,7 +197742,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: string; }; ... 32 more ...; uiMenu: { ...; }; }, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyUTextarea": {
                                                                                         "name": "LazyUTextarea",
@@ -197894,7 +197894,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197904,7 +197904,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | ArrayConstructor | NumberConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<{ modelValue: { type: (StringConstructor | ObjectConstructor | NumberConstructor | ArrayConstructor)[]; default: null; }; ... 19 more ...; ui: { ...; }; }, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyUCommandPaletteGroup": {
                                                                                         "name": "LazyUCommandPaletteGroup",
@@ -198218,7 +198218,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -198228,7 +198228,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (StringConstructor | BooleanConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<ExtractPropTypes<{ use: { type: FunctionConstructor; default: undefined; }; unwrap: { type: (BooleanConstructor | StringConstructor)[]; default: boolean; }; }>, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyDocumentDrivenEmpty": {
                                                                                         "name": "LazyDocumentDrivenEmpty",
@@ -198920,7 +198920,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>",
+                                                                                        "type": "DefineComponent<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -198930,7 +198930,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{ placeholder: { type: (StringConstructor | BooleanConstructor | ArrayConstructor | NumberConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>"
+                                                                                        "schema": "DefineComponent<{ placeholder: { type: (BooleanConstructor | StringConstructor | NumberConstructor | ArrayConstructor)[]; default: undefined; }; ... 21 more ...; nonce: { ...; }; }, ... 18 more ..., any>"
                                                                                       },
                                                                                       "LazyNuxtPicture": {
                                                                                         "name": "LazyNuxtPicture",
@@ -202536,24 +202536,6 @@ const components = {
                                                       ],
                                                       "schema": "string"
                                                     },
-                                                    "meta": {
-                                                      "name": "meta",
-                                                      "global": false,
-                                                      "description": "Merged `meta` properties from all the matched route records.",
-                                                      "tags": [],
-                                                      "required": true,
-                                                      "type": "RouteMeta",
-                                                      "declarations": [
-                                                        {
-                                                          "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
-                                                          "range": [
-                                                            7830,
-                                                            7846
-                                                          ]
-                                                        }
-                                                      ],
-                                                      "schema": "RouteMeta"
-                                                    },
                                                     "name": {
                                                       "name": "name",
                                                       "global": false,
@@ -202598,6 +202580,24 @@ const components = {
                                                         }
                                                       ],
                                                       "schema": "RouteParams"
+                                                    },
+                                                    "meta": {
+                                                      "name": "meta",
+                                                      "global": false,
+                                                      "description": "Merged `meta` properties from all the matched route records.",
+                                                      "tags": [],
+                                                      "required": true,
+                                                      "type": "RouteMeta",
+                                                      "declarations": [
+                                                        {
+                                                          "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
+                                                          "range": [
+                                                            7830,
+                                                            7846
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "schema": "RouteMeta"
                                                     }
                                                   }
                                                 }
@@ -202621,24 +202621,6 @@ const components = {
                                               }
                                             ],
                                             "schema": "string"
-                                          },
-                                          "meta": {
-                                            "name": "meta",
-                                            "global": false,
-                                            "description": "Merged `meta` properties from all the matched route records.",
-                                            "tags": [],
-                                            "required": true,
-                                            "type": "RouteMeta",
-                                            "declarations": [
-                                              {
-                                                "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
-                                                "range": [
-                                                  7830,
-                                                  7846
-                                                ]
-                                              }
-                                            ],
-                                            "schema": "RouteMeta"
                                           },
                                           "name": {
                                             "name": "name",
@@ -202675,6 +202657,24 @@ const components = {
                                               }
                                             ],
                                             "schema": "RouteParams"
+                                          },
+                                          "meta": {
+                                            "name": "meta",
+                                            "global": false,
+                                            "description": "Merged `meta` properties from all the matched route records.",
+                                            "tags": [],
+                                            "required": true,
+                                            "type": "RouteMeta",
+                                            "declarations": [
+                                              {
+                                                "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
+                                                "range": [
+                                                  7830,
+                                                  7846
+                                                ]
+                                              }
+                                            ],
+                                            "schema": "RouteMeta"
                                           }
                                         }
                                       }
@@ -215507,6 +215507,32 @@ const components = {
       "type": 1,
       "props": [
         {
+          "name": "meta",
+          "global": false,
+          "description": "",
+          "tags": [],
+          "required": false,
+          "type": "string | undefined",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
+              "range": [
+                313,
+                360
+              ]
+            }
+          ],
+          "schema": {
+            "kind": "enum",
+            "type": "string | undefined",
+            "schema": {
+              "0": "undefined",
+              "1": "string"
+            }
+          },
+          "default": "null"
+        },
+        {
           "name": "code",
           "global": false,
           "description": "",
@@ -215615,32 +215641,6 @@ const components = {
             }
           },
           "default": "[]"
-        },
-        {
-          "name": "meta",
-          "global": false,
-          "description": "",
-          "tags": [],
-          "required": false,
-          "type": "string | undefined",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
-              "range": [
-                313,
-                360
-              ]
-            }
-          ],
-          "schema": {
-            "kind": "enum",
-            "type": "string | undefined",
-            "schema": {
-              "0": "undefined",
-              "1": "string"
-            }
-          },
-          "default": "null"
         }
       ],
       "slots": [
@@ -215698,6 +215698,21 @@ const components = {
               }
             }
           }
+        },
+        {
+          "name": "meta",
+          "type": "string",
+          "description": "",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
+              "range": [
+                313,
+                360
+              ]
+            }
+          ],
+          "schema": "string"
         },
         {
           "name": "code",
@@ -215764,21 +215779,6 @@ const components = {
               "0": "number"
             }
           }
-        },
-        {
-          "name": "meta",
-          "type": "string",
-          "description": "",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
-              "range": [
-                313,
-                360
-              ]
-            }
-          ],
-          "schema": "string"
         }
       ]
     }
@@ -215875,6 +215875,32 @@ const components = {
       "type": 1,
       "props": [
         {
+          "name": "meta",
+          "global": false,
+          "description": "",
+          "tags": [],
+          "required": false,
+          "type": "string | undefined",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
+              "range": [
+                485,
+                532
+              ]
+            }
+          ],
+          "schema": {
+            "kind": "enum",
+            "type": "string | undefined",
+            "schema": {
+              "0": "undefined",
+              "1": "string"
+            }
+          },
+          "default": "null"
+        },
+        {
           "name": "code",
           "global": false,
           "description": "",
@@ -215983,32 +216009,6 @@ const components = {
             }
           },
           "default": "[]"
-        },
-        {
-          "name": "meta",
-          "global": false,
-          "description": "",
-          "tags": [],
-          "required": false,
-          "type": "string | undefined",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
-              "range": [
-                485,
-                532
-              ]
-            }
-          ],
-          "schema": {
-            "kind": "enum",
-            "type": "string | undefined",
-            "schema": {
-              "0": "undefined",
-              "1": "string"
-            }
-          },
-          "default": "null"
         }
       ],
       "slots": [
@@ -216105,6 +216105,21 @@ const components = {
           }
         },
         {
+          "name": "meta",
+          "type": "string",
+          "description": "",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
+              "range": [
+                485,
+                532
+              ]
+            }
+          ],
+          "schema": "string"
+        },
+        {
           "name": "code",
           "type": "string",
           "description": "",
@@ -216169,21 +216184,6 @@ const components = {
               "0": "number"
             }
           }
-        },
-        {
-          "name": "meta",
-          "type": "string",
-          "description": "",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
-              "range": [
-                485,
-                532
-              ]
-            }
-          ],
-          "schema": "string"
         }
       ]
     }
@@ -218812,7 +218812,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1796571059759.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1796571649507.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },

@@ -98,7 +98,7 @@ const BUILDINGS = [
   { code: 'school',         slot: 'bld_school',     name: '우리반 스마트 학교',  col: 18, row: 10, maxStage: 5, img: '/city_b/school_campus.png',   cardStart: 110, scale: 1.88, kind: 'study',  entry: [18, 13] },
   { code: 'plaza',          slot: 'bld_plaza',      name: '중앙 대형 분수 공원', col: 17.5, row: 17.5, maxStage: 5, img: '/city_b/fountain_grand.png', cardStart: 125, scale: 1.48, kind: 'photo', entry: [17, 19] },
   { code: 'hall',           slot: 'bld_hall',       name: 'K-MART 학급회관',     col: 25, row: 18, maxStage: 5, img: '/city_b/kmart_hall.png',      cardStart: 120, scale: 1.72, kind: 'eat',    entry: [22, 18] },
-  { code: 'luxury_mansion', slot: 'bld_luxury',     name: '초호화 대저택',       col: 4,  row: 18, maxStage: 5, img: '/city_b/luxury_mansion.png',  cardStart: 120, scale: 1.72, kind: 'luxury', entry: [7, 18] },
+  { code: 'luxury_mansion', slot: 'bld_luxury',     name: '로열 한옥 대저택',    col: 4,  row: 18, maxStage: 5, img: '/city_b/luxury_mansion.png',  cardStart: 120, scale: 1.92, kind: 'luxury', entry: [7, 18] },
   // 공원 주변 상권·공공시설 (컨셉 B 남서/남동/동측 상가 배치)
   { code: 'clinic',         slot: 'bld_clinic',     name: '튼튼 보건소',         col: 10, row: 25, maxStage: 4, img: '/city_b/clinic_modern.png',   cardStart: 106, scale: 1.54, kind: 'study',  entry: [13, 25] },
   { code: 'library',        slot: 'bld_library',    name: '지혜 도서관',         col: 18, row: 25, maxStage: 4, img: '/city_b/library_modern.png',  cardStart: 90,  scale: 1.58, kind: 'study',  entry: [18, 22] },

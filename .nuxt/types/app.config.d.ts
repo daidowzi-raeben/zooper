@@ -5,7 +5,7 @@ import cfg0 from "/Users/jang-yeong-ug/Documents/project_jangmang/젤ᄅ�
 
 declare const inlineConfig = {
   "nuxt": {
-    "buildId": "6f4b493a-08b2-41cc-a6ce-38b5925094e6"
+    "buildId": "d518a445-7d99-4cca-a8a2-2c098ff33cad"
   },
   "ui": {
     "primary": "green",
