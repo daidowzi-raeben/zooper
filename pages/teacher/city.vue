@@ -254,7 +254,7 @@ const isWalkable = (c, r) => {
   return isRoadTile(c, r) || isPlazaTile(c, r)
 }
 
-// 지면 도로/광장 타일
+// 지면 도로/광장 타일 (Blender Concept B v2 노란 중앙선 아스팔트 + 횡단보도 + 중앙공원)
 const groundTiles = computed(() => {
   if (viewMode.value === 'empty' || !layerToggle.value.roads) return []
   const arr = []
@@ -264,22 +264,27 @@ const groundTiles = computed(() => {
       const plaza = isPlazaTile(c, r)
       if (!road && !plaza) continue
       const pos = isoToScreen(c, r)
-      let card = 29
+      let src = '/city_b/sidewalk_tile.png'
       if (road) {
-        const isInter = ROAD_LINES.includes(c) && ROAD_LINES.includes(r)
-        const isCross = (ROAD_LINES.includes(c) && (r === 17 || r === 18)) || (ROAD_LINES.includes(r) && (c === 17 || c === 18))
-        if (isInter) card = 4
-        else if (isCross) card = 23
-        else if (ROAD_LINES.includes(c)) card = 1
-        else card = 2
+        const isC = ROAD_LINES.includes(c)
+        const isR = ROAD_LINES.includes(r)
+        const isCrossC = isC && (r === 16 || r === 19)
+        const isCrossR = isR && (c === 16 || c === 19)
+        if (isC && isR) src = '/city_b/road_inter.png'
+        else if (isCrossC) src = '/city_b/road_cross_y.png'
+        else if (isCrossR) src = '/city_b/road_cross_x.png'
+        else if (isC) src = '/city_b/road_y.png'
+        else src = '/city_b/road_x.png'
       } else {
-        card = (c + r) % 2 === 0 ? 29 : 30
+        // 중앙 공원(14..21) 내부: 가장자리 돌산책로 + 내부 녹지
+        const isParkEdge = c === 14 || c === 21 || r === 14 || r === 21 || c === 17 || r === 17
+        src = isParkEdge ? '/city_b/sidewalk_tile.png' : '/city_cards/card_031.png'
       }
       arr.push({
         key: `${c}_${r}`,
         x: pos.x,
         y: pos.y,
-        src: `/city_cards/card_${String(card).padStart(3, '0')}.png`,
+        src,
         z: Math.floor(pos.y) - 800
       })
     }
@@ -750,8 +755,8 @@ onUnmounted(() => {
 <template>
   <div
     ref="viewportEl"
-    class="fixed inset-0 z-[9999] bg-[#5ab44a] overflow-hidden select-none"
-    :class="isDragging ? 'cursor-grabbing' : 'cursor-grab'"
+    class="fixed inset-0 z-[9999] overflow-hidden select-none"
+    :class="[isDragging ? 'cursor-grabbing' : 'cursor-grab', viewMode === 'empty' ? 'bg-[#5ab44a]' : 'bg-[#bcc6d4]']"
     @wheel.prevent="onWheel"
     @pointerdown="onPointerDown"
     @pointermove="onPointerMove"
@@ -778,8 +783,19 @@ onUnmounted(() => {
     <template v-else>
       <!-- 36x36 초대형 아이소메트릭 대도시 월드 -->
       <div class="absolute top-0 left-0 will-change-transform" :style="worldTransformStyle">
-        <!-- 초록 대지 -->
+        <!-- 도심 보도블록 대지 (건물없음 모드에서만 초록 초원) -->
         <div
+          v-if="viewMode !== 'empty'"
+          class="absolute inset-0 pointer-events-none"
+          style="background: radial-gradient(circle at 50% 48%, #d8e0ea 0%, #c6cfd9 60%, #b0bcc9 100%);"
+        >
+          <div
+            class="absolute inset-0 opacity-30"
+            style="background-image: linear-gradient(26.5deg, #94a3b8 1px, transparent 1px), linear-gradient(153.5deg, #94a3b8 1px, transparent 1px); background-size: 90px 45px;"
+          ></div>
+        </div>
+        <div
+          v-else
           class="absolute inset-0 pointer-events-none"
           style="background: radial-gradient(circle at 50% 48%, #8be06e 0%, #5eb94c 58%, #428f39 100%);"
         >
@@ -789,14 +805,14 @@ onUnmounted(() => {
           ></div>
         </div>
 
-        <!-- 1. 도로·횡단보도·중앙공원 타일 -->
+        <!-- 1. 도로·횡단보도·중앙공원 타일 (빈틈없이 밀착) -->
         <img
           v-for="t in groundTiles"
           :key="t.key"
           :src="t.src"
           alt=""
           class="pixel-art absolute pointer-events-none"
-          :style="{ left: (t.x - 104) + 'px', top: (t.y - 104) + 'px', width: '208px', height: '208px', zIndex: t.z }"
+          :style="{ left: (t.x - 106) + 'px', top: (t.y - 106) + 'px', width: '212px', height: '212px', zIndex: t.z }"
         />
 
         <!-- 2. 도심 스카이라인 주변 빌딩군 -->
