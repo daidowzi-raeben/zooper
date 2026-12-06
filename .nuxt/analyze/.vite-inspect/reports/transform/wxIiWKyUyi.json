@@ -4,44 +4,44 @@
     {
       "name": "vite:vue",
       "result": "\n.active-nav-item {\n  transform: translateY(-4px);\n}\n\nnav {\n  /* 모바일 접근성 고려 가로 모드 대응 */\n  max-width: min(100%, 480px);\n}\n",
-      "start": 1796568610454,
-      "end": 1796568610454
+      "start": 1796569039270,
+      "end": 1796569039270
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796568610454,
-      "end": 1796568610454,
+      "start": 1796569039270,
+      "end": 1796569039270,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796568610454,
-      "end": 1796568610454,
+      "start": 1796569039270,
+      "end": 1796569039270,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796568610454,
-      "end": 1796568610454,
+      "start": 1796569039270,
+      "end": 1796569039270,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796568610454,
-      "end": 1796568610454,
+      "start": 1796569039270,
+      "end": 1796569039270,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796568610454,
-      "end": 1796568610454,
+      "start": 1796569039270,
+      "end": 1796569039270,
       "order": "pre"
     },
     {
       "name": "vite:css",
       "result": ".active-nav-item{transform:translateY(-4px)}nav{max-width:min(100%,480px)}",
-      "start": 1796568610454,
-      "end": 1796568610515,
+      "start": 1796569039270,
+      "end": 1796569039299,
       "order": "normal",
       "sourcemaps": {
         "mappings": ""
@@ -49,27 +49,27 @@
     },
     {
       "name": "vite:esbuild",
-      "start": 1796568610515,
-      "end": 1796568610515,
+      "start": 1796569039299,
+      "end": 1796569039299,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796568610568,
-      "end": 1796568610574,
+      "start": 1796569039299,
+      "end": 1796569039299,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796568610576,
-      "end": 1796568610576,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal"
     },
     {
       "name": "vite:vue",
       "result": ".active-nav-item[data-v-851cf829]{transform:translateY(-4px)}nav[data-v-851cf829]{max-width:min(100%,480px)}",
-      "start": 1796568610578,
-      "end": 1796568610580,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal",
       "sourcemaps": {
         "mappings": ""
@@ -77,57 +77,57 @@
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796568610583,
-      "end": 1796568610584,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796568610584,
-      "end": 1796568610584,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796568610584,
-      "end": 1796568610585,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796568610628,
-      "end": 1796568610628,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796568610629,
-      "end": 1796568610629,
+      "start": 1796569039300,
+      "end": 1796569039300,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796568610642,
-      "end": 1796568610642,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "ssr-styles",
-      "start": 1796568610644,
-      "end": 1796568610644,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796568610645,
-      "end": 1796568610645,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
       "result": "",
-      "start": 1796568610645,
-      "end": 1796568610645,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal",
       "sourcemaps": {
         "mappings": ""
@@ -135,98 +135,98 @@
     },
     {
       "name": "vite:build-html",
-      "start": 1796568610691,
-      "end": 1796568610692,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796568610694,
-      "end": 1796568610694,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796568610695,
-      "end": 1796568610696,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796568610699,
-      "end": 1796568610699,
+      "start": 1796569039301,
+      "end": 1796569039301,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796568610702,
-      "end": 1796568610702,
+      "start": 1796569039301,
+      "end": 1796569039302,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796568610703,
-      "end": 1796568610703,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796568610703,
-      "end": 1796568610703,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796568610703,
-      "end": 1796568610703,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "post"
     },
     {
       "name": "unctx:transform",
-      "start": 1796568610703,
-      "end": 1796568610703,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796568610706,
-      "end": 1796568610706,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796568610706,
-      "end": 1796568610706,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796568610706,
-      "end": 1796568610706,
+      "start": 1796569039302,
+      "end": 1796569039302,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796568610706,
-      "end": 1796568610707,
+      "start": 1796569039304,
+      "end": 1796569039304,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796568610707,
-      "end": 1796568610707,
+      "start": 1796569039304,
+      "end": 1796569039305,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796568610707,
-      "end": 1796568610707,
+      "start": 1796569039305,
+      "end": 1796569039305,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796568610707,
-      "end": 1796568610707,
+      "start": 1796569039305,
+      "end": 1796569039311,
       "order": "normal"
     }
   ]
