@@ -1,114 +1,112 @@
 const client_manifest = {
-  "_Avatar.DmjCTYoe.js": {
+  "_Avatar.CI4tawiS.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Avatar.DmjCTYoe.js",
+    "file": "Avatar.CI4tawiS.js",
     "imports": [
-      "_Icon.BolItJ8W.js",
+      "_Icon.BUJwSGJY.js",
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_Button.CcHTpBXW.js": {
+  "_Button.CG0El7l0.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Button.CcHTpBXW.js",
+    "file": "Button.CG0El7l0.js",
     "imports": [
-      "_Icon.BolItJ8W.js",
+      "_Icon.BUJwSGJY.js",
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_Checkbox.gd0_jwAE.js": {
+  "_Checkbox.ChWA2KbA.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Checkbox.gd0_jwAE.js",
+    "file": "Checkbox.ChWA2KbA.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js"
+      "_Input.CpfR489F.js"
     ]
   },
-  "_ContentRendererMarkdown.vue.BHxc_bFW.js": {
+  "_ContentRendererMarkdown.vue.EdInzaMw.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentRendererMarkdown.vue.BHxc_bFW.js",
+    "file": "ContentRendererMarkdown.vue.EdInzaMw.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "_index.C-v3KzvZ.js",
       "_node.CxYJgpPD.js",
-      "_preview.Bfxuv1Uo.js"
+      "_preview.BgiIrA7D.js"
     ]
   },
-  "_FormGroup.BPxGxSvk.js": {
+  "_FormGroup.Cwvoti3R.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "FormGroup.BPxGxSvk.js",
+    "file": "FormGroup.Cwvoti3R.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Button.CcHTpBXW.js",
-      "_Icon.BolItJ8W.js",
-      "_Input.DXylCDTu.js"
+      "_Button.CG0El7l0.js"
     ]
   },
-  "_Header.mLWgXKCC.js": {
+  "_Header.DBOT6KAT.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Header.mLWgXKCC.js",
+    "file": "Header.DBOT6KAT.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_Icon.BolItJ8W.js": {
+  "_Icon.BUJwSGJY.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Icon.BolItJ8W.js",
+    "file": "Icon.BUJwSGJY.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_Input.DXylCDTu.js": {
+  "_Input.CpfR489F.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Input.DXylCDTu.js",
+    "file": "Input.CpfR489F.js",
     "imports": [
-      "_Icon.BolItJ8W.js",
+      "_Icon.BUJwSGJY.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Button.CcHTpBXW.js"
+      "_Button.CG0El7l0.js"
     ]
   },
-  "_Modal.DzlZnBl_.js": {
+  "_Modal.C4lFEQ8c.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Modal.DzlZnBl_.js",
+    "file": "Modal.C4lFEQ8c.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_disposables.DhoQ2i6o.js"
+      "_disposables.DET3RnWJ.js"
     ]
   },
-  "_ProseCode.vue.!~{01z}~.js": {
+  "_ProseCode.vue.!~{01C}~.js": {
     "resourceType": "style",
     "prefetch": true,
     "preload": true,
     "file": "ProseCode.CchFRBtv.css",
     "src": "node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue"
   },
-  "_ProseCode.vue.t855UIDe.js": {
+  "_ProseCode.vue.BITM_ZVy.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
@@ -116,7 +114,7 @@ const client_manifest = {
     "css": [
       "ProseCode.CchFRBtv.css"
     ],
-    "file": "ProseCode.vue.t855UIDe.js",
+    "file": "ProseCode.vue.BITM_ZVy.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
@@ -127,19 +125,32 @@ const client_manifest = {
     "prefetch": true,
     "preload": true
   },
-  "_SelectMenu.DNKaHQfX.js": {
+  "_Select.DCNAwwvy.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "SelectMenu.DNKaHQfX.js",
+    "file": "Select.DCNAwwvy.js",
     "imports": [
-      "_Icon.BolItJ8W.js",
-      "_Avatar.DmjCTYoe.js",
+      "_Icon.BUJwSGJY.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
-      "_disposables.DhoQ2i6o.js"
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js"
+    ]
+  },
+  "_SelectMenu.H8p-ajH-.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "SelectMenu.H8p-ajH-.js",
+    "imports": [
+      "_Icon.BUJwSGJY.js",
+      "_Avatar.CI4tawiS.js",
+      "node_modules/nuxt/dist/app/entry.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
+      "_disposables.DET3RnWJ.js"
     ]
   },
   "__commonjsHelpers.CZnAS8i4.js": {
@@ -156,32 +167,22 @@ const client_manifest = {
     "preload": true,
     "file": "api.Crvc1hFx.js"
   },
-  "_asyncData.D0XR3PkF.js": {
+  "_asyncData.Dcugv8WA.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "asyncData.D0XR3PkF.js",
+    "file": "asyncData.Dcugv8WA.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_disposables.DhoQ2i6o.js": {
+  "_disposables.DET3RnWJ.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "disposables.DhoQ2i6o.js",
-    "imports": [
-      "node_modules/nuxt/dist/app/entry.js"
-    ]
-  },
-  "_index.BMhVeLRA.js": {
-    "resourceType": "script",
-    "module": true,
-    "prefetch": true,
-    "preload": true,
-    "file": "index.BMhVeLRA.js",
+    "file": "disposables.DET3RnWJ.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
@@ -193,6 +194,16 @@ const client_manifest = {
     "preload": true,
     "file": "index.C-v3KzvZ.js"
   },
+  "_index.CGhY6maz.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "index.CGhY6maz.js",
+    "imports": [
+      "node_modules/nuxt/dist/app/entry.js"
+    ]
+  },
   "_node.CxYJgpPD.js": {
     "resourceType": "script",
     "module": true,
@@ -200,17 +211,17 @@ const client_manifest = {
     "preload": true,
     "file": "node.CxYJgpPD.js"
   },
-  "_preview.Bfxuv1Uo.js": {
+  "_preview.BgiIrA7D.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "preview.Bfxuv1Uo.js",
+    "file": "preview.BgiIrA7D.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_query.BRm621u-.js": {
+  "_query.B_9_ZeNX.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
@@ -218,20 +229,20 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/@nuxt/content/dist/runtime/legacy/composables/client-db.js"
     ],
-    "file": "query.BRm621u-.js",
+    "file": "query.B_9_ZeNX.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_preview.Bfxuv1Uo.js"
+      "_preview.BgiIrA7D.js"
     ]
   },
-  "_useToast.!~{01r}~.js": {
+  "_useToast.!~{01t}~.js": {
     "resourceType": "style",
     "prefetch": true,
     "preload": true,
     "file": "useToast.CuH9y6xr.css",
-    "src": "_useToast.!~{01r}~.js"
+    "src": "_useToast.!~{01t}~.js"
   },
-  "_useToast.xwxnau_E.js": {
+  "_useToast.Bk9c5zh_.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
@@ -239,7 +250,7 @@ const client_manifest = {
     "css": [
       "useToast.CuH9y6xr.css"
     ],
-    "file": "useToast.xwxnau_E.js",
+    "file": "useToast.Bk9c5zh_.js",
     "imports": [
       "_api.Crvc1hFx.js",
       "node_modules/nuxt/dist/app/entry.js"
@@ -266,11 +277,11 @@ const client_manifest = {
     "css": [
       "AnimatedCounter.B_cMVQZb.css"
     ],
-    "file": "AnimatedCounter.BtsisQyF.js",
+    "file": "AnimatedCounter.PGrM-hmO.js",
     "imports": [
-      "_Button.CcHTpBXW.js",
+      "_Button.CG0El7l0.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "components/content/AnimatedCounter.vue"
@@ -286,7 +297,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CodeView.f0p6c6Cz.js",
+    "file": "CodeView.CzKXTK6Q.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -298,7 +309,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Credit.fGLgAssB.js",
+    "file": "Credit.Dt_RBKoG.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -310,7 +321,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Encryption.BS9W0cUF.js",
+    "file": "Encryption.BAOIYZIX.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -322,7 +333,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "HackerButton.BSdGV7LL.js",
+    "file": "HackerButton.CT1v8RWz.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -337,11 +348,11 @@ const client_manifest = {
     "css": [
       "LabCard.V25CpLSS.css"
     ],
-    "file": "LabCard.CAguQeeS.js",
+    "file": "LabCard.Cr3mPz7p.js",
     "imports": [
-      "_Button.CcHTpBXW.js",
+      "_Button.CG0El7l0.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "components/content/LabCard.vue"
@@ -360,7 +371,7 @@ const client_manifest = {
     "css": [
       "Rocket.sJlnmWQc.css"
     ],
-    "file": "Rocket.C1TEEhdv.js",
+    "file": "Rocket.EkKrCV70.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -378,7 +389,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Shapes.JP1EgdGi.js",
+    "file": "Shapes.pDgTQi5L.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -393,7 +404,7 @@ const client_manifest = {
     "css": [
       "TextRotator.BEs0uH3h.css"
     ],
-    "file": "TextRotator.Dh4oWJkz.js",
+    "file": "TextRotator.5LoOBCHm.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -453,17 +464,17 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentDoc.BcMuFgyq.js",
+    "file": "ContentDoc.D98n2wV9.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue",
       "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
-      "_ContentRendererMarkdown.vue.BHxc_bFW.js",
+      "_ContentRendererMarkdown.vue.EdInzaMw.js",
       "_index.C-v3KzvZ.js",
       "_node.CxYJgpPD.js",
-      "_preview.Bfxuv1Uo.js",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js"
+      "_preview.BgiIrA7D.js",
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentDoc.vue"
@@ -473,13 +484,13 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentList.Cs7ED8zO.js",
+    "file": "ContentList.BIEwHFG7.js",
     "imports": [
       "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
       "node_modules/nuxt/dist/app/entry.js",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js",
-      "_preview.Bfxuv1Uo.js"
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js",
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentList.vue"
@@ -492,12 +503,12 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/@nuxt/content/dist/runtime/legacy/composables/client-db.js"
     ],
-    "file": "ContentNavigation.Dkq3hCXv.js",
+    "file": "ContentNavigation.jGPH2UnZ.js",
     "imports": [
-      "_asyncData.D0XR3PkF.js",
+      "_asyncData.Dcugv8WA.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_query.BRm621u-.js",
-      "_preview.Bfxuv1Uo.js"
+      "_query.B_9_ZeNX.js",
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentNavigation.vue"
@@ -507,12 +518,12 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentQuery.Dl22dyq1.js",
+    "file": "ContentQuery.B1Tayx9V.js",
     "imports": [
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js",
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_preview.Bfxuv1Uo.js"
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue"
@@ -522,13 +533,13 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentRenderer.DhYC2CLW.js",
+    "file": "ContentRenderer.C2rjBL3y.js",
     "imports": [
-      "_ContentRendererMarkdown.vue.BHxc_bFW.js",
+      "_ContentRendererMarkdown.vue.EdInzaMw.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_index.C-v3KzvZ.js",
       "_node.CxYJgpPD.js",
-      "_preview.Bfxuv1Uo.js"
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue"
@@ -538,13 +549,13 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentRendererMarkdown.C8tsrGwB.js",
+    "file": "ContentRendererMarkdown.D13MibNL.js",
     "imports": [
-      "_ContentRendererMarkdown.vue.BHxc_bFW.js",
+      "_ContentRendererMarkdown.vue.EdInzaMw.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_index.C-v3KzvZ.js",
       "_node.CxYJgpPD.js",
-      "_preview.Bfxuv1Uo.js"
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue"
@@ -554,7 +565,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ContentSlot.C0_EkKlj.js",
+    "file": "ContentSlot.DNba4ob7.js",
     "imports": [
       "_node.CxYJgpPD.js",
       "node_modules/nuxt/dist/app/entry.js"
@@ -567,7 +578,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DocumentDrivenEmpty.BMM7GqHQ.js",
+    "file": "DocumentDrivenEmpty.CNMr_7w-.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -579,7 +590,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DocumentDrivenNotFound.Bsj2O6kF.js",
+    "file": "DocumentDrivenNotFound.DGh9Rnkw.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -591,7 +602,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Markdown.qcTGNS7l.js",
+    "file": "Markdown.Dw8J3zeN.js",
     "imports": [
       "node_modules/@nuxt/content/dist/runtime/components/ContentSlot.vue",
       "node_modules/nuxt/dist/app/entry.js",
@@ -605,9 +616,9 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseCode.mEjaa2bl.js",
+    "file": "ProseCode.BUDCnoqi.js",
     "imports": [
-      "_ProseCode.vue.t855UIDe.js",
+      "_ProseCode.vue.BITM_ZVy.js",
       "node_modules/nuxt/dist/app/entry.js"
     ],
     "isDynamicEntry": true,
@@ -618,7 +629,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseCodeInline.CgaCt5lx.js",
+    "file": "ProseCodeInline.CnVAYcWR.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -633,9 +644,9 @@ const client_manifest = {
     "css": [
       "ProseCode.CchFRBtv.css"
     ],
-    "file": "ProsePre.CeQ9E1_1.js",
+    "file": "ProsePre.DlCjXzm4.js",
     "imports": [
-      "_ProseCode.vue.t855UIDe.js",
+      "_ProseCode.vue.BITM_ZVy.js",
       "node_modules/nuxt/dist/app/entry.js"
     ],
     "isDynamicEntry": true,
@@ -646,13 +657,13 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "client-db.DHiTHLYW.js",
+    "file": "client-db.0K6XMN_Y.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_query.BRm621u-.js",
+      "_query.B_9_ZeNX.js",
       "_index.C-v3KzvZ.js",
       "__commonjsHelpers.CZnAS8i4.js",
-      "_preview.Bfxuv1Uo.js"
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxt/content/dist/runtime/legacy/composables/client-db.js"
@@ -665,7 +676,7 @@ const client_manifest = {
     "css": [
       "error-404.YI7GWX9I.css"
     ],
-    "file": "error-404.CuN7gxp-.js",
+    "file": "error-404.CIre8MZF.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -686,7 +697,7 @@ const client_manifest = {
     "css": [
       "error-500.J00u3uB2.css"
     ],
-    "file": "error-500.TKKDjGDP.js",
+    "file": "error-500.CBVp7UxA.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -710,11 +721,11 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/socket.io-client/build/esm/index.js"
     ],
-    "file": "useStudio.CzBFUxEW.js",
+    "file": "useStudio.Cu7kCyiQ.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_query.BRm621u-.js",
-      "_preview.Bfxuv1Uo.js"
+      "_query.B_9_ZeNX.js",
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "node_modules/@nuxthq/studio/dist/runtime/composables/useStudio.mjs"
@@ -730,7 +741,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseA.Eesvtb86.js",
+    "file": "ProseA.BQetiFxM.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -742,7 +753,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseBlockquote.CyF8ld7b.js",
+    "file": "ProseBlockquote.CyGTM6w6.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -754,7 +765,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseEm.sA6vXTNB.js",
+    "file": "ProseEm.B01Z6Qia.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -766,7 +777,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseH1.BBU6d7WD.js",
+    "file": "ProseH1.Dbe6vKYc.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -778,7 +789,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseH2.DaA6H5Fy.js",
+    "file": "ProseH2.hG1M6kev.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -790,7 +801,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseH3.BDlHval8.js",
+    "file": "ProseH3.C3SjpB1-.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -802,7 +813,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseH4.DOE1Q594.js",
+    "file": "ProseH4.dgbjnlVs.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -814,7 +825,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseH5.DKWnKKCI.js",
+    "file": "ProseH5.DB9Zo1MQ.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -826,7 +837,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseH6.D-41rrdI.js",
+    "file": "ProseH6.BmSGQXkl.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -838,7 +849,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseHr.l0o-45bT.js",
+    "file": "ProseHr.qoHCyAF1.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -850,7 +861,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseImg.C53Khi_4.js",
+    "file": "ProseImg.DC2KreRp.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -862,7 +873,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseLi.aqWY7LFL.js",
+    "file": "ProseLi.2xZ6V9op.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -874,7 +885,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseOl.CIqTUaNE.js",
+    "file": "ProseOl.DaJrhLFY.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -886,7 +897,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseP.B26431os.js",
+    "file": "ProseP.DlMI8_LH.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -898,7 +909,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseScript.Csf-jSZL.js",
+    "file": "ProseScript.mf8a3F_T.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -910,7 +921,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseStrong.B63ZJMKJ.js",
+    "file": "ProseStrong.BUa900xl.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -922,7 +933,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseTable.BVUDqXkg.js",
+    "file": "ProseTable.B3U6Ads_.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -934,7 +945,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseTbody.DuhEO5r8.js",
+    "file": "ProseTbody.B30Ics8n.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -946,7 +957,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseTd.BFYKjY8d.js",
+    "file": "ProseTd.qlNLJqFf.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -958,7 +969,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseTh.3BPx_Z6V.js",
+    "file": "ProseTh.DwRfXWsn.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -970,7 +981,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseThead.C5xQ3f0r.js",
+    "file": "ProseThead.ZYx_8VLG.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -982,7 +993,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseTr.CtAejSQj.js",
+    "file": "ProseTr.D8SeMJUl.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -994,7 +1005,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "ProseUl.BqroZL8a.js",
+    "file": "ProseUl.B-nvsgiN.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -1009,7 +1020,7 @@ const client_manifest = {
     "css": [
       "IconCSS.Z2BAHt_z.css"
     ],
-    "file": "IconCSS.BeaueIWb.js",
+    "file": "IconCSS.CWh9u-WM.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -1037,19 +1048,19 @@ const client_manifest = {
       "Inter-400-7.Dx4kXJAl.woff2"
     ],
     "css": [
-      "entry.Vbd-Ivar.css"
+      "entry.BrW-72eq.css"
     ],
     "dynamicImports": [
       "node_modules/@nuxthq/studio/dist/runtime/composables/useStudio.mjs",
       "node_modules/@nuxt/ui-templates/dist/templates/error-404.vue",
       "node_modules/@nuxt/ui-templates/dist/templates/error-500.vue"
     ],
-    "file": "entry.NR578e9i.js",
+    "file": "entry.Bk8rLto7.js",
     "isEntry": true,
     "src": "node_modules/nuxt/dist/app/entry.js"
   },
-  "entry.Vbd-Ivar.css": {
-    "file": "entry.Vbd-Ivar.css",
+  "entry.BrW-72eq.css": {
+    "file": "entry.BrW-72eq.css",
     "resourceType": "style",
     "prefetch": true,
     "preload": true
@@ -1103,7 +1114,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "vue-qrcode-reader.CGyXUe9_.js",
+    "file": "vue-qrcode-reader.Nff9GAm2.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ],
@@ -1118,19 +1129,19 @@ const client_manifest = {
     "css": [
       "_slug_.B2nr5-Y7.css"
     ],
-    "file": "_slug_.cc7VHrN_.js",
+    "file": "_slug_.m4NIB45L.js",
     "imports": [
       "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue",
       "node_modules/@nuxt/content/dist/runtime/components/ContentDoc.vue",
       "node_modules/nuxt/dist/app/entry.js",
-      "_index.BMhVeLRA.js",
-      "_ContentRendererMarkdown.vue.BHxc_bFW.js",
+      "_index.CGhY6maz.js",
+      "_ContentRendererMarkdown.vue.EdInzaMw.js",
       "_index.C-v3KzvZ.js",
       "_node.CxYJgpPD.js",
-      "_preview.Bfxuv1Uo.js",
+      "_preview.BgiIrA7D.js",
       "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js"
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/articles/[slug].vue"
@@ -1146,14 +1157,14 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "index.CyqsOa82.js",
+    "file": "index.BPUg6n1G.js",
     "imports": [
-      "_Header.mLWgXKCC.js",
+      "_Header.DBOT6KAT.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_index.BMhVeLRA.js",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js",
-      "_preview.Bfxuv1Uo.js"
+      "_index.CGhY6maz.js",
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js",
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/articles/index.vue"
@@ -1163,13 +1174,13 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "bookmarks.COm-TyiJ.js",
+    "file": "bookmarks.UjbpWzDS.js",
     "imports": [
-      "_Header.mLWgXKCC.js",
-      "_Avatar.DmjCTYoe.js",
-      "_index.BMhVeLRA.js",
+      "_Header.DBOT6KAT.js",
+      "_Avatar.CI4tawiS.js",
+      "_index.CGhY6maz.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/bookmarks.vue"
@@ -1179,7 +1190,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "credit.B7w_izvg.js",
+    "file": "credit.C7BkgkE-.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js"
@@ -1195,14 +1206,14 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "expense.D8wz_Oq8.js",
+    "file": "expense.k_pvYB51.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
       "_api.Crvc1hFx.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/expense.vue"
@@ -1215,10 +1226,10 @@ const client_manifest = {
     "css": [
       "guide.CRvRW_Kx.css"
     ],
-    "file": "guide.CaR8h0M_.js",
+    "file": "guide.wMlhOTFk.js",
     "imports": [
-      "_Icon.BolItJ8W.js",
-      "_Button.CcHTpBXW.js",
+      "_Icon.BUJwSGJY.js",
+      "_Button.CG0El7l0.js",
       "node_modules/nuxt/dist/app/entry.js"
     ],
     "isDynamicEntry": true,
@@ -1241,12 +1252,12 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "income.DtDxWCkR.js",
+    "file": "income.C2kT5u5k.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
-      "_Icon.BolItJ8W.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
+      "_Icon.BUJwSGJY.js",
       "_api.Crvc1hFx.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
@@ -1270,18 +1281,18 @@ const client_manifest = {
     "css": [
       "index.CcBNMiJ3.css"
     ],
-    "file": "index.DttDVYnt.js",
+    "file": "index.D_2DzgbU.js",
     "imports": [
-      "_useToast.xwxnau_E.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
-      "_Modal.DzlZnBl_.js",
+      "_useToast.Bk9c5zh_.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
+      "_Modal.C4lFEQ8c.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_index.BMhVeLRA.js",
+      "_index.CGhY6maz.js",
       "_api.Crvc1hFx.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
-      "_Icon.BolItJ8W.js",
-      "_disposables.DhoQ2i6o.js"
+      "_Icon.BUJwSGJY.js",
+      "_disposables.DET3RnWJ.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/index.vue"
@@ -1306,10 +1317,10 @@ const client_manifest = {
     "css": [
       "information.gdOQtzn8.css"
     ],
-    "file": "information.Bvc5LiDC.js",
+    "file": "information.BILtdpxc.js",
     "imports": [
-      "_Icon.BolItJ8W.js",
-      "_Button.CcHTpBXW.js",
+      "_Icon.BUJwSGJY.js",
+      "_Button.CG0El7l0.js",
       "node_modules/nuxt/dist/app/entry.js"
     ],
     "isDynamicEntry": true,
@@ -1326,20 +1337,20 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "lab.DZt89T9B.js",
+    "file": "lab.DcTJvVRJ.js",
     "imports": [
-      "_Header.mLWgXKCC.js",
-      "_ContentRendererMarkdown.vue.BHxc_bFW.js",
+      "_Header.DBOT6KAT.js",
+      "_ContentRendererMarkdown.vue.EdInzaMw.js",
       "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue",
       "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
       "node_modules/@nuxt/content/dist/runtime/components/ContentList.vue",
-      "_index.BMhVeLRA.js",
+      "_index.CGhY6maz.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_index.C-v3KzvZ.js",
       "_node.CxYJgpPD.js",
-      "_preview.Bfxuv1Uo.js",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js"
+      "_preview.BgiIrA7D.js",
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/lab.vue"
@@ -1352,7 +1363,7 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "login.hqbkgr7q.js",
+    "file": "login.Cm2mYAzM.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
@@ -1369,14 +1380,14 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "penalty.C_nrH0Vi.js",
+    "file": "penalty.CL183bom.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
       "_api.Crvc1hFx.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/penalty.vue"
@@ -1386,16 +1397,16 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "projects.0Y8FPG8E.js",
+    "file": "projects.CKT-FN3S.js",
     "imports": [
-      "_Header.mLWgXKCC.js",
-      "_Avatar.DmjCTYoe.js",
+      "_Header.DBOT6KAT.js",
+      "_Avatar.CI4tawiS.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_index.BMhVeLRA.js",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js",
-      "_Icon.BolItJ8W.js",
-      "_preview.Bfxuv1Uo.js"
+      "_index.CGhY6maz.js",
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js",
+      "_Icon.BUJwSGJY.js",
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/projects.vue"
@@ -1405,7 +1416,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "_id_.kWNR4jua.js",
+    "file": "_id_.LnaWhET8.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js"
@@ -1418,7 +1429,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "signUp.CEpweCZp.js",
+    "file": "signUp.DYvTd9Vs.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js"
@@ -1431,14 +1442,14 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "tax-manager.DBObEIJg.js",
+    "file": "tax-manager.4bIJ2maY.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Button.CcHTpBXW.js",
-      "_Input.DXylCDTu.js",
-      "_Checkbox.gd0_jwAE.js",
+      "_Button.CG0El7l0.js",
+      "_Input.CpfR489F.js",
+      "_Checkbox.ChWA2KbA.js",
       "_api.Crvc1hFx.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/tax-manager.vue"
@@ -1451,14 +1462,14 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "tax.BysETE5T.js",
+    "file": "tax.BNow9rNU.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
       "_api.Crvc1hFx.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/tax.vue"
@@ -1468,7 +1479,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "_id_.DQtO9BeH.js",
+    "file": "_id_.BuLawXPL.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js"
@@ -1484,12 +1495,12 @@ const client_manifest = {
     "css": [
       "avatar-print.CPnpNpNv.css"
     ],
-    "file": "avatar-print.DYaLHPvV.js",
+    "file": "avatar-print.B274Kn2k.js",
     "imports": [
-      "_Button.CcHTpBXW.js",
+      "_Button.CG0El7l0.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/teacher/avatar-print.vue"
@@ -1505,18 +1516,72 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "avatar.7i8pTHLX.js",
+    "file": "avatar.DWVsK5Vk.js",
     "imports": [
-      "_Button.CcHTpBXW.js",
-      "_FormGroup.BPxGxSvk.js",
-      "_Input.DXylCDTu.js",
-      "_useToast.xwxnau_E.js",
+      "_Button.CG0El7l0.js",
+      "_FormGroup.Cwvoti3R.js",
+      "_Select.DCNAwwvy.js",
+      "_Input.CpfR489F.js",
+      "_useToast.Bk9c5zh_.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/teacher/avatar.vue"
+  },
+  "pages/teacher/city-print.vue": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "css": [
+      "city-print.CZ4OEFuU.css"
+    ],
+    "file": "city-print.BInMM82V.js",
+    "imports": [
+      "_Button.CG0El7l0.js",
+      "node_modules/nuxt/dist/app/entry.js",
+      "_api.Crvc1hFx.js",
+      "_Icon.BUJwSGJY.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/teacher/city-print.vue"
+  },
+  "city-print.CZ4OEFuU.css": {
+    "file": "city-print.CZ4OEFuU.css",
+    "resourceType": "style",
+    "prefetch": true,
+    "preload": true
+  },
+  "pages/teacher/city.vue": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "css": [
+      "city.BlRt4mTq.css"
+    ],
+    "file": "city.DRjTGcNC.js",
+    "imports": [
+      "_Button.CG0El7l0.js",
+      "_useToast.Bk9c5zh_.js",
+      "node_modules/nuxt/dist/app/entry.js",
+      "_FormGroup.Cwvoti3R.js",
+      "_Modal.C4lFEQ8c.js",
+      "_Input.CpfR489F.js",
+      "_api.Crvc1hFx.js",
+      "_Icon.BUJwSGJY.js",
+      "_disposables.DET3RnWJ.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/teacher/city.vue"
+  },
+  "city.BlRt4mTq.css": {
+    "file": "city.BlRt4mTq.css",
+    "resourceType": "style",
+    "prefetch": true,
+    "preload": true
   },
   "pages/teacher/index.vue": {
     "resourceType": "script",
@@ -1526,21 +1591,22 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "index.CwHMxjZB.js",
+    "file": "index.BKUvbvx7.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
-      "_Modal.DzlZnBl_.js",
-      "_SelectMenu.DNKaHQfX.js",
-      "_FormGroup.BPxGxSvk.js",
-      "_Checkbox.gd0_jwAE.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
+      "_Modal.C4lFEQ8c.js",
+      "_SelectMenu.H8p-ajH-.js",
+      "_FormGroup.Cwvoti3R.js",
+      "_Checkbox.ChWA2KbA.js",
+      "_Select.DCNAwwvy.js",
       "_api.Crvc1hFx.js",
       "__commonjsHelpers.CZnAS8i4.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
-      "_Icon.BolItJ8W.js",
-      "_disposables.DhoQ2i6o.js",
-      "_Avatar.DmjCTYoe.js"
+      "_Icon.BUJwSGJY.js",
+      "_disposables.DET3RnWJ.js",
+      "_Avatar.CI4tawiS.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/teacher/index.vue"
@@ -1550,7 +1616,7 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "login.0_lHijTX.js",
+    "file": "login.BW4blKqm.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js"
@@ -1566,12 +1632,12 @@ const client_manifest = {
     "css": [
       "print.1X8f-I9b.css"
     ],
-    "file": "print.B0xtUAZB.js",
+    "file": "print.BkPbbB4h.js",
     "imports": [
-      "_Button.CcHTpBXW.js",
+      "_Button.CG0El7l0.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_api.Crvc1hFx.js",
-      "_Icon.BolItJ8W.js"
+      "_Icon.BUJwSGJY.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/teacher/print.vue"
@@ -1590,17 +1656,17 @@ const client_manifest = {
     "dynamicImports": [
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js"
     ],
-    "file": "transfer.CCEhS2JI.js",
+    "file": "transfer.CTda31TG.js",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_SelectMenu.DNKaHQfX.js",
-      "_Input.DXylCDTu.js",
-      "_Button.CcHTpBXW.js",
+      "_SelectMenu.H8p-ajH-.js",
+      "_Input.CpfR489F.js",
+      "_Button.CG0El7l0.js",
       "_api.Crvc1hFx.js",
       "node_modules/vue-qrcode-reader/dist/vue-qrcode-reader.js",
-      "_Icon.BolItJ8W.js",
-      "_Avatar.DmjCTYoe.js",
-      "_disposables.DhoQ2i6o.js"
+      "_Icon.BUJwSGJY.js",
+      "_Avatar.CI4tawiS.js",
+      "_disposables.DET3RnWJ.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/transfer.vue"
@@ -1610,14 +1676,14 @@ const client_manifest = {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "whats-in-my-bag.DimcmJH_.js",
+    "file": "whats-in-my-bag.DvPTb8tJ.js",
     "imports": [
-      "_Header.mLWgXKCC.js",
+      "_Header.DBOT6KAT.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_index.BMhVeLRA.js",
-      "_asyncData.D0XR3PkF.js",
-      "_query.BRm621u-.js",
-      "_preview.Bfxuv1Uo.js"
+      "_index.CGhY6maz.js",
+      "_asyncData.Dcugv8WA.js",
+      "_query.B_9_ZeNX.js",
+      "_preview.BgiIrA7D.js"
     ],
     "isDynamicEntry": true,
     "src": "pages/whats-in-my-bag.vue"

@@ -1,0 +1,1 @@
+import{y as s,am as l}from"./entry.Bk8rLto7.js";function f(e,a){const{title:r,titleTemplate:m,...n}=e;return s({title:r,titleTemplate:m,_flatMeta:n},{...a,transform(t){const o=l({...t._flatMeta});return delete t._flatMeta,{...t,meta:o}}})}export{f as u};

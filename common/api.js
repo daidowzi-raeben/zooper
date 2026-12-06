@@ -1,7 +1,7 @@
 // /common/api.js
 import axios from 'axios'
 
-export const hostUrl = import.meta.env.DEV ? 'http://localhost:3095/jelly/' : 'https://api.school-os.net/jelly/'
+export const hostUrl = import.meta.env.DEV ? 'http://localhost:3085/jelly/' : 'https://api.school-os.net/jelly/'
 const api = axios.create({
     baseURL: hostUrl,
 
