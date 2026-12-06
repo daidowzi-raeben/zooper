@@ -1,0 +1,226 @@
+{
+  "resolvedId": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/components/AvatarCanvas.vue",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "<script setup>\nimport { computed } from 'vue'\nimport { hostUrl } from '@/common/api'\n\nconst props = defineProps({\n  gender: {\n    type: String,\n    default: '남'\n  },\n  equipped: {\n    type: Object,\n    default: () => ({ hair: null, outfit: null, acc: null })\n  },\n  size: {\n    type: String,\n    default: 'md'\n  }\n})\n\nconst isFemale = computed(() => props.gender === '여')\n\nconst sizeClass = computed(() => {\n  if (props.size === 'sm') return 'w-20 h-24'\n  if (props.size === 'lg') return 'w-44 h-52'\n  return 'w-32 h-40'\n})\n\nconst resolveImg = (url) => {\n  if (!url) return ''\n  return url.startsWith('http') || url.startsWith('data:') || url.startsWith('/')\n    ? url\n    : `${hostUrl}${url}`\n}\n</script>\n\n<template>\n  <div :class=\"['relative select-none flex items-center justify-center', sizeClass]\">\n    <!-- 베이스 남/여 아바타 SVG -->\n    <svg viewBox=\"0 0 160 200\" class=\"w-full h-full drop-shadow-md\">\n      <!-- 바닥 그림자 -->\n      <ellipse cx=\"80\" cy=\"188\" rx=\"38\" ry=\"8\" fill=\"rgba(15, 23, 42, 0.16)\" />\n\n      <!-- 여학생 뒷머리 -->\n      <g v-if=\"isFemale && !equipped?.hair\">\n        <path d=\"M40 70 C34 108, 42 132, 54 136 L106 136 C118 132, 126 108, 120 70 Z\" fill=\"#4A2E2B\" />\n      </g>\n\n      <!-- 다리 & 신발 -->\n      <rect x=\"61\" y=\"144\" width=\"14\" height=\"34\" rx=\"7\" fill=\"#FCD5B5\" />\n      <rect x=\"85\" y=\"144\" width=\"14\" height=\"34\" rx=\"7\" fill=\"#FCD5B5\" />\n      <ellipse cx=\"68\" cy=\"180\" rx=\"11\" ry=\"6\" :fill=\"isFemale ? '#EC4899' : '#1E293B'\" />\n      <ellipse cx=\"92\" cy=\"180\" rx=\"11\" ry=\"6\" :fill=\"isFemale ? '#EC4899' : '#1E293B'\" />\n\n      <!-- 팔 -->\n      <rect x=\"38\" y=\"102\" width=\"14\" height=\"38\" rx=\"7\" fill=\"#FCD5B5\" />\n      <rect x=\"108\" y=\"102\" width=\"14\" height=\"38\" rx=\"7\" fill=\"#FCD5B5\" />\n\n      <!-- 기본 의상 (의상 아이템 미장착 시) -->\n      <g v-if=\"!equipped?.outfit\">\n        <template v-if=\"isFemale\">\n          <!-- 여학생 블라우스 & 스커트 -->\n          <path d=\"M50 100 Q80 94 110 100 L112 130 L48 130 Z\" fill=\"#FB7185\" />\n          <path d=\"M48 128 L112 128 L120 156 L40 156 Z\" fill=\"#F43F5E\" />\n          <path d=\"M72 99 L80 110 L88 99 Z\" fill=\"#FFF1F2\" />\n        </template>\n        <template v-else>\n          <!-- 남학생 티셔츠 & 반바지 -->\n          <path d=\"M50 100 Q80 94 110 100 L112 136 L48 136 Z\" fill=\"#3B82F6\" />\n          <path d=\"M50 134 L110 134 L112 158 L84 158 L80 144 L76 158 L48 158 Z\" fill=\"#1E3A8A\" />\n          <circle cx=\"80\" cy=\"116\" r=\"6\" fill=\"#93C5FD\" opacity=\"0.7\" />\n        </template>\n      </g>\n\n      <!-- 목 & 머리 -->\n      <rect x=\"72\" y=\"86\" width=\"16\" height=\"16\" rx=\"6\" fill=\"#FCD5B5\" />\n      <circle cx=\"80\" cy=\"64\" r=\"32\" fill=\"#FCD5B5\" />\n\n      <!-- 귀 -->\n      <circle cx=\"48\" cy=\"66\" r=\"6\" fill=\"#F6C39E\" />\n      <circle cx=\"112\" cy=\"66\" r=\"6\" fill=\"#F6C39E\" />\n\n      <!-- 눈, 볼터치, 입 -->\n      <g>\n        <circle cx=\"68\" cy=\"64\" r=\"4.2\" fill=\"#1E293B\" />\n        <circle cx=\"92\" cy=\"64\" r=\"4.2\" fill=\"#1E293B\" />\n        <circle cx=\"69.5\" cy=\"62.5\" r=\"1.4\" fill=\"#FFFFFF\" />\n        <circle cx=\"93.5\" cy=\"62.5\" r=\"1.4\" fill=\"#FFFFFF\" />\n        <template v-if=\"isFemale\">\n          <path d=\"M62 60 L66 62\" stroke=\"#1E293B\" stroke-width=\"1.6\" stroke-linecap=\"round\" />\n          <path d=\"M98 60 L94 62\" stroke=\"#1E293B\" stroke-width=\"1.6\" stroke-linecap=\"round\" />\n        </template>\n        <ellipse cx=\"60\" cy=\"72\" rx=\"5.5\" ry=\"3\" fill=\"#FDA4AF\" opacity=\"0.6\" />\n        <ellipse cx=\"100\" cy=\"72\" rx=\"5.5\" ry=\"3\" fill=\"#FDA4AF\" opacity=\"0.6\" />\n        <path d=\"M73 76 Q80 82 87 76\" fill=\"none\" stroke=\"#9F1239\" stroke-width=\"2.4\" stroke-linecap=\"round\" />\n      </g>\n\n      <!-- 기본 앞머리 (헤어 아이템 미장착 시) -->\n      <g v-if=\"!equipped?.hair\">\n        <template v-if=\"isFemale\">\n          <path d=\"M46 60 C46 32, 114 32, 114 60 C104 46, 90 48, 80 54 C70 48, 56 46, 46 60 Z\" fill=\"#4A2E2B\" />\n          <circle cx=\"46\" cy=\"54\" r=\"5\" fill=\"#F43F5E\" />\n          <circle cx=\"114\" cy=\"54\" r=\"5\" fill=\"#F43F5E\" />\n        </template>\n        <template v-else>\n          <path d=\"M46 58 C46 28, 114 28, 114 58 C104 42, 92 40, 80 46 C68 40, 56 42, 46 58 Z\" fill=\"#1E293B\" />\n          <path d=\"M68 34 L76 44 L84 32 L92 44\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n        </template>\n      </g>\n    </svg>\n\n    <!-- 장착 레이어 1: 의상 -->\n    <img\n      v-if=\"equipped?.outfit?.image_url\"\n      :src=\"resolveImg(equipped.outfit.image_url)\"\n      :alt=\"equipped.outfit.item_name\"\n      class=\"absolute left-1/2 -translate-x-1/2 top-[46%] w-[56%] h-[38%] object-contain pointer-events-none z-10 drop-shadow\"\n    />\n\n    <!-- 장착 레이어 2: 헤어 -->\n    <img\n      v-if=\"equipped?.hair?.image_url\"\n      :src=\"resolveImg(equipped.hair.image_url)\"\n      :alt=\"equipped.hair.item_name\"\n      class=\"absolute left-1/2 -translate-x-1/2 top-[4%] w-[62%] h-[42%] object-contain pointer-events-none z-20 drop-shadow\"\n    />\n\n    <!-- 장착 레이어 3: 악세사리 -->\n    <img\n      v-if=\"equipped?.acc?.image_url\"\n      :src=\"resolveImg(equipped.acc.image_url)\"\n      :alt=\"equipped.acc.item_name\"\n      class=\"absolute left-1/2 -translate-x-1/2 top-[-2%] w-[46%] h-[32%] object-contain pointer-events-none z-30 drop-shadow\"\n    />\n  </div>\n</template>\n",
+      "start": 1796557704115,
+      "end": 1796557705158,
+      "sourcemaps": null
+    },
+    {
+      "name": "nuxt:layer-aliasing",
+      "start": 1796557705158,
+      "end": 1796557705158,
+      "order": "pre"
+    },
+    {
+      "name": "nuxt:server-devonly:transform",
+      "start": 1796557705158,
+      "end": 1796557705158,
+      "order": "pre"
+    },
+    {
+      "name": "content-slot",
+      "start": 1796557705158,
+      "end": 1796557705158,
+      "order": "pre"
+    },
+    {
+      "name": "fontaine-transform",
+      "start": 1796557705158,
+      "end": 1796557705158,
+      "order": "pre"
+    },
+    {
+      "name": "nuxt:client-fallback-auto-id",
+      "start": 1796557705158,
+      "end": 1796557705158,
+      "order": "pre"
+    },
+    {
+      "name": "vite:css",
+      "start": 1796557705159,
+      "end": 1796557705159,
+      "order": "normal"
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1796557705159,
+      "end": 1796557705159,
+      "order": "normal"
+    },
+    {
+      "name": "vite:json",
+      "start": 1796557705159,
+      "end": 1796557705159,
+      "order": "normal"
+    },
+    {
+      "name": "vite:worker",
+      "start": 1796557705159,
+      "end": 1796557705159,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "result": "import { createElementVNode as _createElementVNode, openBlock as _openBlock, createElementBlock as _createElementBlock, createCommentVNode as _createCommentVNode, Fragment as _Fragment, normalizeClass as _normalizeClass } from \"vue\"\n\nconst _hoisted_1 = {\n  viewBox: \"0 0 160 200\",\n  class: \"w-full h-full drop-shadow-md\"\n}\nconst _hoisted_2 = { key: 0 }\nconst _hoisted_3 = [\"fill\"]\nconst _hoisted_4 = [\"fill\"]\nconst _hoisted_5 = { key: 1 }\nconst _hoisted_6 = { key: 2 }\nconst _hoisted_7 = [\"src\", \"alt\"]\nconst _hoisted_8 = [\"src\", \"alt\"]\nconst _hoisted_9 = [\"src\", \"alt\"]\n\nimport { computed } from 'vue'\nimport { hostUrl } from '@/common/api'\n\n\nconst _sfc_main = {\n  __name: 'AvatarCanvas',\n  props: {\n  gender: {\n    type: String,\n    default: '남'\n  },\n  equipped: {\n    type: Object,\n    default: () => ({ hair: null, outfit: null, acc: null })\n  },\n  size: {\n    type: String,\n    default: 'md'\n  }\n},\n  setup(__props) {\n\nconst props = __props\n\nconst isFemale = computed(() => props.gender === '여')\n\nconst sizeClass = computed(() => {\n  if (props.size === 'sm') return 'w-20 h-24'\n  if (props.size === 'lg') return 'w-44 h-52'\n  return 'w-32 h-40'\n})\n\nconst resolveImg = (url) => {\n  if (!url) return ''\n  return url.startsWith('http') || url.startsWith('data:') || url.startsWith('/')\n    ? url\n    : `${hostUrl}${url}`\n}\n\nreturn (_ctx, _cache) => {\n  return (_openBlock(), _createElementBlock(\"div\", {\n    class: _normalizeClass(['relative select-none flex items-center justify-center', sizeClass.value])\n  }, [\n    (_openBlock(), _createElementBlock(\"svg\", _hoisted_1, [\n      _cache[21] || (_cache[21] = _createElementVNode(\"ellipse\", {\n        cx: \"80\",\n        cy: \"188\",\n        rx: \"38\",\n        ry: \"8\",\n        fill: \"rgba(15, 23, 42, 0.16)\"\n      }, null, -1)),\n      (isFemale.value && !__props.equipped?.hair)\n        ? (_openBlock(), _createElementBlock(\"g\", _hoisted_2, _cache[0] || (_cache[0] = [\n            _createElementVNode(\"path\", {\n              d: \"M40 70 C34 108, 42 132, 54 136 L106 136 C118 132, 126 108, 120 70 Z\",\n              fill: \"#4A2E2B\"\n            }, null, -1)\n          ])))\n        : _createCommentVNode(\"\", true),\n      _cache[22] || (_cache[22] = _createElementVNode(\"rect\", {\n        x: \"61\",\n        y: \"144\",\n        width: \"14\",\n        height: \"34\",\n        rx: \"7\",\n        fill: \"#FCD5B5\"\n      }, null, -1)),\n      _cache[23] || (_cache[23] = _createElementVNode(\"rect\", {\n        x: \"85\",\n        y: \"144\",\n        width: \"14\",\n        height: \"34\",\n        rx: \"7\",\n        fill: \"#FCD5B5\"\n      }, null, -1)),\n      _createElementVNode(\"ellipse\", {\n        cx: \"68\",\n        cy: \"180\",\n        rx: \"11\",\n        ry: \"6\",\n        fill: isFemale.value ? '#EC4899' : '#1E293B'\n      }, null, 8, _hoisted_3),\n      _createElementVNode(\"ellipse\", {\n        cx: \"92\",\n        cy: \"180\",\n        rx: \"11\",\n        ry: \"6\",\n        fill: isFemale.value ? '#EC4899' : '#1E293B'\n      }, null, 8, _hoisted_4),\n      _cache[24] || (_cache[24] = _createElementVNode(\"rect\", {\n        x: \"38\",\n        y: \"102\",\n        width: \"14\",\n        height: \"38\",\n        rx: \"7\",\n        fill: \"#FCD5B5\"\n      }, null, -1)),\n      _cache[25] || (_cache[25] = _createElementVNode(\"rect\", {\n        x: \"108\",\n        y: \"102\",\n        width: \"14\",\n        height: \"38\",\n        rx: \"7\",\n        fill: \"#FCD5B5\"\n      }, null, -1)),\n      (!__props.equipped?.outfit)\n        ? (_openBlock(), _createElementBlock(\"g\", _hoisted_5, [\n            (isFemale.value)\n              ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [\n                  _cache[1] || (_cache[1] = _createElementVNode(\"path\", {\n                    d: \"M50 100 Q80 94 110 100 L112 130 L48 130 Z\",\n                    fill: \"#FB7185\"\n                  }, null, -1)),\n                  _cache[2] || (_cache[2] = _createElementVNode(\"path\", {\n                    d: \"M48 128 L112 128 L120 156 L40 156 Z\",\n                    fill: \"#F43F5E\"\n                  }, null, -1)),\n                  _cache[3] || (_cache[3] = _createElementVNode(\"path\", {\n                    d: \"M72 99 L80 110 L88 99 Z\",\n                    fill: \"#FFF1F2\"\n                  }, null, -1))\n                ], 64))\n              : (_openBlock(), _createElementBlock(_Fragment, { key: 1 }, [\n                  _cache[4] || (_cache[4] = _createElementVNode(\"path\", {\n                    d: \"M50 100 Q80 94 110 100 L112 136 L48 136 Z\",\n                    fill: \"#3B82F6\"\n                  }, null, -1)),\n                  _cache[5] || (_cache[5] = _createElementVNode(\"path\", {\n                    d: \"M50 134 L110 134 L112 158 L84 158 L80 144 L76 158 L48 158 Z\",\n                    fill: \"#1E3A8A\"\n                  }, null, -1)),\n                  _cache[6] || (_cache[6] = _createElementVNode(\"circle\", {\n                    cx: \"80\",\n                    cy: \"116\",\n                    r: \"6\",\n                    fill: \"#93C5FD\",\n                    opacity: \"0.7\"\n                  }, null, -1))\n                ], 64))\n          ]))\n        : _createCommentVNode(\"\", true),\n      _cache[26] || (_cache[26] = _createElementVNode(\"rect\", {\n        x: \"72\",\n        y: \"86\",\n        width: \"16\",\n        height: \"16\",\n        rx: \"6\",\n        fill: \"#FCD5B5\"\n      }, null, -1)),\n      _cache[27] || (_cache[27] = _createElementVNode(\"circle\", {\n        cx: \"80\",\n        cy: \"64\",\n        r: \"32\",\n        fill: \"#FCD5B5\"\n      }, null, -1)),\n      _cache[28] || (_cache[28] = _createElementVNode(\"circle\", {\n        cx: \"48\",\n        cy: \"66\",\n        r: \"6\",\n        fill: \"#F6C39E\"\n      }, null, -1)),\n      _cache[29] || (_cache[29] = _createElementVNode(\"circle\", {\n        cx: \"112\",\n        cy: \"66\",\n        r: \"6\",\n        fill: \"#F6C39E\"\n      }, null, -1)),\n      _createElementVNode(\"g\", null, [\n        _cache[9] || (_cache[9] = _createElementVNode(\"circle\", {\n          cx: \"68\",\n          cy: \"64\",\n          r: \"4.2\",\n          fill: \"#1E293B\"\n        }, null, -1)),\n        _cache[10] || (_cache[10] = _createElementVNode(\"circle\", {\n          cx: \"92\",\n          cy: \"64\",\n          r: \"4.2\",\n          fill: \"#1E293B\"\n        }, null, -1)),\n        _cache[11] || (_cache[11] = _createElementVNode(\"circle\", {\n          cx: \"69.5\",\n          cy: \"62.5\",\n          r: \"1.4\",\n          fill: \"#FFFFFF\"\n        }, null, -1)),\n        _cache[12] || (_cache[12] = _createElementVNode(\"circle\", {\n          cx: \"93.5\",\n          cy: \"62.5\",\n          r: \"1.4\",\n          fill: \"#FFFFFF\"\n        }, null, -1)),\n        (isFemale.value)\n          ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [\n              _cache[7] || (_cache[7] = _createElementVNode(\"path\", {\n                d: \"M62 60 L66 62\",\n                stroke: \"#1E293B\",\n                \"stroke-width\": \"1.6\",\n                \"stroke-linecap\": \"round\"\n              }, null, -1)),\n              _cache[8] || (_cache[8] = _createElementVNode(\"path\", {\n                d: \"M98 60 L94 62\",\n                stroke: \"#1E293B\",\n                \"stroke-width\": \"1.6\",\n                \"stroke-linecap\": \"round\"\n              }, null, -1))\n            ], 64))\n          : _createCommentVNode(\"\", true),\n        _cache[13] || (_cache[13] = _createElementVNode(\"ellipse\", {\n          cx: \"60\",\n          cy: \"72\",\n          rx: \"5.5\",\n          ry: \"3\",\n          fill: \"#FDA4AF\",\n          opacity: \"0.6\"\n        }, null, -1)),\n        _cache[14] || (_cache[14] = _createElementVNode(\"ellipse\", {\n          cx: \"100\",\n          cy: \"72\",\n          rx: \"5.5\",\n          ry: \"3\",\n          fill: \"#FDA4AF\",\n          opacity: \"0.6\"\n        }, null, -1)),\n        _cache[15] || (_cache[15] = _createElementVNode(\"path\", {\n          d: \"M73 76 Q80 82 87 76\",\n          fill: \"none\",\n          stroke: \"#9F1239\",\n          \"stroke-width\": \"2.4\",\n          \"stroke-linecap\": \"round\"\n        }, null, -1))\n      ]),\n      (!__props.equipped?.hair)\n        ? (_openBlock(), _createElementBlock(\"g\", _hoisted_6, [\n            (isFemale.value)\n              ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [\n                  _cache[16] || (_cache[16] = _createElementVNode(\"path\", {\n                    d: \"M46 60 C46 32, 114 32, 114 60 C104 46, 90 48, 80 54 C70 48, 56 46, 46 60 Z\",\n                    fill: \"#4A2E2B\"\n                  }, null, -1)),\n                  _cache[17] || (_cache[17] = _createElementVNode(\"circle\", {\n                    cx: \"46\",\n                    cy: \"54\",\n                    r: \"5\",\n                    fill: \"#F43F5E\"\n                  }, null, -1)),\n                  _cache[18] || (_cache[18] = _createElementVNode(\"circle\", {\n                    cx: \"114\",\n                    cy: \"54\",\n                    r: \"5\",\n                    fill: \"#F43F5E\"\n                  }, null, -1))\n                ], 64))\n              : (_openBlock(), _createElementBlock(_Fragment, { key: 1 }, [\n                  _cache[19] || (_cache[19] = _createElementVNode(\"path\", {\n                    d: \"M46 58 C46 28, 114 28, 114 58 C104 42, 92 40, 80 46 C68 40, 56 42, 46 58 Z\",\n                    fill: \"#1E293B\"\n                  }, null, -1)),\n                  _cache[20] || (_cache[20] = _createElementVNode(\"path\", {\n                    d: \"M68 34 L76 44 L84 32 L92 44\",\n                    fill: \"none\",\n                    stroke: \"#1E293B\",\n                    \"stroke-width\": \"4\",\n                    \"stroke-linecap\": \"round\",\n                    \"stroke-linejoin\": \"round\"\n                  }, null, -1))\n                ], 64))\n          ]))\n        : _createCommentVNode(\"\", true)\n    ])),\n    (__props.equipped?.outfit?.image_url)\n      ? (_openBlock(), _createElementBlock(\"img\", {\n          key: 0,\n          src: resolveImg(__props.equipped.outfit.image_url),\n          alt: __props.equipped.outfit.item_name,\n          class: \"absolute left-1/2 -translate-x-1/2 top-[46%] w-[56%] h-[38%] object-contain pointer-events-none z-10 drop-shadow\"\n        }, null, 8, _hoisted_7))\n      : _createCommentVNode(\"\", true),\n    (__props.equipped?.hair?.image_url)\n      ? (_openBlock(), _createElementBlock(\"img\", {\n          key: 1,\n          src: resolveImg(__props.equipped.hair.image_url),\n          alt: __props.equipped.hair.item_name,\n          class: \"absolute left-1/2 -translate-x-1/2 top-[4%] w-[62%] h-[42%] object-contain pointer-events-none z-20 drop-shadow\"\n        }, null, 8, _hoisted_8))\n      : _createCommentVNode(\"\", true),\n    (__props.equipped?.acc?.image_url)\n      ? (_openBlock(), _createElementBlock(\"img\", {\n          key: 2,\n          src: resolveImg(__props.equipped.acc.image_url),\n          alt: __props.equipped.acc.item_name,\n          class: \"absolute left-1/2 -translate-x-1/2 top-[-2%] w-[46%] h-[32%] object-contain pointer-events-none z-30 drop-shadow\"\n        }, null, 8, _hoisted_9))\n      : _createCommentVNode(\"\", true)\n  ], 2))\n}\n}\n\n}\n\n\n\nexport default _sfc_main",
+      "start": 1796557705159,
+      "end": 1796557705165,
+      "order": "normal",
+      "sourcemaps": {
+        "mappings": ""
+      }
+    },
+    {
+      "name": "vite:vue-jsx",
+      "start": 1796557705165,
+      "end": 1796557705165,
+      "order": "normal"
+    },
+    {
+      "name": "replace",
+      "start": 1796557705165,
+      "end": 1796557705165,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1796557705165,
+      "end": 1796557705165,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:chunk-error",
+      "start": 1796557705165,
+      "end": 1796557705165,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1796557705165,
+      "end": 1796557705165,
+      "order": "normal"
+    },
+    {
+      "name": "replace",
+      "start": 1796557705165,
+      "end": 1796557705166,
+      "order": "normal"
+    },
+    {
+      "name": "ssr-styles",
+      "start": 1796557705166,
+      "end": 1796557705166,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1796557705211,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "vite:css-post",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "vite:build-html",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "vite:worker-import-meta-url",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "vite:asset-import-meta-url",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "commonjs",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "vite:dynamic-import-vars",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "vite:import-glob",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:composable-keys",
+      "start": 1796557705215,
+      "end": 1796557705215,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1796557705215,
+      "end": 1796557705234,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1796557705234,
+      "end": 1796557705234,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:pages-macros-transform",
+      "start": 1796557705234,
+      "end": 1796557705234,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1796557705234,
+      "end": 1796557705234,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:route-injection-plugin",
+      "start": 1796557705234,
+      "end": 1796557705234,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1796557705234,
+      "end": 1796557705235,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-composables:transform",
+      "start": 1796557705235,
+      "end": 1796557705235,
+      "order": "post"
+    },
+    {
+      "name": "vite:build-import-analysis",
+      "start": 1796557705235,
+      "end": 1796557705235,
+      "order": "normal"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1796557705235,
+      "end": 1796557705235,
+      "order": "normal"
+    }
+  ]
+}

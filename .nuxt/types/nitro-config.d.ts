@@ -3,7 +3,7 @@
 // App Config
 import type { Defu } from 'defu'
 
-import type { default as appConfig0 } from "/Users/jang-yeong-ug/Documents/zooper/app.config";
+import type { default as appConfig0 } from "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/app.config";
 
 type UserAppConfig = Defu<{}, [typeof appConfig0]>
 

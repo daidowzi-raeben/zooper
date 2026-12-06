@@ -4,7 +4,7 @@ import { defuFn } from 'defu'
 
 const inlineConfig = {
   "nuxt": {
-    "buildId": "9d18d93e-ad07-4857-95f4-a2bb8023f6c6"
+    "buildId": "87d496aa-2041-40a6-9a58-f0ac6f5ce311"
   },
   "ui": {
     "primary": "green",
@@ -40,6 +40,6 @@ if (import.meta.hot) {
   })
 }
 
-import cfg0 from "/Users/jang-yeong-ug/Documents/zooper/app.config.ts"
+import cfg0 from "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/app.config.ts"
 
 export default /*@__PURE__*/ defuFn(cfg0, inlineConfig)

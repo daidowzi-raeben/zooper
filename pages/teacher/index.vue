@@ -1090,6 +1090,8 @@ const onSelectSchool = (school) => {
           class="rounded-xl px-6 py-2 shadow-md shadow-purple-100 font-bold" />
         <UButton label="학생 QR 전체 인쇄" icon="i-heroicons-printer" color="white" variant="solid" @click="printStudentQR"
           class="rounded-xl px-4 py-2 shadow-sm border-gray-200" />
+        <UButton v-if="teacherInfo?.mb_email === 'admin@korea.kr'" label="아바타 아이템 관리" icon="i-heroicons-sparkles"
+          color="amber" to="/teacher/avatar" class="rounded-xl px-5 py-2 shadow-md shadow-amber-100 font-bold" />
       </div>
 
       <!-- 📊 핵심 대시보드 카드 -->

@@ -1,0 +1,222 @@
+{
+  "resolvedId": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@popperjs/core/lib/dom-utils/getScrollParent.js",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "import getParentNode from \"./getParentNode.js\";\nimport isScrollParent from \"./isScrollParent.js\";\nimport getNodeName from \"./getNodeName.js\";\nimport { isHTMLElement } from \"./instanceOf.js\";\nexport default function getScrollParent(node) {\n  if (['html', 'body', '#document'].indexOf(getNodeName(node)) >= 0) {\n    // $FlowFixMe[incompatible-return]: assume body is always available\n    return node.ownerDocument.body;\n  }\n\n  if (isHTMLElement(node) && isScrollParent(node)) {\n    return node;\n  }\n\n  return getScrollParent(getParentNode(node));\n}",
+      "start": 1796557730270,
+      "end": 1796557730697,
+      "sourcemaps": null
+    },
+    {
+      "name": "nuxt:layer-aliasing",
+      "start": 1796557730697,
+      "end": 1796557730697,
+      "order": "pre"
+    },
+    {
+      "name": "nuxt:server-devonly:transform",
+      "start": 1796557730697,
+      "end": 1796557730697,
+      "order": "pre"
+    },
+    {
+      "name": "content-slot",
+      "start": 1796557730697,
+      "end": 1796557730697,
+      "order": "pre"
+    },
+    {
+      "name": "fontaine-transform",
+      "start": 1796557730697,
+      "end": 1796557730697,
+      "order": "pre"
+    },
+    {
+      "name": "nuxt:client-fallback-auto-id",
+      "start": 1796557730697,
+      "end": 1796557730698,
+      "order": "pre"
+    },
+    {
+      "name": "vite:css",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "vite:json",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "vite:worker",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue-jsx",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "replace",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:chunk-error",
+      "start": 1796557730698,
+      "end": 1796557730698,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1796557730698,
+      "end": 1796557730699,
+      "order": "normal"
+    },
+    {
+      "name": "replace",
+      "start": 1796557730699,
+      "end": 1796557730699,
+      "order": "normal"
+    },
+    {
+      "name": "ssr-styles",
+      "start": 1796557730699,
+      "end": 1796557730699,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1796557730700,
+      "end": 1796557730700,
+      "order": "normal"
+    },
+    {
+      "name": "vite:css-post",
+      "start": 1796557730700,
+      "end": 1796557730700,
+      "order": "normal"
+    },
+    {
+      "name": "vite:build-html",
+      "start": 1796557730700,
+      "end": 1796557730700,
+      "order": "normal"
+    },
+    {
+      "name": "vite:worker-import-meta-url",
+      "start": 1796557730700,
+      "end": 1796557730700,
+      "order": "normal"
+    },
+    {
+      "name": "vite:asset-import-meta-url",
+      "start": 1796557730700,
+      "end": 1796557730700,
+      "order": "normal"
+    },
+    {
+      "name": "commonjs",
+      "start": 1796557730700,
+      "end": 1796557730701,
+      "order": "normal"
+    },
+    {
+      "name": "vite:dynamic-import-vars",
+      "start": 1796557730701,
+      "end": 1796557730701,
+      "order": "normal"
+    },
+    {
+      "name": "vite:import-glob",
+      "start": 1796557730701,
+      "end": 1796557730701,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:composable-keys",
+      "start": 1796557730701,
+      "end": 1796557730701,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1796557730701,
+      "end": 1796557730701,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1796557730701,
+      "end": 1796557730701,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:pages-macros-transform",
+      "start": 1796557730701,
+      "end": 1796557730701,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1796557730701,
+      "end": 1796557730702,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:route-injection-plugin",
+      "start": 1796557730702,
+      "end": 1796557730702,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1796557730702,
+      "end": 1796557730702,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-composables:transform",
+      "start": 1796557730702,
+      "end": 1796557730702,
+      "order": "post"
+    },
+    {
+      "name": "vite:build-import-analysis",
+      "start": 1796557730702,
+      "end": 1796557730702,
+      "order": "normal"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1796557730702,
+      "end": 1796557730702,
+      "order": "normal"
+    }
+  ]
+}

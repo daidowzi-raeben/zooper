@@ -1,4 +1,4 @@
-import { getQuery, createError } from 'file:///Users/jang-yeong-ug/Documents/zooper/node_modules/h3/dist/index.mjs';
+import { getQuery, createError } from 'file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/h3/dist/index.mjs';
 
 function jsonParse(value) {
   return JSON.parse(value, regExpReviver);

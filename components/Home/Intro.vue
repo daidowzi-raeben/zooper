@@ -1,8 +1,10 @@
 <script setup>
 
 import { apiPost, apiPoint, hostUrl } from '@/common/api'
+import { QrcodeStream } from 'vue-qrcode-reader'
 import logo from '@/common/img/sunny_logo.png'
 import { allergyMap } from '@/common/allergy'
+const toast = useToast()
 const logout = () => {
   if (confirm('로그아웃 하시겠습니까?')) {
     sessionStorage.clear()
@@ -111,10 +113,92 @@ const fetchStudentInfo = async () => {
   }
 }
 
+const isAvatarFeatureEnabled = computed(() => student.value?.teacher_email === 'admin@korea.kr')
+const avatarState = ref({
+  gender: '남',
+  equipped: { hair: null, outfit: null, acc: null },
+  logs: []
+})
+const isAvatarQrModalOpen = ref(false)
+const manualQrCode = ref('')
+const isEquippingQr = ref(false)
+
+const fetchAvatar = async () => {
+  if (!isAvatarFeatureEnabled.value || !student.value?.idnt_code) return
+  const res = await apiPost('avatar.php', {
+    mode: 'getStudentAvatar',
+    idnt_code: student.value.idnt_code
+  })
+  if (res.result === 'SUCCESS' && res.data) {
+    avatarState.value = res.data
+  }
+}
+
+const changeAvatarGender = async (gender) => {
+  if (!isAvatarFeatureEnabled.value) return
+  const res = await apiPost('avatar.php', {
+    mode: 'setGender',
+    idnt_code: student.value.idnt_code,
+    gender
+  })
+  if (res.result === 'SUCCESS' && res.data) {
+    avatarState.value = res.data
+    toast.add({ title: `아바타가 ${gender}학생 스타일로 변경되었습니다.`, color: 'blue' })
+  }
+}
+
+const equipAvatarByQr = async (code) => {
+  const trimmed = String(code || '').trim()
+  if (!trimmed || isEquippingQr.value) return
+  isEquippingQr.value = true
+  try {
+    const res = await apiPost('avatar.php', {
+      mode: 'equipByQr',
+      idnt_code: student.value.idnt_code,
+      qr_code: trimmed
+    })
+    if (res.result === 'SUCCESS') {
+      avatarState.value = res.data
+      manualQrCode.value = ''
+      isAvatarQrModalOpen.value = false
+      toast.add({ title: res.message || '아바타 아이템 장착 완료!', color: 'green' })
+    } else {
+      toast.add({ title: res.message || '장착에 실패했습니다.', color: 'red' })
+    }
+  } finally {
+    isEquippingQr.value = false
+  }
+}
+
+const onAvatarQrDetect = (detectedCodes) => {
+  if (!detectedCodes || detectedCodes.length === 0) return
+  const rawValue = detectedCodes[0]?.rawValue
+  if (rawValue) {
+    equipAvatarByQr(rawValue)
+  }
+}
+
+const onAvatarQrError = (err) => {
+  console.error('Avatar QR scan error:', err)
+}
+
+const unequipAvatarSlot = async (category) => {
+  const res = await apiPost('avatar.php', {
+    mode: 'unequipSlot',
+    idnt_code: student.value.idnt_code,
+    category
+  })
+  if (res.result === 'SUCCESS' && res.data) {
+    avatarState.value = res.data
+    toast.add({ title: '장착이 해제되었습니다.', color: 'gray' })
+  }
+}
+
 onMounted(async () => {
   student.value = JSON.parse(sessionStorage.getItem('student')) || {}
   teacher.value = student.value?.teacher
   await fetchStudentInfo()
+  await fetchAvatar()
   memberPoint.value = await apiPoint()
   fetchStoreItems()
   await isHope()
@@ -537,7 +621,52 @@ watch([amount, selectedDepositIdx], () => {
 
       <div class="relative z-10 p-8 flex flex-col items-center">
         <!-- 프로필 섹션 -->
-        <div class="mb-6 relative group">
+        <div v-if="isAvatarFeatureEnabled" class="mb-5 flex flex-col items-center gap-3 w-full">
+          <div class="bg-white/15 backdrop-blur-md rounded-[32px] p-4 border border-white/25 shadow-xl flex flex-col items-center">
+            <AvatarCanvas :gender="avatarState.gender" :equipped="avatarState.equipped" size="md" />
+            <div class="flex items-center gap-2 mt-2">
+              <div class="flex bg-black/20 p-0.5 rounded-full">
+                <button
+                  @click="changeAvatarGender('남')"
+                  :class="['px-3 py-1 rounded-full text-[11px] font-black transition-all', avatarState.gender === '남' ? 'bg-white text-blue-700 shadow' : 'text-white/70']"
+                >남</button>
+                <button
+                  @click="changeAvatarGender('여')"
+                  :class="['px-3 py-1 rounded-full text-[11px] font-black transition-all', avatarState.gender === '여' ? 'bg-white text-pink-600 shadow' : 'text-white/70']"
+                >여</button>
+              </div>
+              <button
+                @click="isAvatarQrModalOpen = true"
+                class="px-3.5 py-1.5 rounded-full bg-amber-400 hover:bg-amber-300 text-amber-950 text-[11px] font-black shadow flex items-center gap-1 transition-all active:scale-95"
+              >
+                <span class="i-heroicons-qr-code w-3.5 h-3.5" />
+                QR 아이템 장착
+              </button>
+            </div>
+          </div>
+
+          <!-- 장착 슬롯 요약 (클릭 시 해제) -->
+          <div class="flex flex-wrap justify-center gap-1.5">
+            <button
+              v-for="slot in [
+                { key: 'hair', label: '헤어' },
+                { key: 'outfit', label: '의상' },
+                { key: 'acc', label: '악세' }
+              ]"
+              :key="slot.key"
+              @click="avatarState.equipped?.[slot.key] && unequipAvatarSlot(slot.key)"
+              :class="['px-2.5 py-1 rounded-full text-[10px] font-bold border transition-all',
+                avatarState.equipped?.[slot.key]
+                  ? 'bg-white/25 border-white/40 text-white hover:bg-rose-500/40'
+                  : 'bg-white/5 border-white/15 text-white/50 cursor-default']"
+            >
+              {{ slot.label }}: {{ avatarState.equipped?.[slot.key]?.item_name || '기본' }}
+              <span v-if="avatarState.equipped?.[slot.key]" class="ml-1 opacity-80">×</span>
+            </button>
+          </div>
+        </div>
+
+        <div v-else class="mb-6 relative group">
           <div
             class="absolute inset-0 bg-white/30 blur-2xl rounded-full scale-125 opacity-0 group-hover:opacity-100 transition-opacity">
           </div>
@@ -972,6 +1101,28 @@ watch([amount, selectedDepositIdx], () => {
           <!-- <UButton label="함께 모험 떠나기" size="xl" color="white" variant="solid"
             class="w-full rounded-[24px] h-16 font-black text-blue-900 shadow-xl shadow-indigo-900/50 hover:bg-white transition-all active:scale-95"
             @click="isOpenFriendModal = false" /> -->
+        </div>
+      </div>
+    </UModal>
+
+    <!-- 🃏 아바타 QR 아이템 장착 모달 -->
+    <UModal v-model="isAvatarQrModalOpen">
+      <div class="p-6 space-y-5">
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="text-lg font-black text-gray-800">아바타 카드 QR 스캔</h3>
+            <p class="text-xs text-gray-500 font-medium">카드를 스캔하면 즉시 장착됩니다. (같은 부위는 마지막 카드 적용)</p>
+          </div>
+          <UButton icon="i-heroicons-x-mark" color="gray" variant="ghost" @click="isAvatarQrModalOpen = false" />
+        </div>
+
+        <div class="relative w-full aspect-square max-w-xs mx-auto rounded-3xl overflow-hidden border-4 border-amber-400/50 bg-black">
+          <QrcodeStream v-if="isAvatarQrModalOpen" @detect="onAvatarQrDetect" @error="onAvatarQrError" />
+        </div>
+
+        <div class="flex gap-2 pt-2 border-t border-gray-100">
+          <UInput v-model="manualQrCode" placeholder="QR 코드 직접 입력 (예: JLY_AVT_...)" class="flex-1" />
+          <UButton label="장착" color="amber" :loading="isEquippingQr" class="font-black" @click="equipAvatarByQr(manualQrCode)" />
         </div>
       </div>
     </UModal>

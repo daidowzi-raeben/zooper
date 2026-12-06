@@ -1,1 +1,1 @@
-export { default } from "/Users/jang-yeong-ug/Documents/zooper/node_modules/@nuxt/image/dist/runtime/components/nuxt-img"
+export { default } from "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/image/dist/runtime/components/nuxt-img"

@@ -1,0 +1,17 @@
+{
+  "resolvedId": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/font-fallbacks.css",
+  "transforms": [
+    {
+      "name": "__load__",
+      "result": "",
+      "start": 1796557680315,
+      "end": 1796557680315
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1796557680315,
+      "end": 1796557680315,
+      "order": "normal"
+    }
+  ]
+}

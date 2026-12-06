@@ -1,0 +1,11 @@
+{
+  "resolvedId": "\u0000/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/xlsx/dist/xlsx.full.min.js?commonjs-module",
+  "transforms": [
+    {
+      "name": "commonjs",
+      "result": "var xlsx_full_min = {exports: {}}; export {xlsx_full_min as __module}",
+      "start": 1796557724104,
+      "end": 1796557724105
+    }
+  ]
+}

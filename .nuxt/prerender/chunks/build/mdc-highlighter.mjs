@@ -1,5 +1,5 @@
 import { getMdcConfigs } from './mdc-configs.mjs';
-import { createWasmOnigEngine } from 'file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/engine-oniguruma.mjs';
+import { createWasmOnigEngine } from 'file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/engine-oniguruma.mjs';
 
 function createShikiHighlighter({
   langs = [],
@@ -13,8 +13,8 @@ function createShikiHighlighter({
   let shiki;
   let configs;
   async function _getShiki() {
-    const { createHighlighterCore, addClassToHast, isSpecialLang, isSpecialTheme } = await import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/core.mjs');
-    const { transformerNotationDiff, transformerNotationErrorLevel, transformerNotationFocus, transformerNotationHighlight } = await import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/@shikijs/transformers/dist/index.mjs');
+    const { createHighlighterCore, addClassToHast, isSpecialLang, isSpecialTheme } = await import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/core.mjs');
+    const { transformerNotationDiff, transformerNotationErrorLevel, transformerNotationFocus, transformerNotationHighlight } = await import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/@shikijs/transformers/dist/index.mjs');
     const shiki2 = await createHighlighterCore({
       langs,
       themes,
@@ -173,32 +173,32 @@ function createShikiHighlighter({
 }
 
 const bundledLangs = {
-"javascript": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/javascript.mjs'),
-"js": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/javascript.mjs'),
-"jsx": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/jsx.mjs'),
-"json": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/json.mjs'),
-"typescript": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/typescript.mjs'),
-"ts": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/typescript.mjs'),
-"tsx": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/tsx.mjs'),
-"vue": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/vue.mjs'),
-"css": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/css.mjs'),
-"html": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/html.mjs'),
-"shellscript": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/shellscript.mjs'),
-"bash": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/shellscript.mjs'),
-"sh": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/shellscript.mjs'),
-"shell": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/shellscript.mjs'),
-"zsh": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/shellscript.mjs'),
-"markdown": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/markdown.mjs'),
-"md": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/markdown.mjs'),
-"mdc": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/mdc.mjs'),
-"yaml": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/yaml.mjs'),
-"yml": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/langs/yaml.mjs'),
+"javascript": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/javascript.mjs'),
+"js": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/javascript.mjs'),
+"jsx": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/jsx.mjs'),
+"json": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/json.mjs'),
+"typescript": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/typescript.mjs'),
+"ts": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/typescript.mjs'),
+"tsx": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/tsx.mjs'),
+"vue": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/vue.mjs'),
+"css": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/css.mjs'),
+"html": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/html.mjs'),
+"shellscript": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/shellscript.mjs'),
+"bash": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/shellscript.mjs'),
+"sh": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/shellscript.mjs'),
+"shell": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/shellscript.mjs'),
+"zsh": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/shellscript.mjs'),
+"markdown": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/markdown.mjs'),
+"md": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/markdown.mjs'),
+"mdc": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/mdc.mjs'),
+"yaml": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/yaml.mjs'),
+"yml": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/langs/yaml.mjs'),
 };
 const bundledThemes = {
-"github-dark": () => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/themes/github-dark.mjs').then(r => r.default),
+"github-dark": () => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/themes/github-dark.mjs').then(r => r.default),
 };
 const options = {};
-const engine = createWasmOnigEngine(() => import('file:///Users/jang-yeong-ug/Documents/zooper/node_modules/shiki/dist/wasm.mjs'));
+const engine = createWasmOnigEngine(() => import('file:///Users/jang-yeong-ug/Documents/project_jangmang/%E1%84%8C%E1%85%A6%E1%86%AF%E1%84%85%E1%85%B5/front/node_modules/shiki/dist/wasm.mjs'));
 const highlighter = createShikiHighlighter({ bundledLangs, bundledThemes, options, getMdcConfigs, engine });
 
 export { createShikiHighlighter, highlighter as default };
