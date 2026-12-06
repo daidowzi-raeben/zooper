@@ -4,105 +4,105 @@
     {
       "name": "vite:load-fallback",
       "result": "import { createError, showError } from \"#app/composables/error\";\nimport { useNuxtApp } from \"#app/nuxt\";\nimport { defineNuxtRouteMiddleware, useRouter } from \"#app/composables/router\";\nexport default defineNuxtRouteMiddleware(async (to) => {\n  if (!to.meta?.validate) {\n    return;\n  }\n  const nuxtApp = useNuxtApp();\n  const router = useRouter();\n  const result = await Promise.resolve(to.meta.validate(to));\n  if (result === true) {\n    return;\n  }\n  if (import.meta.server) {\n    return result;\n  }\n  const error = createError({\n    statusCode: 404,\n    statusMessage: `Page Not Found: ${to.fullPath}`,\n    data: {\n      path: to.fullPath\n    }\n  });\n  const unsub = router.beforeResolve((final) => {\n    unsub();\n    if (final === to) {\n      const unsub2 = router.afterEach(async () => {\n        unsub2();\n        await nuxtApp.runWithContext(() => showError(error));\n        window.history.pushState({}, \"\", to.fullPath);\n      });\n      return false;\n    }\n  });\n});\n",
-      "start": 1796557698017,
-      "end": 1796557701951,
+      "start": 1796559997718,
+      "end": 1796559998046,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796557701951,
-      "end": 1796557701951,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796557701951,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "vite:vue",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998046,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796557701952,
-      "end": 1796557701952,
+      "start": 1796559998046,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "replace",
       "result": "import { createError, showError } from \"#app/composables/error\";\nimport { useNuxtApp } from \"#app/nuxt\";\nimport { defineNuxtRouteMiddleware, useRouter } from \"#app/composables/router\";\nexport default defineNuxtRouteMiddleware(async (to) => {\n  if (!to.meta?.validate) {\n    return;\n  }\n  const nuxtApp = useNuxtApp();\n  const router = useRouter();\n  const result = await Promise.resolve(to.meta.validate(to));\n  if (result === true) {\n    return;\n  }\n  if (false) {\n    return result;\n  }\n  const error = createError({\n    statusCode: 404,\n    statusMessage: `Page Not Found: ${to.fullPath}`,\n    data: {\n      path: to.fullPath\n    }\n  });\n  const unsub = router.beforeResolve((final) => {\n    unsub();\n    if (final === to) {\n      const unsub2 = router.afterEach(async () => {\n        unsub2();\n        await nuxtApp.runWithContext(() => showError(error));\n        window.history.pushState({}, \"\", to.fullPath);\n      });\n      return false;\n    }\n  });\n});\n",
-      "start": 1796557701952,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal",
       "sourcemaps": {
         "version": 3,
@@ -115,75 +115,75 @@
     },
     {
       "name": "ssr-styles",
-      "start": 1796557701953,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796557701953,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796557701953,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796557701953,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796557701953,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796557701953,
-      "end": 1796557701953,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796557701953,
-      "end": 1796557701955,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796557701955,
-      "end": 1796557701955,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796557701955,
-      "end": 1796557701955,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796557701955,
-      "end": 1796557701955,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796557701955,
-      "end": 1796557701955,
+      "start": 1796559998047,
+      "end": 1796559998047,
       "order": "post"
     },
     {
       "name": "unctx:transform",
       "result": "/* _processed_nuxt_unctx_transform */\nimport { executeAsync as __executeAsync } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/unctx/dist/index.mjs\";import { createError, showError } from \"#app/composables/error\";\nimport { useNuxtApp } from \"#app/nuxt\";\nimport { defineNuxtRouteMiddleware, useRouter } from \"#app/composables/router\";\nexport default defineNuxtRouteMiddleware(async (to) => {let __temp, __restore;\n  if (!to.meta?.validate) {\n    return;\n  }\n  const nuxtApp = useNuxtApp();\n  const router = useRouter();\n  const result = (([__temp,__restore]=__executeAsync(()=>Promise.resolve(to.meta.validate(to)))),__temp=await __temp,__restore(),__temp);\n  if (result === true) {\n    return;\n  }\n  if (false) {\n    return result;\n  }\n  const error = createError({\n    statusCode: 404,\n    statusMessage: `Page Not Found: ${to.fullPath}`,\n    data: {\n      path: to.fullPath\n    }\n  });\n  const unsub = router.beforeResolve((final) => {\n    unsub();\n    if (final === to) {\n      const unsub2 = router.afterEach(async () => {\n        unsub2();\n        await nuxtApp.runWithContext(() => showError(error));\n        window.history.pushState({}, \"\", to.fullPath);\n      });\n      return false;\n    }\n  });\n},1);\n",
-      "start": 1796557701955,
-      "end": 1796557702004,
+      "start": 1796559998047,
+      "end": 1796559998048,
       "order": "post",
       "sourcemaps": {
         "version": 3,
@@ -196,44 +196,44 @@
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796557702004,
-      "end": 1796557702004,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796557702004,
-      "end": 1796557702005,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796557702005,
-      "end": 1796557702005,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796557702005,
-      "end": 1796557702005,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796557702005,
-      "end": 1796557702006,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796557702011,
-      "end": 1796557702011,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796557702011,
-      "end": 1796557702011,
+      "start": 1796559998048,
+      "end": 1796559998048,
       "order": "normal"
     }
   ]

@@ -1595,16 +1595,6 @@ export default {
                                     }
                                   }
                                 },
-                                "title": {
-                                  "name": "title",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -1627,6 +1617,16 @@ export default {
                                 },
                                 "_path": {
                                   "name": "_path",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
+                                "title": {
+                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -3486,16 +3486,6 @@ export default {
                                 }
                               }
                             },
-                            "title": {
-                              "name": "title",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -3518,6 +3508,16 @@ export default {
                             },
                             "_path": {
                               "name": "_path",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
+                            "title": {
+                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -4571,16 +4571,6 @@ export default {
                                     }
                                   }
                                 },
-                                "title": {
-                                  "name": "title",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -4603,6 +4593,16 @@ export default {
                                 },
                                 "_path": {
                                   "name": "_path",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
+                                "title": {
+                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -6391,16 +6391,6 @@ export default {
                                 }
                               }
                             },
-                            "title": {
-                              "name": "title",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -6423,6 +6413,16 @@ export default {
                             },
                             "_path": {
                               "name": "_path",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
+                            "title": {
+                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -70007,8 +70007,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ indicator?: { percent: number; value: number; } | undefined; label?: { percent: number; value: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@608": {
-                                                                                                        "name": "__@SlotSymbol@608",
+                                                                                                      "__@SlotSymbol@613": {
+                                                                                                        "name": "__@SlotSymbol@613",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -71621,8 +71621,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ default?: any[] | undefined; indicator?: { percent: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@608": {
-                                                                                                        "name": "__@SlotSymbol@608",
+                                                                                                      "__@SlotSymbol@613": {
+                                                                                                        "name": "__@SlotSymbol@613",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -119636,16 +119636,6 @@ export default {
                                                                                                                               }
                                                                                                                             }
                                                                                                                           },
-                                                                                                                          "title": {
-                                                                                                                            "name": "title",
-                                                                                                                            "global": false,
-                                                                                                                            "description": "",
-                                                                                                                            "tags": [],
-                                                                                                                            "required": false,
-                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                                                                                                            "declarations": [],
-                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                                                                                                          },
                                                                                                                           "_id": {
                                                                                                                             "name": "_id",
                                                                                                                             "global": false,
@@ -119668,6 +119658,16 @@ export default {
                                                                                                                           },
                                                                                                                           "_path": {
                                                                                                                             "name": "_path",
+                                                                                                                            "global": false,
+                                                                                                                            "description": "",
+                                                                                                                            "tags": [],
+                                                                                                                            "required": false,
+                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                                                                                                            "declarations": [],
+                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                                                                                                          },
+                                                                                                                          "title": {
+                                                                                                                            "name": "title",
                                                                                                                             "global": false,
                                                                                                                             "description": "",
                                                                                                                             "tags": [],
@@ -132498,7 +132498,7 @@ export default {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "{ meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
+                                                                                              "type": "{ code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -132510,10 +132510,10 @@ export default {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "{ meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
+                                                                                                "type": "{ code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
-                                                                                                  "1": "{ meta: string; code: string; language: string; filename: string; highlights: number[]; }"
+                                                                                                  "1": "{ code: string; language: string; filename: string; highlights: number[]; meta: string; }"
                                                                                                 }
                                                                                               }
                                                                                             },
@@ -134966,7 +134966,7 @@ export default {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "{ class: string; style: string | Record<string, any>; meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
+                                                                                              "type": "{ class: string; style: string | Record<string, any>; code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -134978,10 +134978,10 @@ export default {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "{ class: string; style: string | Record<string, any>; meta: string; code: string; language: string; filename: string; highlights: number[]; } | undefined",
+                                                                                                "type": "{ class: string; style: string | Record<string, any>; code: string; language: string; filename: string; highlights: number[]; meta: string; } | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
-                                                                                                  "1": "{ class: string; style: string | Record<string, any>; meta: string; code: string; language: string; filename: string; highlights: number[]; }"
+                                                                                                  "1": "{ class: string; style: string | Record<string, any>; code: string; language: string; filename: string; highlights: number[]; meta: string; }"
                                                                                                 }
                                                                                               }
                                                                                             },
@@ -201402,6 +201402,24 @@ export default {
                                                       ],
                                                       "schema": "string"
                                                     },
+                                                    "meta": {
+                                                      "name": "meta",
+                                                      "global": false,
+                                                      "description": "Merged `meta` properties from all the matched route records.",
+                                                      "tags": [],
+                                                      "required": true,
+                                                      "type": "RouteMeta",
+                                                      "declarations": [
+                                                        {
+                                                          "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
+                                                          "range": [
+                                                            7830,
+                                                            7846
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "schema": "RouteMeta"
+                                                    },
                                                     "name": {
                                                       "name": "name",
                                                       "global": false,
@@ -201446,24 +201464,6 @@ export default {
                                                         }
                                                       ],
                                                       "schema": "RouteParams"
-                                                    },
-                                                    "meta": {
-                                                      "name": "meta",
-                                                      "global": false,
-                                                      "description": "Merged `meta` properties from all the matched route records.",
-                                                      "tags": [],
-                                                      "required": true,
-                                                      "type": "RouteMeta",
-                                                      "declarations": [
-                                                        {
-                                                          "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
-                                                          "range": [
-                                                            7830,
-                                                            7846
-                                                          ]
-                                                        }
-                                                      ],
-                                                      "schema": "RouteMeta"
                                                     }
                                                   }
                                                 }
@@ -201487,6 +201487,24 @@ export default {
                                               }
                                             ],
                                             "schema": "string"
+                                          },
+                                          "meta": {
+                                            "name": "meta",
+                                            "global": false,
+                                            "description": "Merged `meta` properties from all the matched route records.",
+                                            "tags": [],
+                                            "required": true,
+                                            "type": "RouteMeta",
+                                            "declarations": [
+                                              {
+                                                "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
+                                                "range": [
+                                                  7830,
+                                                  7846
+                                                ]
+                                              }
+                                            ],
+                                            "schema": "RouteMeta"
                                           },
                                           "name": {
                                             "name": "name",
@@ -201523,24 +201541,6 @@ export default {
                                               }
                                             ],
                                             "schema": "RouteParams"
-                                          },
-                                          "meta": {
-                                            "name": "meta",
-                                            "global": false,
-                                            "description": "Merged `meta` properties from all the matched route records.",
-                                            "tags": [],
-                                            "required": true,
-                                            "type": "RouteMeta",
-                                            "declarations": [
-                                              {
-                                                "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/vue-router/dist/vue-router.d.ts",
-                                                "range": [
-                                                  7830,
-                                                  7846
-                                                ]
-                                              }
-                                            ],
-                                            "schema": "RouteMeta"
                                           }
                                         }
                                       }
@@ -214373,32 +214373,6 @@ export default {
       "type": 1,
       "props": [
         {
-          "name": "meta",
-          "global": false,
-          "description": "",
-          "tags": [],
-          "required": false,
-          "type": "string | undefined",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
-              "range": [
-                313,
-                360
-              ]
-            }
-          ],
-          "schema": {
-            "kind": "enum",
-            "type": "string | undefined",
-            "schema": {
-              "0": "undefined",
-              "1": "string"
-            }
-          },
-          "default": "null"
-        },
-        {
           "name": "code",
           "global": false,
           "description": "",
@@ -214507,6 +214481,32 @@ export default {
             }
           },
           "default": "[]"
+        },
+        {
+          "name": "meta",
+          "global": false,
+          "description": "",
+          "tags": [],
+          "required": false,
+          "type": "string | undefined",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
+              "range": [
+                313,
+                360
+              ]
+            }
+          ],
+          "schema": {
+            "kind": "enum",
+            "type": "string | undefined",
+            "schema": {
+              "0": "undefined",
+              "1": "string"
+            }
+          },
+          "default": "null"
         }
       ],
       "slots": [
@@ -214564,21 +214564,6 @@ export default {
               }
             }
           }
-        },
-        {
-          "name": "meta",
-          "type": "string",
-          "description": "",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
-              "range": [
-                313,
-                360
-              ]
-            }
-          ],
-          "schema": "string"
         },
         {
           "name": "code",
@@ -214645,6 +214630,21 @@ export default {
               "0": "number"
             }
           }
+        },
+        {
+          "name": "meta",
+          "type": "string",
+          "description": "",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
+              "range": [
+                313,
+                360
+              ]
+            }
+          ],
+          "schema": "string"
         }
       ]
     }
@@ -214741,32 +214741,6 @@ export default {
       "type": 1,
       "props": [
         {
-          "name": "meta",
-          "global": false,
-          "description": "",
-          "tags": [],
-          "required": false,
-          "type": "string | undefined",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
-              "range": [
-                485,
-                532
-              ]
-            }
-          ],
-          "schema": {
-            "kind": "enum",
-            "type": "string | undefined",
-            "schema": {
-              "0": "undefined",
-              "1": "string"
-            }
-          },
-          "default": "null"
-        },
-        {
           "name": "code",
           "global": false,
           "description": "",
@@ -214875,6 +214849,32 @@ export default {
             }
           },
           "default": "[]"
+        },
+        {
+          "name": "meta",
+          "global": false,
+          "description": "",
+          "tags": [],
+          "required": false,
+          "type": "string | undefined",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
+              "range": [
+                485,
+                532
+              ]
+            }
+          ],
+          "schema": {
+            "kind": "enum",
+            "type": "string | undefined",
+            "schema": {
+              "0": "undefined",
+              "1": "string"
+            }
+          },
+          "default": "null"
         }
       ],
       "slots": [
@@ -214971,21 +214971,6 @@ export default {
           }
         },
         {
-          "name": "meta",
-          "type": "string",
-          "description": "",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
-              "range": [
-                485,
-                532
-              ]
-            }
-          ],
-          "schema": "string"
-        },
-        {
           "name": "code",
           "type": "string",
           "description": "",
@@ -215050,6 +215035,21 @@ export default {
               "0": "number"
             }
           }
+        },
+        {
+          "name": "meta",
+          "type": "string",
+          "description": "",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
+              "range": [
+                485,
+                532
+              ]
+            }
+          ],
+          "schema": "string"
         }
       ]
     }
