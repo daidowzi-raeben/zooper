@@ -805,14 +805,14 @@ onUnmounted(() => {
           ></div>
         </div>
 
-        <!-- 1. 도로·횡단보도·중앙공원 타일 (빈틈없이 밀착) -->
+        <!-- 1. 도로·횡단보도·중앙공원 타일 (TILE_W=180 2:1 아이소메트릭 정밀 밀착) -->
         <img
           v-for="t in groundTiles"
           :key="t.key"
           :src="t.src"
           alt=""
           class="pixel-art absolute pointer-events-none"
-          :style="{ left: (t.x - 106) + 'px', top: (t.y - 106) + 'px', width: '212px', height: '212px', zIndex: t.z }"
+          :style="{ left: (t.x - 91) + 'px', top: (t.y - 91) + 'px', width: '182px', height: '182px', zIndex: t.z }"
         />
 
         <!-- 2. 도심 스카이라인 주변 빌딩군 -->
@@ -822,13 +822,13 @@ onUnmounted(() => {
             :key="'sky_' + fi"
             :src="f.img"
             alt=""
-            class="pixel-art absolute pointer-events-none drop-shadow-lg"
+            class="pixel-art object-contain absolute pointer-events-none drop-shadow-lg"
             :style="{
               left: isoToScreen(f.col, f.row).x + 'px',
               top: isoToScreen(f.col, f.row).y + 'px',
-              width: (240 * f.scale) + 'px',
-              height: (240 * f.scale) + 'px',
-              transform: 'translate(-50%, -66%)',
+              width: (260 * f.scale) + 'px',
+              height: (260 * f.scale) + 'px',
+              transform: 'translate(-50%, -74%)',
               zIndex: Math.floor(isoToScreen(f.col, f.row).y)
             }"
           />
@@ -844,11 +844,16 @@ onUnmounted(() => {
             :style="{
               left: isoToScreen(p.col, p.row).x + 'px',
               top: isoToScreen(p.col, p.row).y + 'px',
-              transform: 'translate(-50%, -62%)',
+              transform: 'translate(-50%, -68%)',
               zIndex: Math.floor(isoToScreen(p.col, p.row).y)
             }"
           >
-            <img :src="p.img" alt="" class="pixel-art w-[176px] h-[176px] object-contain" />
+            <img
+              :src="p.img"
+              alt=""
+              class="pixel-art object-contain"
+              :class="p.kind === 'bus' ? 'w-[126px] h-[126px]' : 'w-[164px] h-[164px]'"
+            />
             <div v-if="p.kind === 'lamp' && isNight" class="absolute left-1/2 top-4 -translate-x-1/2 w-40 h-40 rounded-full bg-amber-300/45 blur-2xl"></div>
           </div>
         </template>
@@ -862,7 +867,7 @@ onUnmounted(() => {
           :style="{
             left: isoToScreen(b.col, b.row).x + 'px',
             top: isoToScreen(b.col, b.row).y + 'px',
-            transform: 'translate(-50%, -66%)',
+            transform: 'translate(-50%, -74%)',
             zIndex: Math.floor(isoToScreen(b.col, b.row).y) + 5
           }"
         >
@@ -871,7 +876,7 @@ onUnmounted(() => {
               :src="getBuildingImg(b)"
               :alt="b.name"
               class="pixel-art object-contain drop-shadow-2xl transition-transform group-hover:scale-105"
-              :style="{ width: (250 * b.scale) + 'px', height: (250 * b.scale) + 'px' }"
+              :style="{ width: (268 * b.scale) + 'px', height: (268 * b.scale) + 'px' }"
             />
             <div v-if="isNight" class="absolute inset-0 m-auto w-40 h-28 rounded-full bg-amber-300/30 blur-2xl pointer-events-none"></div>
             <div

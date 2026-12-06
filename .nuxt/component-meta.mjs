@@ -70007,8 +70007,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ indicator?: { percent: number; value: number; } | undefined; label?: { percent: number; value: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@613": {
-                                                                                                        "name": "__@SlotSymbol@613",
+                                                                                                      "__@SlotSymbol@608": {
+                                                                                                        "name": "__@SlotSymbol@608",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -71621,8 +71621,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ default?: any[] | undefined; indicator?: { percent: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@613": {
-                                                                                                        "name": "__@SlotSymbol@613",
+                                                                                                      "__@SlotSymbol@608": {
+                                                                                                        "name": "__@SlotSymbol@608",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],

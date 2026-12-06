@@ -4,8 +4,8 @@
     {
       "name": "vite:asset",
       "result": "export default \"__VITE_PUBLIC_ASSET__fbba023c__\"",
-      "start": 1796565998975,
-      "end": 1796565998975,
+      "start": 1796567236857,
+      "end": 1796567236857,
       "sourcemaps": null
     }
   ]

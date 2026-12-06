@@ -4,69 +4,69 @@
     {
       "name": "vite:load-fallback",
       "result": "<script setup>\nimport { ref, computed, onMounted } from 'vue'\nimport { useRoute } from 'vue-router'\nimport { apiPost, hostUrl } from '@/common/api'\n\nconst route = useRoute()\nconst resolveImg = (url) => {\n  if (!url) return ''\n  return url.startsWith('http') || url.startsWith('/') ? url : `${hostUrl}${url}`\n}\nconst cards = ref([])\nconst isLoading = ref(true)\nconst authError = ref('')\nconst filterRarity = ref('all')\nconst filterCategory = ref('all')\n\nconst filteredCards = computed(() => {\n  return cards.value.filter(c => {\n    if (filterRarity.value !== 'all' && c.rarity !== filterRarity.value) return false\n    if (filterCategory.value !== 'all' && c.category !== filterCategory.value) return false\n    return true\n  })\n})\n\nconst catLabel = (cat) => ({\n  road: '길·광장',\n  nature: '자연·조경',\n  building_part: '협동 건물',\n  landmark: '랜드마크'\n}[cat] || cat)\n\nconst catEmoji = (cat) => ({\n  road: '🛣️',\n  nature: '🌸',\n  building_part: '🏗️',\n  landmark: '🏆'\n}[cat] || '✨')\n\nconst cardTheme = (rarity) => {\n  if (rarity === 'legend') return 'from-amber-300 via-yellow-200 to-amber-400 border-amber-500 text-amber-950'\n  if (rarity === 'epic') return 'from-purple-300 via-fuchsia-200 to-indigo-300 border-purple-500 text-purple-950'\n  if (rarity === 'rare') return 'from-sky-300 via-cyan-200 to-blue-300 border-blue-500 text-blue-950'\n  return 'from-slate-200 via-gray-100 to-slate-300 border-slate-400 text-slate-900'\n}\n\nonMounted(async () => {\n  const tCode = sessionStorage.getItem('t_idnt_code') || route.query.idnt_code\n  if (!tCode) {\n    authError.value = '선생님 로그인 토큰이 필요합니다.'\n    isLoading.value = false\n    return\n  }\n  try {\n    const res = await apiPost('city.php', { mode: 'getCards', t_idnt_code: tCode })\n    if (res.result === 'SUCCESS') {\n      cards.value = res.data || []\n    } else {\n      authError.value = res.message || '접근 권한이 없습니다.'\n    }\n  } finally {\n    isLoading.value = false\n  }\n})\n\nconst handlePrint = () => window.print()\nconst handleClose = () => window.close()\n</script>\n\n<template>\n  <div class=\"fixed inset-0 z-[99999] bg-gray-100 overflow-y-auto print:static print:z-auto print:bg-white print:overflow-visible\">\n    <div v-if=\"isLoading\" class=\"flex items-center justify-center min-h-screen font-bold text-gray-500\">\n      150장 도시 QR 카드를 불러오는 중...\n    </div>\n\n    <div v-else-if=\"authError\" class=\"flex items-center justify-center min-h-screen font-bold text-red-500 bg-white\">\n      {{ authError }}\n    </div>\n\n    <div v-else class=\"p-8 print:p-2\">\n      <!-- 상단 컨트롤 -->\n      <div class=\"sticky top-4 z-[100000] print:hidden mb-6 mx-auto max-w-[210mm] flex flex-wrap items-center justify-between gap-3 bg-white/95 backdrop-blur p-4 rounded-3xl shadow-xl border\">\n        <div>\n          <h1 class=\"text-sm font-black text-gray-800\">젤리 학급 도시 실물 QR 카드 (총 150장)</h1>\n          <p class=\"text-[11px] text-gray-400 font-bold\">표시 중: {{ filteredCards.length }}장 / 배경 그래픽 켜고 인쇄 권장</p>\n        </div>\n\n        <div class=\"flex flex-wrap items-center gap-2\">\n          <select v-model=\"filterRarity\" class=\"border rounded-xl px-2.5 py-1.5 text-xs font-bold\">\n            <option value=\"all\">전체 등급</option>\n            <option value=\"common\">Common (70)</option>\n            <option value=\"rare\">Rare (45)</option>\n            <option value=\"epic\">Epic (25)</option>\n            <option value=\"legend\">Legend (10)</option>\n          </select>\n          <select v-model=\"filterCategory\" class=\"border rounded-xl px-2.5 py-1.5 text-xs font-bold\">\n            <option value=\"all\">전체 분류</option>\n            <option value=\"road\">길·광장 (30)</option>\n            <option value=\"nature\">자연·조경 (40)</option>\n            <option value=\"building_part\">협동 건물 (70)</option>\n            <option value=\"landmark\">랜드마크 (10)</option>\n          </select>\n          <UButton label=\"닫기\" color=\"gray\" variant=\"ghost\" @click=\"handleClose\" />\n          <UButton label=\"인쇄하기\" color=\"blue\" icon=\"i-heroicons-printer\" class=\"rounded-2xl font-black px-5\" @click=\"handlePrint\" />\n        </div>\n      </div>\n\n      <!-- 포켓몬 카드 규격 (63mm x 88mm) 3열 그리드 -->\n      <div class=\"mx-auto max-w-[210mm] grid grid-cols-3 gap-4 print:gap-[5mm]\">\n        <div\n          v-for=\"card in filteredCards\"\n          :key=\"card.card_no\"\n          :class=\"['poke-card rounded-2xl p-2.5 bg-gradient-to-br border-4 flex flex-col justify-between shadow-md', cardTheme(card.rarity)]\"\n        >\n          <!-- 헤더 -->\n          <div class=\"flex items-center justify-between gap-1 px-0.5\">\n            <span class=\"text-[10px] font-mono font-black opacity-70\">#{{ String(card.card_no).padStart(3, '0') }}/150</span>\n            <span class=\"text-[9px] font-black uppercase px-1.5 py-0.5 rounded-full bg-white/75\">\n              {{ card.rarity }} · +{{ card.contrib_point }}pt\n            </span>\n          </div>\n\n          <!-- 타이틀 & 블렌더 픽셀 아트워크 -->\n          <div class=\"bg-white/90 rounded-xl border-2 border-white/80 shadow-inner h-32 flex flex-col items-center justify-between p-1.5 my-1 text-center relative\">\n            <img\n              v-if=\"card.image_url\"\n              :src=\"resolveImg(card.image_url)\"\n              :alt=\"card.card_name\"\n              class=\"pixel-art w-20 h-20 object-contain\"\n            />\n            <div v-else class=\"text-3xl my-auto\">{{ catEmoji(card.category) }}</div>\n            <p class=\"text-[10.5px] font-black leading-tight line-clamp-1 w-full\">{{ card.card_name }}</p>\n            <span class=\"absolute top-1 right-1 text-[8px] font-black px-1.5 py-0.5 rounded bg-black/70 text-white\">\n              {{ catLabel(card.category) }}\n            </span>\n          </div>\n\n          <!-- 설명 & QR -->\n          <div class=\"bg-white/85 rounded-xl p-1.5 flex items-center justify-between gap-1.5\">\n            <div class=\"flex-1 min-w-0\">\n              <p class=\"text-[8.5px] font-bold leading-snug line-clamp-2 opacity-80\">{{ card.description }}</p>\n              <p class=\"text-[7px] font-mono opacity-60 mt-1 truncate\">{{ card.qr_code }}</p>\n              <p v-if=\"card.is_used === 'Y'\" class=\"text-[8px] font-black text-emerald-700 mt-0.5\">\n                ✓ 사용됨 ({{ card.used_student_name }})\n              </p>\n            </div>\n            <img\n              :src=\"`https://api.qrserver.com/v1/create-qr-code/?size=110x110&data=${encodeURIComponent(card.qr_code)}`\"\n              class=\"w-14 h-14 bg-white p-0.5 rounded-lg border border-gray-200 shrink-0\"\n              alt=\"City Card QR\"\n            />\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</template>\n\n<style scoped>\n.poke-card {\n  width: 63mm;\n  height: 88mm;\n  break-inside: avoid;\n  page-break-inside: avoid;\n  -webkit-print-color-adjust: exact !important;\n  print-color-adjust: exact !important;\n}\n.pixel-art {\n  image-rendering: pixelated;\n  image-rendering: crisp-edges;\n}\n</style>\n",
-      "start": 1796565997147,
-      "end": 1796565997444,
+      "start": 1796567235983,
+      "end": 1796567236131,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796565997444,
-      "end": 1796565997444,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796565997444,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796565997445,
-      "end": 1796565997445,
+      "start": 1796567236131,
+      "end": 1796567236131,
       "order": "normal"
     },
     {
       "name": "vite:vue",
       "result": "import { openBlock as _openBlock, createElementBlock as _createElementBlock, createCommentVNode as _createCommentVNode, toDisplayString as _toDisplayString, createElementVNode as _createElementVNode, vModelSelect as _vModelSelect, withDirectives as _withDirectives, resolveComponent as _resolveComponent, createVNode as _createVNode, renderList as _renderList, Fragment as _Fragment, normalizeClass as _normalizeClass, createStaticVNode as _createStaticVNode } from \"vue\"\n\nconst _hoisted_1 = { class: \"fixed inset-0 z-[99999] bg-gray-100 overflow-y-auto print:static print:z-auto print:bg-white print:overflow-visible\" }\nconst _hoisted_2 = {\n  key: 0,\n  class: \"flex items-center justify-center min-h-screen font-bold text-gray-500\"\n}\nconst _hoisted_3 = {\n  key: 1,\n  class: \"flex items-center justify-center min-h-screen font-bold text-red-500 bg-white\"\n}\nconst _hoisted_4 = {\n  key: 2,\n  class: \"p-8 print:p-2\"\n}\nconst _hoisted_5 = { class: \"sticky top-4 z-[100000] print:hidden mb-6 mx-auto max-w-[210mm] flex flex-wrap items-center justify-between gap-3 bg-white/95 backdrop-blur p-4 rounded-3xl shadow-xl border\" }\nconst _hoisted_6 = { class: \"text-[11px] text-gray-400 font-bold\" }\nconst _hoisted_7 = { class: \"flex flex-wrap items-center gap-2\" }\nconst _hoisted_8 = { class: \"mx-auto max-w-[210mm] grid grid-cols-3 gap-4 print:gap-[5mm]\" }\nconst _hoisted_9 = { class: \"flex items-center justify-between gap-1 px-0.5\" }\nconst _hoisted_10 = { class: \"text-[10px] font-mono font-black opacity-70\" }\nconst _hoisted_11 = { class: \"text-[9px] font-black uppercase px-1.5 py-0.5 rounded-full bg-white/75\" }\nconst _hoisted_12 = { class: \"bg-white/90 rounded-xl border-2 border-white/80 shadow-inner h-32 flex flex-col items-center justify-between p-1.5 my-1 text-center relative\" }\nconst _hoisted_13 = [\"src\", \"alt\"]\nconst _hoisted_14 = {\n  key: 1,\n  class: \"text-3xl my-auto\"\n}\nconst _hoisted_15 = { class: \"text-[10.5px] font-black leading-tight line-clamp-1 w-full\" }\nconst _hoisted_16 = { class: \"absolute top-1 right-1 text-[8px] font-black px-1.5 py-0.5 rounded bg-black/70 text-white\" }\nconst _hoisted_17 = { class: \"bg-white/85 rounded-xl p-1.5 flex items-center justify-between gap-1.5\" }\nconst _hoisted_18 = { class: \"flex-1 min-w-0\" }\nconst _hoisted_19 = { class: \"text-[8.5px] font-bold leading-snug line-clamp-2 opacity-80\" }\nconst _hoisted_20 = { class: \"text-[7px] font-mono opacity-60 mt-1 truncate\" }\nconst _hoisted_21 = {\n  key: 0,\n  class: \"text-[8px] font-black text-emerald-700 mt-0.5\"\n}\nconst _hoisted_22 = [\"src\"]\n\nimport { ref, computed, onMounted } from 'vue'\nimport { useRoute } from 'vue-router'\nimport { apiPost, hostUrl } from '@/common/api'\n\n\nconst _sfc_main = {\n  __name: 'city-print',\n  setup(__props) {\n\nconst route = useRoute()\nconst resolveImg = (url) => {\n  if (!url) return ''\n  return url.startsWith('http') || url.startsWith('/') ? url : `${hostUrl}${url}`\n}\nconst cards = ref([])\nconst isLoading = ref(true)\nconst authError = ref('')\nconst filterRarity = ref('all')\nconst filterCategory = ref('all')\n\nconst filteredCards = computed(() => {\n  return cards.value.filter(c => {\n    if (filterRarity.value !== 'all' && c.rarity !== filterRarity.value) return false\n    if (filterCategory.value !== 'all' && c.category !== filterCategory.value) return false\n    return true\n  })\n})\n\nconst catLabel = (cat) => ({\n  road: '길·광장',\n  nature: '자연·조경',\n  building_part: '협동 건물',\n  landmark: '랜드마크'\n}[cat] || cat)\n\nconst catEmoji = (cat) => ({\n  road: '🛣️',\n  nature: '🌸',\n  building_part: '🏗️',\n  landmark: '🏆'\n}[cat] || '✨')\n\nconst cardTheme = (rarity) => {\n  if (rarity === 'legend') return 'from-amber-300 via-yellow-200 to-amber-400 border-amber-500 text-amber-950'\n  if (rarity === 'epic') return 'from-purple-300 via-fuchsia-200 to-indigo-300 border-purple-500 text-purple-950'\n  if (rarity === 'rare') return 'from-sky-300 via-cyan-200 to-blue-300 border-blue-500 text-blue-950'\n  return 'from-slate-200 via-gray-100 to-slate-300 border-slate-400 text-slate-900'\n}\n\nonMounted(async () => {\n  const tCode = sessionStorage.getItem('t_idnt_code') || route.query.idnt_code\n  if (!tCode) {\n    authError.value = '선생님 로그인 토큰이 필요합니다.'\n    isLoading.value = false\n    return\n  }\n  try {\n    const res = await apiPost('city.php', { mode: 'getCards', t_idnt_code: tCode })\n    if (res.result === 'SUCCESS') {\n      cards.value = res.data || []\n    } else {\n      authError.value = res.message || '접근 권한이 없습니다.'\n    }\n  } finally {\n    isLoading.value = false\n  }\n})\n\nconst handlePrint = () => window.print()\nconst handleClose = () => window.close()\n\nreturn (_ctx, _cache) => {\n  const _component_UButton = _resolveComponent(\"UButton\")\n\n  return (_openBlock(), _createElementBlock(\"div\", _hoisted_1, [\n    (isLoading.value)\n      ? (_openBlock(), _createElementBlock(\"div\", _hoisted_2, \" 150장 도시 QR 카드를 불러오는 중... \"))\n      : (authError.value)\n        ? (_openBlock(), _createElementBlock(\"div\", _hoisted_3, _toDisplayString(authError.value), 1))\n        : (_openBlock(), _createElementBlock(\"div\", _hoisted_4, [\n            _createElementVNode(\"div\", _hoisted_5, [\n              _createElementVNode(\"div\", null, [\n                _cache[2] || (_cache[2] = _createElementVNode(\"h1\", { class: \"text-sm font-black text-gray-800\" }, \"젤리 학급 도시 실물 QR 카드 (총 150장)\", -1)),\n                _createElementVNode(\"p\", _hoisted_6, \"표시 중: \" + _toDisplayString(filteredCards.value.length) + \"장 / 배경 그래픽 켜고 인쇄 권장\", 1)\n              ]),\n              _createElementVNode(\"div\", _hoisted_7, [\n                _withDirectives(_createElementVNode(\"select\", {\n                  \"onUpdate:modelValue\": _cache[0] || (_cache[0] = $event => ((filterRarity).value = $event)),\n                  class: \"border rounded-xl px-2.5 py-1.5 text-xs font-bold\"\n                }, _cache[3] || (_cache[3] = [\n                  _createStaticVNode(\"<option value=\\\"all\\\" data-v-7f35fd78>전체 등급</option><option value=\\\"common\\\" data-v-7f35fd78>Common (70)</option><option value=\\\"rare\\\" data-v-7f35fd78>Rare (45)</option><option value=\\\"epic\\\" data-v-7f35fd78>Epic (25)</option><option value=\\\"legend\\\" data-v-7f35fd78>Legend (10)</option>\", 5)\n                ]), 512), [\n                  [_vModelSelect, filterRarity.value]\n                ]),\n                _withDirectives(_createElementVNode(\"select\", {\n                  \"onUpdate:modelValue\": _cache[1] || (_cache[1] = $event => ((filterCategory).value = $event)),\n                  class: \"border rounded-xl px-2.5 py-1.5 text-xs font-bold\"\n                }, _cache[4] || (_cache[4] = [\n                  _createStaticVNode(\"<option value=\\\"all\\\" data-v-7f35fd78>전체 분류</option><option value=\\\"road\\\" data-v-7f35fd78>길·광장 (30)</option><option value=\\\"nature\\\" data-v-7f35fd78>자연·조경 (40)</option><option value=\\\"building_part\\\" data-v-7f35fd78>협동 건물 (70)</option><option value=\\\"landmark\\\" data-v-7f35fd78>랜드마크 (10)</option>\", 5)\n                ]), 512), [\n                  [_vModelSelect, filterCategory.value]\n                ]),\n                _createVNode(_component_UButton, {\n                  label: \"닫기\",\n                  color: \"gray\",\n                  variant: \"ghost\",\n                  onClick: handleClose\n                }),\n                _createVNode(_component_UButton, {\n                  label: \"인쇄하기\",\n                  color: \"blue\",\n                  icon: \"i-heroicons-printer\",\n                  class: \"rounded-2xl font-black px-5\",\n                  onClick: handlePrint\n                })\n              ])\n            ]),\n            _createElementVNode(\"div\", _hoisted_8, [\n              (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(filteredCards.value, (card) => {\n                return (_openBlock(), _createElementBlock(\"div\", {\n                  key: card.card_no,\n                  class: _normalizeClass(['poke-card rounded-2xl p-2.5 bg-gradient-to-br border-4 flex flex-col justify-between shadow-md', cardTheme(card.rarity)])\n                }, [\n                  _createElementVNode(\"div\", _hoisted_9, [\n                    _createElementVNode(\"span\", _hoisted_10, \"#\" + _toDisplayString(String(card.card_no).padStart(3, '0')) + \"/150\", 1),\n                    _createElementVNode(\"span\", _hoisted_11, _toDisplayString(card.rarity) + \" · +\" + _toDisplayString(card.contrib_point) + \"pt \", 1)\n                  ]),\n                  _createElementVNode(\"div\", _hoisted_12, [\n                    (card.image_url)\n                      ? (_openBlock(), _createElementBlock(\"img\", {\n                          key: 0,\n                          src: resolveImg(card.image_url),\n                          alt: card.card_name,\n                          class: \"pixel-art w-20 h-20 object-contain\"\n                        }, null, 8, _hoisted_13))\n                      : (_openBlock(), _createElementBlock(\"div\", _hoisted_14, _toDisplayString(catEmoji(card.category)), 1)),\n                    _createElementVNode(\"p\", _hoisted_15, _toDisplayString(card.card_name), 1),\n                    _createElementVNode(\"span\", _hoisted_16, _toDisplayString(catLabel(card.category)), 1)\n                  ]),\n                  _createElementVNode(\"div\", _hoisted_17, [\n                    _createElementVNode(\"div\", _hoisted_18, [\n                      _createElementVNode(\"p\", _hoisted_19, _toDisplayString(card.description), 1),\n                      _createElementVNode(\"p\", _hoisted_20, _toDisplayString(card.qr_code), 1),\n                      (card.is_used === 'Y')\n                        ? (_openBlock(), _createElementBlock(\"p\", _hoisted_21, \" ✓ 사용됨 (\" + _toDisplayString(card.used_student_name) + \") \", 1))\n                        : _createCommentVNode(\"\", true)\n                    ]),\n                    _createElementVNode(\"img\", {\n                      src: `https://api.qrserver.com/v1/create-qr-code/?size=110x110&data=${encodeURIComponent(card.qr_code)}`,\n                      class: \"w-14 h-14 bg-white p-0.5 rounded-lg border border-gray-200 shrink-0\",\n                      alt: \"City Card QR\"\n                    }, null, 8, _hoisted_22)\n                  ])\n                ], 2))\n              }), 128))\n            ])\n          ]))\n  ]))\n}\n}\n\n}\n\n\nimport \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city-print.vue?vue&type=style&index=0&scoped=7f35fd78&lang.css\"\n\nimport _export_sfc from '\u0000plugin-vue:export-helper'\nexport default /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',\"data-v-7f35fd78\"]])",
-      "start": 1796565997445,
-      "end": 1796565997450,
+      "start": 1796567236131,
+      "end": 1796567236133,
       "order": "normal",
       "sourcemaps": {
         "mappings": ""
@@ -74,117 +74,117 @@
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796565997450,
-      "end": 1796565997450,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796565997450,
-      "end": 1796565997450,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796565997450,
-      "end": 1796565997450,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796565997450,
-      "end": 1796565997450,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796565997450,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "ssr-styles",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796565997451,
-      "end": 1796565997451,
+      "start": 1796567236133,
+      "end": 1796567236133,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796565997451,
-      "end": 1796565997464,
+      "start": 1796567236133,
+      "end": 1796567236136,
       "order": "post"
     },
     {
       "name": "unctx:transform",
-      "start": 1796565997464,
-      "end": 1796565997468,
+      "start": 1796567236136,
+      "end": 1796567236136,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
       "result": "\nconst __nuxt_page_meta = null\nexport default __nuxt_page_meta\n",
-      "start": 1796565997468,
-      "end": 1796565997469,
+      "start": 1796567236136,
+      "end": 1796567236136,
       "order": "post",
       "sourcemaps": {
         "version": 3,
@@ -197,38 +197,38 @@
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796565997469,
-      "end": 1796565997469,
+      "start": 1796567236136,
+      "end": 1796567236136,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796565997469,
-      "end": 1796565997469,
+      "start": 1796567236136,
+      "end": 1796567236136,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796565997469,
-      "end": 1796565997469,
+      "start": 1796567236136,
+      "end": 1796567236136,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796565997469,
-      "end": 1796565997469,
+      "start": 1796567236136,
+      "end": 1796567236136,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796565997469,
-      "end": 1796565997469,
+      "start": 1796567236136,
+      "end": 1796567236137,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796565997469,
-      "end": 1796565997469,
+      "start": 1796567236137,
+      "end": 1796567236137,
       "order": "normal"
     }
   ]
