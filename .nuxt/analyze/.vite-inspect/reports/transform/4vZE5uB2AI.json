@@ -4,69 +4,69 @@
     {
       "name": "vite:load-fallback",
       "result": "<script setup>\nimport { computed } from 'vue'\nimport { hostUrl } from '@/common/api'\n\nconst props = defineProps({\n  gender: {\n    type: String,\n    default: '남'\n  },\n  equipped: {\n    type: Object,\n    default: () => ({ hair: null, outfit: null, acc: null })\n  },\n  size: {\n    type: String,\n    default: 'md'\n  },\n  walking: {\n    type: Boolean,\n    default: false\n  },\n  walkFrame: {\n    type: Number,\n    default: 0 // 0..7 SmartFarm 8-frame cycle\n  },\n  direction: {\n    type: String,\n    default: 'SE' // 'SE' | 'SW' | 'NE' | 'NW'\n  },\n  sleeping: {\n    type: Boolean,\n    default: false\n  }\n})\n\nconst isFemale = computed(() => props.gender === '여')\n\nconst sizeClass = computed(() => {\n  if (props.size === 'sm') return 'w-20 h-20'\n  if (props.size === 'lg') return 'w-52 h-52'\n  return 'w-36 h-36'\n})\n\nconst resolveImg = (url) => {\n  if (!url) return ''\n  return url.startsWith('http') || url.startsWith('data:') || url.startsWith('/')\n    ? url\n    : `${hostUrl}${url}`\n}\n\nconst walk8Src = computed(() => {\n  const g = isFemale.value ? 'female' : 'male'\n  const d = (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'\n  const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8\n  return `/avatar/walk8/${g}_${d}_${f}.png`\n})\n\nconst baseSrc = computed(() => (isFemale.value ? '/avatar/base_female.png' : '/avatar/base_male.png'))\nconst outfitSrc = computed(() =>\n  props.equipped?.outfit?.image_url\n    ? resolveImg(props.equipped.outfit.image_url)\n    : isFemale.value\n      ? '/avatar/outfit_female_default.png'\n      : '/avatar/outfit_male_default.png'\n)\nconst hairSrc = computed(() =>\n  props.equipped?.hair?.image_url\n    ? resolveImg(props.equipped.hair.image_url)\n    : isFemale.value\n      ? '/avatar/hair_female_default.png'\n      : '/avatar/hair_male_default.png'\n)\nconst accSrc = computed(() =>\n  props.equipped?.acc?.image_url ? resolveImg(props.equipped.acc.image_url) : ''\n)\n</script>\n\n<template>\n  <div :class=\"['relative select-none flex items-center justify-center', sizeClass]\">\n    <!-- 1. 침낭 취침 모션 (기숙사 미건설 야간) -->\n    <div v-if=\"sleeping\" class=\"relative w-full h-full flex items-end justify-center\">\n      <svg viewBox=\"0 0 64 40\" class=\"pixel-art w-full h-11 drop-shadow-md\">\n        <rect x=\"6\" y=\"14\" width=\"44\" height=\"20\" rx=\"8\" :fill=\"isFemale ? '#F472B6' : '#38BDF8'\" stroke=\"#1E1B2E\" stroke-width=\"3\" />\n        <rect x=\"12\" y=\"18\" width=\"32\" height=\"6\" rx=\"3\" :fill=\"isFemale ? '#FBCFE8' : '#BAE6FD'\" />\n        <rect x=\"44\" y=\"12\" width=\"14\" height=\"20\" rx=\"5\" fill=\"#FFFBEB\" stroke=\"#1E1B2E\" stroke-width=\"3\" />\n        <circle cx=\"50\" cy=\"22\" r=\"7\" fill=\"#FCD5B5\" stroke=\"#1E1B2E\" stroke-width=\"2.5\" />\n        <path d=\"M47 22 Q49 24 51 22\" fill=\"none\" stroke=\"#1E1B2E\" stroke-width=\"1.8\" stroke-linecap=\"round\" />\n        <path d=\"M44 18 Q50 13 56 18 L56 16 Q50 11 44 16 Z\" :fill=\"isFemale ? '#6B4226' : '#1E293B'\" />\n      </svg>\n      <span class=\"absolute -top-2 right-1 text-[11px] font-black text-sky-200 animate-pulse drop-shadow\">Zzz</span>\n    </div>\n\n    <!-- 2. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 -->\n    <img\n      v-else-if=\"walking\"\n      :src=\"walk8Src\"\n      :alt=\"isFemale ? '여학생 걷기' : '남학생 걷기'\"\n      class=\"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md\"\n    />\n\n    <!-- 3. 정지 시 정면 4단 커스텀 레이어 (베이스 + 의상 + 헤어 + 악세사리) -->\n    <template v-else>\n      <img\n        :src=\"baseSrc\"\n        :alt=\"isFemale ? '여학생 아바타' : '남학생 아바타'\"\n        class=\"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-0 drop-shadow-md\"\n      />\n      <img\n        :src=\"outfitSrc\"\n        :alt=\"equipped?.outfit?.item_name || '기본 의상'\"\n        class=\"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10\"\n      />\n      <img\n        :src=\"hairSrc\"\n        :alt=\"equipped?.hair?.item_name || '기본 헤어'\"\n        class=\"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-20\"\n      />\n      <img\n        v-if=\"accSrc\"\n        :src=\"accSrc\"\n        :alt=\"equipped?.acc?.item_name || '악세사리'\"\n        class=\"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-30\"\n      />\n    </template>\n  </div>\n</template>\n\n<style scoped>\n.pixel-art {\n  image-rendering: pixelated;\n  image-rendering: crisp-edges;\n}\n</style>\n",
-      "start": 1796571663903,
-      "end": 1796571664157,
+      "start": 1796572550659,
+      "end": 1796572550915,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796571664157,
-      "end": 1796571664157,
+      "start": 1796572550915,
+      "end": 1796572550915,
       "order": "normal"
     },
     {
       "name": "vite:vue",
       "result": "import { createElementVNode as _createElementVNode, openBlock as _openBlock, createElementBlock as _createElementBlock, createCommentVNode as _createCommentVNode, Fragment as _Fragment, normalizeClass as _normalizeClass } from \"vue\"\n\nconst _hoisted_1 = {\n  key: 0,\n  class: \"relative w-full h-full flex items-end justify-center\"\n}\nconst _hoisted_2 = {\n  viewBox: \"0 0 64 40\",\n  class: \"pixel-art w-full h-11 drop-shadow-md\"\n}\nconst _hoisted_3 = [\"fill\"]\nconst _hoisted_4 = [\"fill\"]\nconst _hoisted_5 = [\"fill\"]\nconst _hoisted_6 = [\"src\", \"alt\"]\nconst _hoisted_7 = [\"src\", \"alt\"]\nconst _hoisted_8 = [\"src\", \"alt\"]\nconst _hoisted_9 = [\"src\", \"alt\"]\nconst _hoisted_10 = [\"src\", \"alt\"]\n\nimport { computed } from 'vue'\nimport { hostUrl } from '@/common/api'\n\n\nconst _sfc_main = {\n  __name: 'AvatarCanvas',\n  props: {\n  gender: {\n    type: String,\n    default: '남'\n  },\n  equipped: {\n    type: Object,\n    default: () => ({ hair: null, outfit: null, acc: null })\n  },\n  size: {\n    type: String,\n    default: 'md'\n  },\n  walking: {\n    type: Boolean,\n    default: false\n  },\n  walkFrame: {\n    type: Number,\n    default: 0 // 0..7 SmartFarm 8-frame cycle\n  },\n  direction: {\n    type: String,\n    default: 'SE' // 'SE' | 'SW' | 'NE' | 'NW'\n  },\n  sleeping: {\n    type: Boolean,\n    default: false\n  }\n},\n  setup(__props) {\n\nconst props = __props\n\nconst isFemale = computed(() => props.gender === '여')\n\nconst sizeClass = computed(() => {\n  if (props.size === 'sm') return 'w-20 h-20'\n  if (props.size === 'lg') return 'w-52 h-52'\n  return 'w-36 h-36'\n})\n\nconst resolveImg = (url) => {\n  if (!url) return ''\n  return url.startsWith('http') || url.startsWith('data:') || url.startsWith('/')\n    ? url\n    : `${hostUrl}${url}`\n}\n\nconst walk8Src = computed(() => {\n  const g = isFemale.value ? 'female' : 'male'\n  const d = (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'\n  const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8\n  return `/avatar/walk8/${g}_${d}_${f}.png`\n})\n\nconst baseSrc = computed(() => (isFemale.value ? '/avatar/base_female.png' : '/avatar/base_male.png'))\nconst outfitSrc = computed(() =>\n  props.equipped?.outfit?.image_url\n    ? resolveImg(props.equipped.outfit.image_url)\n    : isFemale.value\n      ? '/avatar/outfit_female_default.png'\n      : '/avatar/outfit_male_default.png'\n)\nconst hairSrc = computed(() =>\n  props.equipped?.hair?.image_url\n    ? resolveImg(props.equipped.hair.image_url)\n    : isFemale.value\n      ? '/avatar/hair_female_default.png'\n      : '/avatar/hair_male_default.png'\n)\nconst accSrc = computed(() =>\n  props.equipped?.acc?.image_url ? resolveImg(props.equipped.acc.image_url) : ''\n)\n\nreturn (_ctx, _cache) => {\n  return (_openBlock(), _createElementBlock(\"div\", {\n    class: _normalizeClass(['relative select-none flex items-center justify-center', sizeClass.value])\n  }, [\n    (__props.sleeping)\n      ? (_openBlock(), _createElementBlock(\"div\", _hoisted_1, [\n          (_openBlock(), _createElementBlock(\"svg\", _hoisted_2, [\n            _createElementVNode(\"rect\", {\n              x: \"6\",\n              y: \"14\",\n              width: \"44\",\n              height: \"20\",\n              rx: \"8\",\n              fill: isFemale.value ? '#F472B6' : '#38BDF8',\n              stroke: \"#1E1B2E\",\n              \"stroke-width\": \"3\"\n            }, null, 8, _hoisted_3),\n            _createElementVNode(\"rect\", {\n              x: \"12\",\n              y: \"18\",\n              width: \"32\",\n              height: \"6\",\n              rx: \"3\",\n              fill: isFemale.value ? '#FBCFE8' : '#BAE6FD'\n            }, null, 8, _hoisted_4),\n            _cache[0] || (_cache[0] = _createElementVNode(\"rect\", {\n              x: \"44\",\n              y: \"12\",\n              width: \"14\",\n              height: \"20\",\n              rx: \"5\",\n              fill: \"#FFFBEB\",\n              stroke: \"#1E1B2E\",\n              \"stroke-width\": \"3\"\n            }, null, -1)),\n            _cache[1] || (_cache[1] = _createElementVNode(\"circle\", {\n              cx: \"50\",\n              cy: \"22\",\n              r: \"7\",\n              fill: \"#FCD5B5\",\n              stroke: \"#1E1B2E\",\n              \"stroke-width\": \"2.5\"\n            }, null, -1)),\n            _cache[2] || (_cache[2] = _createElementVNode(\"path\", {\n              d: \"M47 22 Q49 24 51 22\",\n              fill: \"none\",\n              stroke: \"#1E1B2E\",\n              \"stroke-width\": \"1.8\",\n              \"stroke-linecap\": \"round\"\n            }, null, -1)),\n            _createElementVNode(\"path\", {\n              d: \"M44 18 Q50 13 56 18 L56 16 Q50 11 44 16 Z\",\n              fill: isFemale.value ? '#6B4226' : '#1E293B'\n            }, null, 8, _hoisted_5)\n          ])),\n          _cache[3] || (_cache[3] = _createElementVNode(\"span\", { class: \"absolute -top-2 right-1 text-[11px] font-black text-sky-200 animate-pulse drop-shadow\" }, \"Zzz\", -1))\n        ]))\n      : (__props.walking)\n        ? (_openBlock(), _createElementBlock(\"img\", {\n            key: 1,\n            src: walk8Src.value,\n            alt: isFemale.value ? '여학생 걷기' : '남학생 걷기',\n            class: \"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md\"\n          }, null, 8, _hoisted_6))\n        : (_openBlock(), _createElementBlock(_Fragment, { key: 2 }, [\n            _createElementVNode(\"img\", {\n              src: baseSrc.value,\n              alt: isFemale.value ? '여학생 아바타' : '남학생 아바타',\n              class: \"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-0 drop-shadow-md\"\n            }, null, 8, _hoisted_7),\n            _createElementVNode(\"img\", {\n              src: outfitSrc.value,\n              alt: __props.equipped?.outfit?.item_name || '기본 의상',\n              class: \"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10\"\n            }, null, 8, _hoisted_8),\n            _createElementVNode(\"img\", {\n              src: hairSrc.value,\n              alt: __props.equipped?.hair?.item_name || '기본 헤어',\n              class: \"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-20\"\n            }, null, 8, _hoisted_9),\n            (accSrc.value)\n              ? (_openBlock(), _createElementBlock(\"img\", {\n                  key: 0,\n                  src: accSrc.value,\n                  alt: __props.equipped?.acc?.item_name || '악세사리',\n                  class: \"pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-30\"\n                }, null, 8, _hoisted_10))\n              : _createCommentVNode(\"\", true)\n          ], 64))\n  ], 2))\n}\n}\n\n}\n\n\nimport \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/components/AvatarCanvas.vue?vue&type=style&index=0&scoped=f2b05550&lang.css\"\n\nimport _export_sfc from '\u0000plugin-vue:export-helper'\nexport default /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',\"data-v-f2b05550\"]])",
-      "start": 1796571664157,
-      "end": 1796571664159,
+      "start": 1796572550915,
+      "end": 1796572550916,
       "order": "normal",
       "sourcemaps": {
         "mappings": ""
@@ -74,152 +74,152 @@
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550916,
+      "end": 1796572550916,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550916,
+      "end": 1796572550916,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550916,
+      "end": 1796572550916,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550916,
+      "end": 1796572550916,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550916,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "ssr-styles",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796571664159,
-      "end": 1796571664159,
+      "start": 1796572550917,
+      "end": 1796572550917,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796571664159,
-      "end": 1796571664162,
+      "start": 1796572550917,
+      "end": 1796572550919,
       "order": "post"
     },
     {
       "name": "unctx:transform",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550919,
+      "end": 1796572550919,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550919,
+      "end": 1796572550919,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550919,
+      "end": 1796572550919,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550919,
+      "end": 1796572550919,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550919,
+      "end": 1796572550920,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550920,
+      "end": 1796572550920,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550920,
+      "end": 1796572550920,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796571664162,
-      "end": 1796571664162,
+      "start": 1796572550920,
+      "end": 1796572550920,
       "order": "normal"
     }
   ]
