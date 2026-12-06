@@ -5,15 +5,15 @@
       "totalTime": 0
     },
     "resolveId": {
-      "invokeCount": 174,
-      "totalTime": 150966
+      "invokeCount": 173,
+      "totalTime": 88497
     },
     "name": "alias"
   },
   {
     "transform": {
       "invokeCount": 675,
-      "totalTime": 1411
+      "totalTime": 467
     },
     "resolveId": {
       "invokeCount": 0,
@@ -24,7 +24,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 17
+      "totalTime": 6
     },
     "resolveId": {
       "invokeCount": 0,
@@ -36,7 +36,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 61
+      "totalTime": 82
     },
     "resolveId": {
       "invokeCount": 0,
@@ -47,7 +47,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 8
+      "totalTime": 4
     },
     "resolveId": {
       "invokeCount": 0,
@@ -58,7 +58,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 48
+      "totalTime": 15
     },
     "resolveId": {
       "invokeCount": 0,
@@ -70,7 +70,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 78
+      "totalTime": 55
     },
     "resolveId": {
       "invokeCount": 0,
@@ -82,7 +82,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 278
+      "totalTime": 83
     },
     "resolveId": {
       "invokeCount": 0,
@@ -93,7 +93,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 186
+      "totalTime": 117
     },
     "resolveId": {
       "invokeCount": 0,
@@ -117,7 +117,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 1649
+      "totalTime": 959
     },
     "resolveId": {
       "invokeCount": 0,
@@ -129,7 +129,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 3
+      "totalTime": 1
     },
     "resolveId": {
       "invokeCount": 0,
@@ -141,7 +141,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 180
+      "totalTime": 76
     },
     "resolveId": {
       "invokeCount": 0,
@@ -153,7 +153,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 115
+      "totalTime": 30
     },
     "resolveId": {
       "invokeCount": 0,
@@ -176,7 +176,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 34
+      "totalTime": 7
     },
     "resolveId": {
       "invokeCount": 0,
@@ -187,7 +187,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 50
+      "totalTime": 15
     },
     "resolveId": {
       "invokeCount": 0,
@@ -198,7 +198,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 137
+      "totalTime": 35
     },
     "resolveId": {
       "invokeCount": 0,
@@ -210,7 +210,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 138
+      "totalTime": 76
     },
     "resolveId": {
       "invokeCount": 0,
@@ -234,7 +234,7 @@
   {
     "transform": {
       "invokeCount": 1342,
-      "totalTime": 361
+      "totalTime": 150
     },
     "resolveId": {
       "invokeCount": 0,
@@ -245,7 +245,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 4
+      "totalTime": 9
     },
     "resolveId": {
       "invokeCount": 0,
@@ -256,7 +256,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 140
+      "totalTime": 79
     },
     "resolveId": {
       "invokeCount": 0,
@@ -271,8 +271,8 @@
       "totalTime": 0
     },
     "resolveId": {
-      "invokeCount": 41,
-      "totalTime": 2
+      "invokeCount": 40,
+      "totalTime": 16
     },
     "name": "virtual"
   },
@@ -302,11 +302,11 @@
   },
   {
     "transform": {
-      "invokeCount": 4,
-      "totalTime": 1103
+      "invokeCount": 3,
+      "totalTime": 287
     },
     "resolveId": {
-      "invokeCount": 3,
+      "invokeCount": 2,
       "totalTime": 0
     },
     "name": "vite:asset"
@@ -314,7 +314,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 21
+      "totalTime": 9
     },
     "resolveId": {
       "invokeCount": 0,
@@ -325,7 +325,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 8
+      "totalTime": 1
     },
     "resolveId": {
       "invokeCount": 0,
@@ -336,7 +336,7 @@
   {
     "transform": {
       "invokeCount": 672,
-      "totalTime": 98
+      "totalTime": 53
     },
     "resolveId": {
       "invokeCount": 0,
@@ -358,7 +358,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 20540
+      "totalTime": 14881
     },
     "resolveId": {
       "invokeCount": 0,
@@ -369,7 +369,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 26
+      "totalTime": 3
     },
     "resolveId": {
       "invokeCount": 0,
@@ -391,7 +391,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 20668
+      "totalTime": 18187
     },
     "resolveId": {
       "invokeCount": 0,
@@ -402,7 +402,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 57
+      "totalTime": 53
     },
     "resolveId": {
       "invokeCount": 0,
@@ -413,7 +413,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 14001
+      "totalTime": 10650
     },
     "resolveId": {
       "invokeCount": 0,
@@ -457,7 +457,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 12
+      "totalTime": 6
     },
     "resolveId": {
       "invokeCount": 0,
@@ -468,7 +468,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 20
+      "totalTime": 8
     },
     "resolveId": {
       "invokeCount": 0,
@@ -479,7 +479,7 @@
   {
     "transform": {
       "invokeCount": 607,
-      "totalTime": 568722
+      "totalTime": 346182
     },
     "resolveId": {
       "invokeCount": 0,
@@ -512,7 +512,7 @@
   {
     "transform": {
       "invokeCount": 673,
-      "totalTime": 69
+      "totalTime": 7
     },
     "resolveId": {
       "invokeCount": 0,
@@ -527,14 +527,14 @@
     },
     "resolveId": {
       "invokeCount": 1411,
-      "totalTime": 3135
+      "totalTime": 572
     },
     "name": "vite:resolve"
   },
   {
     "transform": {
       "invokeCount": 713,
-      "totalTime": 100684
+      "totalTime": 40046
     },
     "resolveId": {
       "invokeCount": 0,
@@ -545,7 +545,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 30
+      "totalTime": 5
     },
     "resolveId": {
       "invokeCount": 0,
@@ -589,7 +589,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 72
+      "totalTime": 10
     },
     "resolveId": {
       "invokeCount": 0,
@@ -600,7 +600,7 @@
   {
     "transform": {
       "invokeCount": 671,
-      "totalTime": 34
+      "totalTime": 6
     },
     "resolveId": {
       "invokeCount": 0,

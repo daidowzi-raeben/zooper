@@ -54,7 +54,7 @@ const appConfig0 = defineAppConfig({
 
 const inlineAppConfig = {
   "nuxt": {
-    "buildId": "1702f35a-ab02-4bd7-bc30-c112f5d05bdd"
+    "buildId": "1ab07104-1592-40a8-804f-4a2d3d57c801"
   },
   "ui": {
     "primary": "green",
@@ -159,7 +159,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1796563198609,
+      "integrity": 1796563831159,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -8351,32 +8351,6 @@ const components = {
           "schema": "Record<string, any>"
         },
         {
-          "name": "tag",
-          "global": false,
-          "description": "Root tag to use for rendering",
-          "tags": [],
-          "required": false,
-          "type": "string | undefined",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
-              "range": [
-                556,
-                603
-              ]
-            }
-          ],
-          "schema": {
-            "kind": "enum",
-            "type": "string | undefined",
-            "schema": {
-              "0": "undefined",
-              "1": "string"
-            }
-          },
-          "default": "\"div\""
-        },
-        {
           "name": "excerpt",
           "global": false,
           "description": "Render only the excerpt",
@@ -8402,6 +8376,32 @@ const components = {
             }
           },
           "default": "false"
+        },
+        {
+          "name": "tag",
+          "global": false,
+          "description": "Root tag to use for rendering",
+          "tags": [],
+          "required": false,
+          "type": "string | undefined",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
+              "range": [
+                556,
+                603
+              ]
+            }
+          ],
+          "schema": {
+            "kind": "enum",
+            "type": "string | undefined",
+            "schema": {
+              "0": "undefined",
+              "1": "string"
+            }
+          },
+          "default": "\"div\""
         },
         {
           "name": "components",
@@ -8460,21 +8460,6 @@ const components = {
       "events": [],
       "exposed": [
         {
-          "name": "tag",
-          "type": "string",
-          "description": "Root tag to use for rendering",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
-              "range": [
-                556,
-                603
-              ]
-            }
-          ],
-          "schema": "string"
-        },
-        {
           "name": "excerpt",
           "type": "boolean",
           "description": "Render only the excerpt",
@@ -8495,6 +8480,21 @@ const components = {
               "1": "true"
             }
           }
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "description": "Root tag to use for rendering",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
+              "range": [
+                556,
+                603
+              ]
+            }
+          ],
+          "schema": "string"
         },
         {
           "name": "components",
@@ -42879,7 +42879,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -42891,7 +42891,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
+                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -126124,7 +126124,7 @@ const components = {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "{ tag: string; excerpt: boolean; components: Record<string, any>; data: Record<string, any>; } | undefined",
+                                                                                              "type": "{ excerpt: boolean; tag: string; components: Record<string, any>; data: Record<string, any>; } | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -126136,10 +126136,10 @@ const components = {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "{ tag: string; excerpt: boolean; components: Record<string, any>; data: Record<string, any>; } | undefined",
+                                                                                                "type": "{ excerpt: boolean; tag: string; components: Record<string, any>; data: Record<string, any>; } | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
-                                                                                                  "1": "{ tag: string; excerpt: boolean; components: Record<string, any>; data: Record<string, any>; }"
+                                                                                                  "1": "{ excerpt: boolean; tag: string; components: Record<string, any>; data: Record<string, any>; }"
                                                                                                 }
                                                                                               }
                                                                                             },
@@ -197192,7 +197192,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197202,7 +197202,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl..."
+                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>"
                                                                                       },
                                                                                       "LazyHomeDivider": {
                                                                                         "name": "LazyHomeDivider",
@@ -218812,7 +218812,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1796563198609.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1796563831159.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },

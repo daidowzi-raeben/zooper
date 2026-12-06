@@ -7217,32 +7217,6 @@ export default {
           "schema": "Record<string, any>"
         },
         {
-          "name": "tag",
-          "global": false,
-          "description": "Root tag to use for rendering",
-          "tags": [],
-          "required": false,
-          "type": "string | undefined",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
-              "range": [
-                556,
-                603
-              ]
-            }
-          ],
-          "schema": {
-            "kind": "enum",
-            "type": "string | undefined",
-            "schema": {
-              "0": "undefined",
-              "1": "string"
-            }
-          },
-          "default": "\"div\""
-        },
-        {
           "name": "excerpt",
           "global": false,
           "description": "Render only the excerpt",
@@ -7268,6 +7242,32 @@ export default {
             }
           },
           "default": "false"
+        },
+        {
+          "name": "tag",
+          "global": false,
+          "description": "Root tag to use for rendering",
+          "tags": [],
+          "required": false,
+          "type": "string | undefined",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
+              "range": [
+                556,
+                603
+              ]
+            }
+          ],
+          "schema": {
+            "kind": "enum",
+            "type": "string | undefined",
+            "schema": {
+              "0": "undefined",
+              "1": "string"
+            }
+          },
+          "default": "\"div\""
         },
         {
           "name": "components",
@@ -7326,21 +7326,6 @@ export default {
       "events": [],
       "exposed": [
         {
-          "name": "tag",
-          "type": "string",
-          "description": "Root tag to use for rendering",
-          "declarations": [
-            {
-              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
-              "range": [
-                556,
-                603
-              ]
-            }
-          ],
-          "schema": "string"
-        },
-        {
           "name": "excerpt",
           "type": "boolean",
           "description": "Render only the excerpt",
@@ -7361,6 +7346,21 @@ export default {
               "1": "true"
             }
           }
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "description": "Root tag to use for rendering",
+          "declarations": [
+            {
+              "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
+              "range": [
+                556,
+                603
+              ]
+            }
+          ],
+          "schema": "string"
         },
         {
           "name": "components",
@@ -41745,7 +41745,7 @@ export default {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -41757,7 +41757,7 @@ export default {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
+                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -124990,7 +124990,7 @@ export default {
                                                                                               "description": "",
                                                                                               "tags": [],
                                                                                               "required": false,
-                                                                                              "type": "{ tag: string; excerpt: boolean; components: Record<string, any>; data: Record<string, any>; } | undefined",
+                                                                                              "type": "{ excerpt: boolean; tag: string; components: Record<string, any>; data: Record<string, any>; } | undefined",
                                                                                               "declarations": [
                                                                                                 {
                                                                                                   "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
@@ -125002,10 +125002,10 @@ export default {
                                                                                               ],
                                                                                               "schema": {
                                                                                                 "kind": "enum",
-                                                                                                "type": "{ tag: string; excerpt: boolean; components: Record<string, any>; data: Record<string, any>; } | undefined",
+                                                                                                "type": "{ excerpt: boolean; tag: string; components: Record<string, any>; data: Record<string, any>; } | undefined",
                                                                                                 "schema": {
                                                                                                   "0": "undefined",
-                                                                                                  "1": "{ tag: string; excerpt: boolean; components: Record<string, any>; data: Record<string, any>; }"
+                                                                                                  "1": "{ excerpt: boolean; tag: string; components: Record<string, any>; data: Record<string, any>; }"
                                                                                                 }
                                                                                               }
                                                                                             },
@@ -196058,7 +196058,7 @@ export default {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -196068,7 +196068,7 @@ export default {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl..."
+                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walking: boolean; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; ... 5 more ...; readonly sleeping?: boolean | undefined; }; }, ... 17 more ..., any>"
                                                                                       },
                                                                                       "LazyHomeDivider": {
                                                                                         "name": "LazyHomeDivider",
