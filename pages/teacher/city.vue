@@ -106,27 +106,36 @@ const BUILDINGS = [
   { code: 'cafe',           slot: 'bld_cafe',       name: '달콤 카페',           col: 25, row: 25, maxStage: 4, img: '/city_b/cafe_street.png',     cardStart: 102, scale: 1.38, kind: 'eat',    entry: [22, 25] },
   { code: 'clinic',         slot: 'bld_clinic',     name: '튼튼 보건소',         col: 18, row: 25, maxStage: 4, img: '/city_b/clinic_modern.png',   cardStart: 106, scale: 1.42, kind: 'study',  entry: [18, 22] },
   { code: 'stationery',     slot: 'bld_stationery', name: '문구점',              col: 10, row: 20, maxStage: 4, img: '/city_b/stationery_shop.png', cardStart: 98,  scale: 1.36, kind: 'eat',    entry: [13, 20] },
+  // 공공·안전·문화·체육 시설 (신규 추가)
+  { code: 'police',         slot: 'bld_police',     name: '우리반 경찰서',       col: 4,  row: 14, maxStage: 4, img: '/city_b/police_station.png',  cardStart: 130, scale: 1.50, kind: 'study',  entry: [7, 14] },
+  { code: 'fire',           slot: 'bld_fire',       name: '119 소방서',          col: 31, row: 20, maxStage: 4, img: '/city_b/fire_station.png',    cardStart: 134, scale: 1.52, kind: 'study',  entry: [28, 20] },
+  { code: 'cinema',         slot: 'bld_cinema',     name: '젤리 시네마',         col: 25, row: 21, maxStage: 4, img: '/city_b/cinema_hall.png',     cardStart: 138, scale: 1.55, kind: 'photo',  entry: [22, 21] },
+  { code: 'restaurant',     slot: 'bld_restaurant', name: '젤리 맛집 타운',      col: 15, row: 25, maxStage: 4, img: '/city_b/restaurant_k.png',    cardStart: 142, scale: 1.40, kind: 'eat',    entry: [15, 22] },
+  { code: 'post',           slot: 'bld_post',       name: '우리반 우체국',       col: 21, row: 25, maxStage: 4, img: '/city_b/post_office.png',     cardStart: 146, scale: 1.44, kind: 'bank',   entry: [21, 22] },
+  { code: 'gym',            slot: 'bld_gym',        name: '스마트 실내 체육관',  col: 15, row: 31, maxStage: 4, img: '/city_b/gym_arena.png',       cardStart: 148, scale: 1.62, kind: 'photo',  entry: [15, 28] },
   // 주거·공방·온실
   { code: 'house_2',        slot: 'bld_house_2',    name: '스카이 오피스',       col: 4,  row: 10, maxStage: 3, img: '/city_b/office_tall.png',     cardStart: 74,  scale: 1.50, kind: 'home',   entry: [7, 10] },
   { code: 'house_3',        slot: 'bld_house_3',    name: '브릭 도시 아파트',    col: 4,  row: 25, maxStage: 3, img: '/city_b/apt_modern.png',      cardStart: 77,  scale: 1.40, kind: 'home',   entry: [7, 25] },
-  { code: 'craft_shop',     slot: 'bld_craft_shop', name: '작은 공방',           col: 31, row: 16, maxStage: 3, img: '/city_b/apt_modern.png',      cardStart: 80,  scale: 1.36, kind: 'home',   entry: [28, 16] },
-  { code: 'greenhouse',     slot: 'bld_greenhouse', name: '유리 온실',           col: 18, row: 31, maxStage: 3, img: '/city_cards/card_085.png',    cardStart: 83,  scale: 1.32, kind: 'photo',  entry: [18, 28] },
+  { code: 'craft_shop',     slot: 'bld_craft_shop', name: '작은 공방',           col: 31, row: 16, maxStage: 3, img: '/city_b/bakery_street.png',   cardStart: 80,  scale: 1.38, kind: 'home',   entry: [28, 16] },
+  { code: 'greenhouse',     slot: 'bld_greenhouse', name: '스마트 유리 온실',    col: 18, row: 31, maxStage: 3, img: '/city_b/greenhouse_sf.png',   cardStart: 83,  scale: 1.42, kind: 'photo',  entry: [18, 28] },
 ]
 
 // 도심 스카이라인 주변 오피스/아파트군 (대도시 스케일 연출용)
 const SKYLINE_FILLERS = [
   { col: 4,  row: 4,  img: '/city_b/office_tall.png', scale: 1.42 },
   { col: 10, row: 4,  img: '/city_b/office_tall.png', scale: 1.48 },
+  { col: 15, row: 4,  img: '/city_b/apt_modern.png',  scale: 1.38 },
+  { col: 18, row: 4,  img: '/city_b/office_tall.png', scale: 1.44 },
+  { col: 21, row: 4,  img: '/city_b/apt_modern.png',  scale: 1.36 },
   { col: 25, row: 4,  img: '/city_b/office_tall.png', scale: 1.45 },
   { col: 31, row: 4,  img: '/city_b/apt_modern.png',  scale: 1.35 },
   { col: 31, row: 10, img: '/city_b/office_tall.png', scale: 1.46 },
   { col: 31, row: 25, img: '/city_b/apt_modern.png',  scale: 1.38 },
   { col: 31, row: 31, img: '/city_b/office_tall.png', scale: 1.40 },
   { col: 25, row: 31, img: '/city_b/apt_modern.png',  scale: 1.36 },
+  { col: 21, row: 31, img: '/city_b/dorm_apt.png',    scale: 1.36 },
   { col: 10, row: 31, img: '/city_b/apt_modern.png',  scale: 1.36 },
   { col: 4,  row: 31, img: '/city_b/office_tall.png', scale: 1.40 },
-  { col: 15, row: 4,  img: '/city_b/apt_modern.png',  scale: 1.34 },
-  { col: 21, row: 4,  img: '/city_b/apt_modern.png',  scale: 1.34 },
 ]
 
 // 조경·버스정류장·벤치·가로등
