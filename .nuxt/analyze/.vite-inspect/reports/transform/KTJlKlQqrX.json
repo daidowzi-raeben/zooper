@@ -4,105 +4,105 @@
     {
       "name": "vite:load-fallback",
       "result": "import { createApp, createSSRApp, nextTick } from \"vue\";\nimport \"#build/paths.mjs\";\nimport \"#build/fetch.mjs\";\nimport { applyPlugins, createNuxtApp } from \"./nuxt.js\";\nimport \"#build/css\";\nimport plugins from \"#build/plugins\";\nimport RootComponent from \"#build/root-component.mjs\";\nimport { vueAppRootContainer } from \"#build/nuxt.config.mjs\";\nlet entry;\nif (import.meta.server) {\n  entry = async function createNuxtAppServer(ssrContext) {\n    const vueApp = createApp(RootComponent);\n    const nuxt = createNuxtApp({ vueApp, ssrContext });\n    try {\n      await applyPlugins(nuxt, plugins);\n      await nuxt.hooks.callHook(\"app:created\", vueApp);\n    } catch (err) {\n      await nuxt.hooks.callHook(\"app:error\", err);\n      nuxt.payload.error = nuxt.payload.error || err;\n    }\n    if (ssrContext?._renderResponse) {\n      throw new Error(\"skipping render\");\n    }\n    return vueApp;\n  };\n}\nif (import.meta.client) {\n  if (import.meta.dev && import.meta.webpackHot) {\n    import.meta.webpackHot.accept();\n  }\n  let vueAppPromise;\n  entry = async function initApp() {\n    if (vueAppPromise) {\n      return vueAppPromise;\n    }\n    const isSSR = Boolean(\n      window.__NUXT__?.serverRendered || document.getElementById(\"__NUXT_DATA__\")?.dataset.ssr === \"true\"\n    );\n    const vueApp = isSSR ? createSSRApp(RootComponent) : createApp(RootComponent);\n    const nuxt = createNuxtApp({ vueApp });\n    async function handleVueError(err) {\n      await nuxt.callHook(\"app:error\", err);\n      nuxt.payload.error = nuxt.payload.error || err;\n    }\n    vueApp.config.errorHandler = handleVueError;\n    try {\n      await applyPlugins(nuxt, plugins);\n    } catch (err) {\n      handleVueError(err);\n    }\n    try {\n      await nuxt.hooks.callHook(\"app:created\", vueApp);\n      await nuxt.hooks.callHook(\"app:beforeMount\", vueApp);\n      vueApp.mount(vueAppRootContainer);\n      await nuxt.hooks.callHook(\"app:mounted\", vueApp);\n      await nextTick();\n    } catch (err) {\n      handleVueError(err);\n    }\n    if (vueApp.config.errorHandler === handleVueError)\n      vueApp.config.errorHandler = void 0;\n    return vueApp;\n  };\n  vueAppPromise = entry().catch((error) => {\n    console.error(\"Error while mounting app:\", error);\n    throw error;\n  });\n}\nexport default (ssrContext) => entry(ssrContext);\n",
-      "start": 1796569028047,
-      "end": 1796569028050,
+      "start": 1796571078036,
+      "end": 1796571078037,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796569028051,
-      "end": 1796569028051,
+      "start": 1796571078038,
+      "end": 1796571078039,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796569028052,
-      "end": 1796569028052,
+      "start": 1796571078039,
+      "end": 1796571078042,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796569028052,
-      "end": 1796569028052,
+      "start": 1796571078042,
+      "end": 1796571078042,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796569028052,
-      "end": 1796569028056,
+      "start": 1796571078042,
+      "end": 1796571078043,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796569028056,
-      "end": 1796569028058,
+      "start": 1796571078043,
+      "end": 1796571078044,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796569028058,
-      "end": 1796569028058,
+      "start": 1796571078044,
+      "end": 1796571078045,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796569028058,
-      "end": 1796569028058,
+      "start": 1796571078045,
+      "end": 1796571078045,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796569028058,
-      "end": 1796569028059,
+      "start": 1796571078045,
+      "end": 1796571078045,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796569028059,
-      "end": 1796569028059,
+      "start": 1796571078045,
+      "end": 1796571078045,
       "order": "normal"
     },
     {
       "name": "vite:vue",
-      "start": 1796569028059,
-      "end": 1796569028060,
+      "start": 1796571078046,
+      "end": 1796571078046,
       "order": "normal"
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796569028060,
-      "end": 1796569028060,
+      "start": 1796571078046,
+      "end": 1796571078047,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796569028060,
-      "end": 1796569028061,
+      "start": 1796571078048,
+      "end": 1796571078048,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796569028061,
-      "end": 1796569028061,
+      "start": 1796571078048,
+      "end": 1796571078048,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796569028061,
-      "end": 1796569028061,
+      "start": 1796571078048,
+      "end": 1796571078048,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796569028062,
-      "end": 1796569028062,
+      "start": 1796571078048,
+      "end": 1796571078049,
       "order": "normal"
     },
     {
       "name": "replace",
       "result": "import { createApp, createSSRApp, nextTick } from \"vue\";\nimport \"#build/paths.mjs\";\nimport \"#build/fetch.mjs\";\nimport { applyPlugins, createNuxtApp } from \"./nuxt.js\";\nimport \"#build/css\";\nimport plugins from \"#build/plugins\";\nimport RootComponent from \"#build/root-component.mjs\";\nimport { vueAppRootContainer } from \"#build/nuxt.config.mjs\";\nlet entry;\nif (false) {\n  entry = async function createNuxtAppServer(ssrContext) {\n    const vueApp = createApp(RootComponent);\n    const nuxt = createNuxtApp({ vueApp, ssrContext });\n    try {\n      await applyPlugins(nuxt, plugins);\n      await nuxt.hooks.callHook(\"app:created\", vueApp);\n    } catch (err) {\n      await nuxt.hooks.callHook(\"app:error\", err);\n      nuxt.payload.error = nuxt.payload.error || err;\n    }\n    if (ssrContext?._renderResponse) {\n      throw new Error(\"skipping render\");\n    }\n    return vueApp;\n  };\n}\nif (true) {\n  if (false && import.meta.webpackHot) {\n    import.meta.webpackHot.accept();\n  }\n  let vueAppPromise;\n  entry = async function initApp() {\n    if (vueAppPromise) {\n      return vueAppPromise;\n    }\n    const isSSR = Boolean(\n      window.__NUXT__?.serverRendered || document.getElementById(\"__NUXT_DATA__\")?.dataset.ssr === \"true\"\n    );\n    const vueApp = isSSR ? createSSRApp(RootComponent) : createApp(RootComponent);\n    const nuxt = createNuxtApp({ vueApp });\n    async function handleVueError(err) {\n      await nuxt.callHook(\"app:error\", err);\n      nuxt.payload.error = nuxt.payload.error || err;\n    }\n    vueApp.config.errorHandler = handleVueError;\n    try {\n      await applyPlugins(nuxt, plugins);\n    } catch (err) {\n      handleVueError(err);\n    }\n    try {\n      await nuxt.hooks.callHook(\"app:created\", vueApp);\n      await nuxt.hooks.callHook(\"app:beforeMount\", vueApp);\n      vueApp.mount(vueAppRootContainer);\n      await nuxt.hooks.callHook(\"app:mounted\", vueApp);\n      await nextTick();\n    } catch (err) {\n      handleVueError(err);\n    }\n    if (vueApp.config.errorHandler === handleVueError)\n      vueApp.config.errorHandler = void 0;\n    return vueApp;\n  };\n  vueAppPromise = entry().catch((error) => {\n    console.error(\"Error while mounting app:\", error);\n    throw error;\n  });\n}\nexport default (ssrContext) => entry(ssrContext);\n",
-      "start": 1796569028062,
-      "end": 1796569028067,
+      "start": 1796571078049,
+      "end": 1796571078057,
       "order": "normal",
       "sourcemaps": {
         "version": 3,
@@ -115,116 +115,116 @@
     },
     {
       "name": "ssr-styles",
-      "start": 1796569028068,
-      "end": 1796569028068,
+      "start": 1796571078057,
+      "end": 1796571078058,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796569028068,
-      "end": 1796569028068,
+      "start": 1796571078058,
+      "end": 1796571078059,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796569028068,
-      "end": 1796569028068,
+      "start": 1796571078059,
+      "end": 1796571078059,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796569028069,
-      "end": 1796569028069,
+      "start": 1796571078059,
+      "end": 1796571078060,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796569028069,
-      "end": 1796569028070,
+      "start": 1796571078060,
+      "end": 1796571078061,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796569028070,
-      "end": 1796569028070,
+      "start": 1796571078061,
+      "end": 1796571078061,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796569028070,
-      "end": 1796569028082,
+      "start": 1796571078061,
+      "end": 1796571078084,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796569028082,
-      "end": 1796569028082,
+      "start": 1796571078084,
+      "end": 1796571078085,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796569028082,
-      "end": 1796569028082,
+      "start": 1796571078085,
+      "end": 1796571078085,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796569028082,
-      "end": 1796569028083,
+      "start": 1796571078085,
+      "end": 1796571078085,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796569028083,
-      "end": 1796569028084,
+      "start": 1796571078085,
+      "end": 1796571078086,
       "order": "post"
     },
     {
       "name": "unctx:transform",
-      "start": 1796569028084,
-      "end": 1796569028085,
+      "start": 1796571078086,
+      "end": 1796571078087,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796569028085,
-      "end": 1796569028085,
+      "start": 1796571078087,
+      "end": 1796571078088,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796569028085,
-      "end": 1796569028085,
+      "start": 1796571078088,
+      "end": 1796571078088,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796569028085,
-      "end": 1796569028085,
+      "start": 1796571078088,
+      "end": 1796571078089,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796569028085,
-      "end": 1796569028086,
+      "start": 1796571078089,
+      "end": 1796571078089,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796569028086,
-      "end": 1796569028086,
+      "start": 1796571078089,
+      "end": 1796571078090,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796569028086,
-      "end": 1796569028087,
+      "start": 1796571078090,
+      "end": 1796571078093,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796569028087,
-      "end": 1796569028093,
+      "start": 1796571078093,
+      "end": 1796571078093,
       "order": "normal"
     }
   ]

@@ -4,7 +4,7 @@ import { defuFn } from 'defu'
 
 const inlineConfig = {
   "nuxt": {
-    "buildId": "04d34ffc-293c-4023-bac7-934b83da2590"
+    "buildId": "6f4b493a-08b2-41cc-a6ce-38b5925094e6"
   },
   "ui": {
     "primary": "green",
