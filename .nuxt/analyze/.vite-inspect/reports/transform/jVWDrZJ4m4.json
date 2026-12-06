@@ -4,8 +4,8 @@
     {
       "name": "vite:vue",
       "result": "\nexport default (sfc, props) => {\n  const target = sfc.__vccOpts || sfc;\n  for (const [key, val] of props) {\n    target[key] = val;\n  }\n  return target;\n}\n",
-      "start": 1796563870141,
-      "end": 1796563870141,
+      "start": 1796565077070,
+      "end": 1796565077070,
       "sourcemaps": null
     }
   ]
