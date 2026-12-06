@@ -4,105 +4,105 @@
     {
       "name": "vite:load-fallback",
       "result": "import { withBase } from \"ufo\";\nimport { useContentPreview } from \"./preview.js\";\nimport { useRuntimeConfig, useRequestEvent } from \"#imports\";\nexport const withContentBase = (url) => withBase(url, useRuntimeConfig().public.content.api.baseURL);\nexport const useContentDisabled = () => {\n  console.warn(\"useContent is only accessible when you are using `documentDriven` mode.\");\n  console.warn(\"Learn more by visiting: https://content.nuxt.com/document-driven\");\n  throw new Error(\"useContent is only accessible when you are using `documentDriven` mode.\");\n};\nexport const navigationDisabled = () => {\n  console.warn(\"Navigation is only accessible when you enable it in module options.\");\n  console.warn(\"Learn more by visiting: https://content.nuxt.com/get-started/configuration#navigation\");\n  throw new Error(\"Navigation is only accessible when you enable it in module options.\");\n};\nexport const addPrerenderPath = (path) => {\n  const event = useRequestEvent();\n  if (event) {\n    event.node.res.setHeader(\n      \"x-nitro-prerender\",\n      [\n        event.node.res.getHeader(\"x-nitro-prerender\"),\n        path\n      ].filter(Boolean).join(\",\")\n    );\n  }\n};\nexport const shouldUseClientDB = () => {\n  const { experimental } = useRuntimeConfig().public.content;\n  if (import.meta.server) {\n    return false;\n  }\n  if (experimental.clientDB) {\n    return true;\n  }\n  return useContentPreview().isEnabled();\n};\n",
-      "start": 1796561834685,
-      "end": 1796561834799,
+      "start": 1796563256322,
+      "end": 1796563256892,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256892,
+      "end": 1796563256892,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256893,
+      "end": 1796563256893,
       "order": "normal"
     },
     {
       "name": "vite:vue",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256893,
+      "end": 1796563256893,
       "order": "normal"
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256893,
+      "end": 1796563256893,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796561834799,
-      "end": 1796561834799,
+      "start": 1796563256893,
+      "end": 1796563256893,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796561834839,
-      "end": 1796561834856,
+      "start": 1796563256893,
+      "end": 1796563256893,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796561834858,
-      "end": 1796561834858,
+      "start": 1796563256894,
+      "end": 1796563256894,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796561834859,
-      "end": 1796561834860,
+      "start": 1796563256894,
+      "end": 1796563256894,
       "order": "normal"
     },
     {
       "name": "replace",
       "result": "import { withBase } from \"ufo\";\nimport { useContentPreview } from \"./preview.js\";\nimport { useRuntimeConfig, useRequestEvent } from \"#imports\";\nexport const withContentBase = (url) => withBase(url, useRuntimeConfig().public.content.api.baseURL);\nexport const useContentDisabled = () => {\n  console.warn(\"useContent is only accessible when you are using `documentDriven` mode.\");\n  console.warn(\"Learn more by visiting: https://content.nuxt.com/document-driven\");\n  throw new Error(\"useContent is only accessible when you are using `documentDriven` mode.\");\n};\nexport const navigationDisabled = () => {\n  console.warn(\"Navigation is only accessible when you enable it in module options.\");\n  console.warn(\"Learn more by visiting: https://content.nuxt.com/get-started/configuration#navigation\");\n  throw new Error(\"Navigation is only accessible when you enable it in module options.\");\n};\nexport const addPrerenderPath = (path) => {\n  const event = useRequestEvent();\n  if (event) {\n    event.node.res.setHeader(\n      \"x-nitro-prerender\",\n      [\n        event.node.res.getHeader(\"x-nitro-prerender\"),\n        path\n      ].filter(Boolean).join(\",\")\n    );\n  }\n};\nexport const shouldUseClientDB = () => {\n  const { experimental } = useRuntimeConfig().public.content;\n  if (false) {\n    return false;\n  }\n  if (experimental.clientDB) {\n    return true;\n  }\n  return useContentPreview().isEnabled();\n};\n",
-      "start": 1796561834860,
-      "end": 1796561834860,
+      "start": 1796563256894,
+      "end": 1796563256895,
       "order": "normal",
       "sourcemaps": {
         "version": 3,
@@ -115,69 +115,69 @@
     },
     {
       "name": "ssr-styles",
-      "start": 1796561834861,
-      "end": 1796561834861,
+      "start": 1796563256895,
+      "end": 1796563256895,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796561834861,
-      "end": 1796561834861,
+      "start": 1796563256895,
+      "end": 1796563256895,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796561834861,
-      "end": 1796561834861,
+      "start": 1796563256895,
+      "end": 1796563256895,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796561834966,
-      "end": 1796561834966,
+      "start": 1796563256896,
+      "end": 1796563256896,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796561834972,
-      "end": 1796561834974,
+      "start": 1796563256896,
+      "end": 1796563256896,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796561834996,
-      "end": 1796561834997,
+      "start": 1796563256896,
+      "end": 1796563256896,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796561835020,
-      "end": 1796561835023,
+      "start": 1796563256896,
+      "end": 1796563256896,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796561835023,
-      "end": 1796561835023,
+      "start": 1796563256896,
+      "end": 1796563256896,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796561835024,
-      "end": 1796561835024,
+      "start": 1796563256896,
+      "end": 1796563256896,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796561835072,
-      "end": 1796561835073,
+      "start": 1796563256954,
+      "end": 1796563256954,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
       "result": "import { useRuntimeConfig } from '#app/nuxt';\nimport { useRequestEvent } from '#app/composables/ssr';\nimport { withBase } from \"ufo\";\nimport { useContentPreview } from \"./preview.js\";\nexport const withContentBase = (url) => withBase(url, useRuntimeConfig().public.content.api.baseURL);\nexport const useContentDisabled = () => {\n  console.warn(\"useContent is only accessible when you are using `documentDriven` mode.\");\n  console.warn(\"Learn more by visiting: https://content.nuxt.com/document-driven\");\n  throw new Error(\"useContent is only accessible when you are using `documentDriven` mode.\");\n};\nexport const navigationDisabled = () => {\n  console.warn(\"Navigation is only accessible when you enable it in module options.\");\n  console.warn(\"Learn more by visiting: https://content.nuxt.com/get-started/configuration#navigation\");\n  throw new Error(\"Navigation is only accessible when you enable it in module options.\");\n};\nexport const addPrerenderPath = (path) => {\n  const event = useRequestEvent();\n  if (event) {\n    event.node.res.setHeader(\n      \"x-nitro-prerender\",\n      [\n        event.node.res.getHeader(\"x-nitro-prerender\"),\n        path\n      ].filter(Boolean).join(\",\")\n    );\n  }\n};\nexport const shouldUseClientDB = () => {\n  const { experimental } = useRuntimeConfig().public.content;\n  if (false) {\n    return false;\n  }\n  if (experimental.clientDB) {\n    return true;\n  }\n  return useContentPreview().isEnabled();\n};\n",
-      "start": 1796561835073,
-      "end": 1796561835081,
+      "start": 1796563256955,
+      "end": 1796563256957,
       "order": "post",
       "sourcemaps": {
         "version": 3,
@@ -190,50 +190,50 @@
     },
     {
       "name": "unctx:transform",
-      "start": 1796561835083,
-      "end": 1796561835083,
+      "start": 1796563256957,
+      "end": 1796563256958,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796561835083,
-      "end": 1796561835084,
+      "start": 1796563256958,
+      "end": 1796563256958,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796561835084,
-      "end": 1796561835084,
+      "start": 1796563256958,
+      "end": 1796563256958,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796561835084,
-      "end": 1796561835084,
+      "start": 1796563256958,
+      "end": 1796563256959,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796561835084,
-      "end": 1796561835084,
+      "start": 1796563256959,
+      "end": 1796563256959,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796561835085,
-      "end": 1796561835085,
+      "start": 1796563256960,
+      "end": 1796563256961,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796561835085,
-      "end": 1796561835085,
+      "start": 1796563256961,
+      "end": 1796563256961,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796561835085,
-      "end": 1796561835085,
+      "start": 1796563256961,
+      "end": 1796563256961,
       "order": "normal"
     }
   ]

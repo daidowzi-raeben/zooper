@@ -1,0 +1,1 @@
+import s from"./ContentSlot.D3Dduaho.js";import{d as o,ap as p,aw as u,J as f}from"./entry.NebaahyZ.js";import"./node.CxYJgpPD.js";const d=o({name:"Markdown",extends:s,setup(t){const{parent:e}=p(),{between:n,default:a}=u(),r=f(()=>typeof t.unwrap=="string"?t.unwrap.split(" "):["*"]);return{fallbackSlot:a,tags:r,between:n,parent:e}}});export{d as default};

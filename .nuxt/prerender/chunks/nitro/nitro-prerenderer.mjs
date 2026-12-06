@@ -54,7 +54,7 @@ const appConfig0 = defineAppConfig({
 
 const inlineAppConfig = {
   "nuxt": {
-    "buildId": "419205cb-5827-4187-ac3a-2d5d3c86ffb1"
+    "buildId": "1702f35a-ab02-4bd7-bc30-c112f5d05bdd"
   },
   "ui": {
     "primary": "green",
@@ -159,7 +159,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1796561790800,
+      "integrity": 1796563198609,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -2729,6 +2729,16 @@ const components = {
                                     }
                                   }
                                 },
+                                "title": {
+                                  "name": "title",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -2751,16 +2761,6 @@ const components = {
                                 },
                                 "_path": {
                                   "name": "_path",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
-                                "title": {
-                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -4620,6 +4620,16 @@ const components = {
                                 }
                               }
                             },
+                            "title": {
+                              "name": "title",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -4642,16 +4652,6 @@ const components = {
                             },
                             "_path": {
                               "name": "_path",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
-                            "title": {
-                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -5705,6 +5705,16 @@ const components = {
                                     }
                                   }
                                 },
+                                "title": {
+                                  "name": "title",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -5727,16 +5737,6 @@ const components = {
                                 },
                                 "_path": {
                                   "name": "_path",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
-                                "title": {
-                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -7525,6 +7525,16 @@ const components = {
                                 }
                               }
                             },
+                            "title": {
+                              "name": "title",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -7547,16 +7557,6 @@ const components = {
                             },
                             "_path": {
                               "name": "_path",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
-                            "title": {
-                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -42879,7 +42879,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -42891,7 +42891,7 @@ const components = {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>",
+                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -71141,8 +71141,8 @@ const components = {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ indicator?: { percent: number; value: number; } | undefined; label?: { percent: number; value: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@613": {
-                                                                                                        "name": "__@SlotSymbol@613",
+                                                                                                      "__@SlotSymbol@608": {
+                                                                                                        "name": "__@SlotSymbol@608",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -72755,8 +72755,8 @@ const components = {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ default?: any[] | undefined; indicator?: { percent: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@613": {
-                                                                                                        "name": "__@SlotSymbol@613",
+                                                                                                      "__@SlotSymbol@608": {
+                                                                                                        "name": "__@SlotSymbol@608",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -120770,6 +120770,16 @@ const components = {
                                                                                                                               }
                                                                                                                             }
                                                                                                                           },
+                                                                                                                          "title": {
+                                                                                                                            "name": "title",
+                                                                                                                            "global": false,
+                                                                                                                            "description": "",
+                                                                                                                            "tags": [],
+                                                                                                                            "required": false,
+                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                                                                                                            "declarations": [],
+                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                                                                                                          },
                                                                                                                           "_id": {
                                                                                                                             "name": "_id",
                                                                                                                             "global": false,
@@ -120792,16 +120802,6 @@ const components = {
                                                                                                                           },
                                                                                                                           "_path": {
                                                                                                                             "name": "_path",
-                                                                                                                            "global": false,
-                                                                                                                            "description": "",
-                                                                                                                            "tags": [],
-                                                                                                                            "required": false,
-                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                                                                                                            "declarations": [],
-                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                                                                                                          },
-                                                                                                                          "title": {
-                                                                                                                            "name": "title",
                                                                                                                             "global": false,
                                                                                                                             "description": "",
                                                                                                                             "tags": [],
@@ -197192,7 +197192,7 @@ const components = {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -197202,7 +197202,7 @@ const components = {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>"
+                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl..."
                                                                                       },
                                                                                       "LazyHomeDivider": {
                                                                                         "name": "LazyHomeDivider",
@@ -218812,7 +218812,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1796561790800.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1796563198609.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },

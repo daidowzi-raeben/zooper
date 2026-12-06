@@ -1595,6 +1595,16 @@ export default {
                                     }
                                   }
                                 },
+                                "title": {
+                                  "name": "title",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -1617,16 +1627,6 @@ export default {
                                 },
                                 "_path": {
                                   "name": "_path",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
-                                "title": {
-                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -3486,6 +3486,16 @@ export default {
                                 }
                               }
                             },
+                            "title": {
+                              "name": "title",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -3508,16 +3518,6 @@ export default {
                             },
                             "_path": {
                               "name": "_path",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
-                            "title": {
-                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -4571,6 +4571,16 @@ export default {
                                     }
                                   }
                                 },
+                                "title": {
+                                  "name": "title",
+                                  "global": false,
+                                  "description": "",
+                                  "tags": [],
+                                  "required": false,
+                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                  "declarations": [],
+                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                },
                                 "_id": {
                                   "name": "_id",
                                   "global": false,
@@ -4593,16 +4603,6 @@ export default {
                                 },
                                 "_path": {
                                   "name": "_path",
-                                  "global": false,
-                                  "description": "",
-                                  "tags": [],
-                                  "required": false,
-                                  "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                  "declarations": [],
-                                  "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                },
-                                "title": {
-                                  "name": "title",
                                   "global": false,
                                   "description": "",
                                   "tags": [],
@@ -6391,6 +6391,16 @@ export default {
                                 }
                               }
                             },
+                            "title": {
+                              "name": "title",
+                              "global": false,
+                              "description": "",
+                              "tags": [],
+                              "required": false,
+                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                              "declarations": [],
+                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                            },
                             "_id": {
                               "name": "_id",
                               "global": false,
@@ -6413,16 +6423,6 @@ export default {
                             },
                             "_path": {
                               "name": "_path",
-                              "global": false,
-                              "description": "",
-                              "tags": [],
-                              "required": false,
-                              "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                              "declarations": [],
-                              "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                            },
-                            "title": {
-                              "name": "title",
                               "global": false,
                               "description": "",
                               "tags": [],
@@ -41745,7 +41745,7 @@ export default {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -41757,7 +41757,7 @@ export default {
                                                                                         ],
                                                                                         "schema": {
                                                                                           "kind": "object",
-                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>",
+                                                                                          "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
                                                                                           "schema": {
                                                                                             "___isFragment": {
                                                                                               "name": "___isFragment",
@@ -70007,8 +70007,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ indicator?: { percent: number; value: number; } | undefined; label?: { percent: number; value: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@613": {
-                                                                                                        "name": "__@SlotSymbol@613",
+                                                                                                      "__@SlotSymbol@608": {
+                                                                                                        "name": "__@SlotSymbol@608",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -71621,8 +71621,8 @@ export default {
                                                                                                     "kind": "object",
                                                                                                     "type": "SlotsType<{ default?: any[] | undefined; indicator?: { percent: number; } | undefined; }>",
                                                                                                     "schema": {
-                                                                                                      "__@SlotSymbol@613": {
-                                                                                                        "name": "__@SlotSymbol@613",
+                                                                                                      "__@SlotSymbol@608": {
+                                                                                                        "name": "__@SlotSymbol@608",
                                                                                                         "global": false,
                                                                                                         "description": "",
                                                                                                         "tags": [],
@@ -119636,6 +119636,16 @@ export default {
                                                                                                                               }
                                                                                                                             }
                                                                                                                           },
+                                                                                                                          "title": {
+                                                                                                                            "name": "title",
+                                                                                                                            "global": false,
+                                                                                                                            "description": "",
+                                                                                                                            "tags": [],
+                                                                                                                            "required": false,
+                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
+                                                                                                                            "declarations": [],
+                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
+                                                                                                                          },
                                                                                                                           "_id": {
                                                                                                                             "name": "_id",
                                                                                                                             "global": false,
@@ -119658,16 +119668,6 @@ export default {
                                                                                                                           },
                                                                                                                           "_path": {
                                                                                                                             "name": "_path",
-                                                                                                                            "global": false,
-                                                                                                                            "description": "",
-                                                                                                                            "tags": [],
-                                                                                                                            "required": false,
-                                                                                                                            "type": "string | number | boolean | RegExp | QueryBuilderWhere | undefined",
-                                                                                                                            "declarations": [],
-                                                                                                                            "schema": "string | number | boolean | RegExp | QueryBuilderWhere | undefined"
-                                                                                                                          },
-                                                                                                                          "title": {
-                                                                                                                            "name": "title",
                                                                                                                             "global": false,
                                                                                                                             "description": "",
                                                                                                                             "tags": [],
@@ -196058,7 +196058,7 @@ export default {
                                                                                         "description": "",
                                                                                         "tags": [],
                                                                                         "required": true,
-                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>",
+                                                                                        "type": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl...",
                                                                                         "declarations": [
                                                                                           {
                                                                                             "file": "/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/.nuxt/components.d.ts",
@@ -196068,7 +196068,7 @@ export default {
                                                                                             ]
                                                                                           }
                                                                                         ],
-                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<string, any> | undefined; }; }, ... 17 more ..., any>"
+                                                                                        "schema": "DefineComponent<{}, { size: string; gender: string; equipped: Record<string, any>; walkFrame: number; direction: string; sleeping: boolean; $props: { readonly size?: string | undefined; readonly gender?: string | undefined; readonly equipped?: Record<...> | undefined; readonly walkFrame?: number | undefined; readonl..."
                                                                                       },
                                                                                       "LazyHomeDivider": {
                                                                                         "name": "LazyHomeDivider",
