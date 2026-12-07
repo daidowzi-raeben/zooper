@@ -54,7 +54,7 @@ const appConfig0 = defineAppConfig({
 
 const inlineAppConfig = {
   "nuxt": {
-    "buildId": "432366cb-9051-4474-b17d-16e023bd76bd"
+    "buildId": "f01ff993-385e-4571-9a2f-9eb67bad7052"
   },
   "ui": {
     "primary": "green",
@@ -159,7 +159,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1796605939905,
+      "integrity": 1796607767387,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -218812,7 +218812,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _NXFU2s, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1796605939905.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1796607767387.json', handler: _sBLiln, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _TrjtO3, lazy: false, middleware: false, method: "get" },

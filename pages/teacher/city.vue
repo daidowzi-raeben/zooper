@@ -280,6 +280,7 @@ const layerToggle = ref({
   nature: true,
   street: true,
   skyline: true,
+  vehicles: true,
 })
 
 const buildingToggle = ref(
@@ -291,7 +292,59 @@ const setAllObjects = (val) => {
   layerToggle.value.nature = val
   layerToggle.value.street = val
   layerToggle.value.skyline = val
+  layerToggle.value.vehicles = val
   for (const b of BUILDINGS) buildingToggle.value[b.code] = val
+}
+
+// ---------------------------------------------------------------------------
+// 4줄 대로 순환 주행 차량 (파랑 간선버스 · 노란 스쿨버스 · 민트 전기차 · 택배 포터)
+// ---------------------------------------------------------------------------
+const INNER_CW  = [[13, 13], [22, 13], [22, 22], [13, 22]]
+const INNER_CCW = [[13, 13], [13, 22], [22, 22], [22, 13]]
+const OUTER_CW  = [[7, 7],   [28, 7],  [28, 28], [7, 28]]
+const OUTER_CCW = [[7, 7],   [7, 28],  [28, 28], [28, 7]]
+
+const vehicles = ref([
+  { id: 'v1', prefix: 'veh_bus',    route: INNER_CW,  seg: 0, t: 0.15, speed: 1.55, size: 112, x: 0, y: 0, dir: 'SE', z: 100 },
+  { id: 'v2', prefix: 'veh_school', route: INNER_CCW, seg: 1, t: 0.45, speed: 1.45, size: 104, x: 0, y: 0, dir: 'SE', z: 100 },
+  { id: 'v3', prefix: 'veh_ev',     route: INNER_CW,  seg: 2, t: 0.55, speed: 2.10, size: 90,  x: 0, y: 0, dir: 'NW', z: 100 },
+  { id: 'v4', prefix: 'veh_truck',  route: INNER_CCW, seg: 3, t: 0.25, speed: 1.65, size: 100, x: 0, y: 0, dir: 'NW', z: 100 },
+  { id: 'v5', prefix: 'veh_bus',    route: OUTER_CW,  seg: 0, t: 0.35, speed: 1.75, size: 112, x: 0, y: 0, dir: 'SE', z: 100 },
+  { id: 'v6', prefix: 'veh_ev',     route: OUTER_CCW, seg: 1, t: 0.65, speed: 2.25, size: 90,  x: 0, y: 0, dir: 'SE', z: 100 },
+  { id: 'v7', prefix: 'veh_school', route: OUTER_CW,  seg: 2, t: 0.20, speed: 1.55, size: 104, x: 0, y: 0, dir: 'NW', z: 100 },
+  { id: 'v8', prefix: 'veh_truck',  route: OUTER_CCW, seg: 3, t: 0.75, speed: 1.80, size: 100, x: 0, y: 0, dir: 'NW', z: 100 },
+])
+
+const updateVehicles = (dt) => {
+  if (viewMode.value === 'empty' || !layerToggle.value.roads || !layerToggle.value.vehicles) return
+  for (const v of vehicles.value) {
+    const p0 = v.route[v.seg]
+    const p1 = v.route[(v.seg + 1) % v.route.length]
+    const dc = p1[0] - p0[0]
+    const dr = p1[1] - p0[1]
+    const segLen = Math.max(1, Math.hypot(dc, dr))
+    v.t += (v.speed * dt) / segLen
+    if (v.t >= 1) {
+      v.t -= 1
+      v.seg = (v.seg + 1) % v.route.length
+    }
+    const a0 = v.route[v.seg]
+    const a1 = v.route[(v.seg + 1) % v.route.length]
+    const dCol = a1[0] - a0[0]
+    const dRow = a1[1] - a0[1]
+    // 우측통행 차선 오프셋 (+0.20 타일)
+    let offC = 0, offR = 0
+    if (dCol > 0) { v.dir = 'SE'; offR = 0.20 }
+    else if (dCol < 0) { v.dir = 'NW'; offR = -0.20 }
+    else if (dRow > 0) { v.dir = 'SW'; offC = -0.20 }
+    else { v.dir = 'NE'; offC = 0.20 }
+    const curC = a0[0] + dCol * v.t + offC
+    const curR = a0[1] + dRow * v.t + offR
+    const pos = isoToScreen(curC, curR)
+    v.x = pos.x
+    v.y = pos.y
+    v.z = Math.floor(pos.y) + 2
+  }
 }
 
 const isBuildingVisible = (b) => {
@@ -695,12 +748,15 @@ const tick = (ts) => {
     }
   }
 
+  updateVehicles(dt)
+
   zoom.value += (targetZoom.value - zoom.value) * Math.min(1, dt * 8)
   if (followStudentIdx.value) {
     const target = list.find(a => a.idx === followStudentIdx.value)
     if (target) {
-      const fx = target.inDorm ? isoToScreen(10, 25).x : target.x
-      const fy = target.inDorm ? isoToScreen(10, 25).y : target.y - 25
+      const dormBld = BUILDINGS.find(b => b.code === 'house_1') || { col: 25, row: 10 }
+      const fx = target.inDorm ? isoToScreen(dormBld.col, dormBld.row).x : target.x
+      const fy = target.inDorm ? isoToScreen(dormBld.col, dormBld.row).y : target.y - 25
       camX.value += (fx - camX.value) * Math.min(1, dt * 6)
       camY.value += (fy - camY.value) * Math.min(1, dt * 6)
     }
@@ -1026,6 +1082,25 @@ onUnmounted(() => {
           </div>
         </div>
 
+        <!-- 4.5. 도심 대로 순환 차량 (버스·스쿨버스·전기차·택배차) -->
+        <template v-if="viewMode !== 'empty' && layerToggle.roads && layerToggle.vehicles">
+          <img
+            v-for="v in vehicles"
+            :key="v.id"
+            :src="`/city_b/${v.prefix}_${v.dir}.png`"
+            alt=""
+            class="pixel-art object-contain absolute pointer-events-none drop-shadow-md"
+            :style="{
+              left: v.x + 'px',
+              top: v.y + 'px',
+              width: v.size + 'px',
+              height: v.size + 'px',
+              transform: 'translate(-50%, -68%)',
+              zIndex: v.z
+            }"
+          />
+        </template>
+
         <!-- 5. 실제 학생 픽셀 아바타들 (스마트팜 8프레임 걷기 + 침낭 + 클릭 포커싱) -->
         <div
           v-for="agent in agents"
@@ -1184,6 +1259,10 @@ onUnmounted(() => {
               <label class="flex items-center gap-1.5 bg-white/5 px-2.5 py-1.5 rounded-xl text-[11px] font-bold cursor-pointer">
                 <input type="checkbox" v-model="layerToggle.skyline" class="accent-purple-400" />
                 <span>🏢 주변 빌딩군</span>
+              </label>
+              <label class="flex items-center gap-1.5 bg-white/5 px-2.5 py-1.5 rounded-xl text-[11px] font-bold cursor-pointer col-span-2">
+                <input type="checkbox" v-model="layerToggle.vehicles" class="accent-cyan-400" />
+                <span>🚌 대로 주행 차량 (버스·전기차·택배)</span>
               </label>
             </div>
 

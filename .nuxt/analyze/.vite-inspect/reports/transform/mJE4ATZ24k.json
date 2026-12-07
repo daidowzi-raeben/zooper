@@ -4,105 +4,105 @@
     {
       "name": "virtual",
       "result": "import { joinURL } from 'ufo'\nimport { useRuntimeConfig } from '#internal/nitro'\nconst appConfig = useRuntimeConfig().app\nexport const baseURL = () => appConfig.baseURL\nexport const buildAssetsDir = () => appConfig.buildAssetsDir\nexport const buildAssetsURL = (...path) => joinURL(publicAssetsURL(), buildAssetsDir(), ...path)\nexport const publicAssetsURL = (...path) => {\n  const publicBase = appConfig.cdnURL || appConfig.baseURL\n  return path.length ? joinURL(publicBase, ...path) : publicBase\n}\nif (import.meta.client) {\n  globalThis.__buildAssetsURL = buildAssetsURL\n  globalThis.__publicAssetsURL = publicAssetsURL\n}",
-      "start": 1796606012610,
-      "end": 1796606012610,
+      "start": 1796607775275,
+      "end": 1796607775275,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796606012611,
-      "end": 1796606012611,
+      "start": 1796607775275,
+      "end": 1796607775275,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796606012611,
-      "end": 1796606012612,
+      "start": 1796607775275,
+      "end": 1796607775276,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796606012612,
-      "end": 1796606012612,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796606012612,
-      "end": 1796606012612,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796606012612,
-      "end": 1796606012613,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796606012613,
-      "end": 1796606012613,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796606012613,
-      "end": 1796606012613,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796606012613,
-      "end": 1796606012613,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796606012613,
-      "end": 1796606012613,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "vite:vue",
-      "start": 1796606012613,
-      "end": 1796606012614,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796606012614,
-      "end": 1796606012614,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796606012614,
-      "end": 1796606012614,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796606012615,
-      "end": 1796606012615,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796606012615,
-      "end": 1796606012615,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796606012615,
-      "end": 1796606012615,
+      "start": 1796607775276,
+      "end": 1796607775276,
       "order": "normal"
     },
     {
       "name": "replace",
       "result": "import { joinURL } from 'ufo'\nimport { useRuntimeConfig } from '#internal/nitro'\nconst appConfig = useRuntimeConfig().app\nexport const baseURL = () => appConfig.baseURL\nexport const buildAssetsDir = () => appConfig.buildAssetsDir\nexport const buildAssetsURL = (...path) => joinURL(publicAssetsURL(), buildAssetsDir(), ...path)\nexport const publicAssetsURL = (...path) => {\n  const publicBase = appConfig.cdnURL || appConfig.baseURL\n  return path.length ? joinURL(publicBase, ...path) : publicBase\n}\nif (true) {\n  globalThis.__buildAssetsURL = buildAssetsURL\n  globalThis.__publicAssetsURL = publicAssetsURL\n}",
-      "start": 1796606012615,
-      "end": 1796606012617,
+      "start": 1796607775276,
+      "end": 1796607775277,
       "order": "normal",
       "sourcemaps": {
         "version": 3,
@@ -115,116 +115,116 @@
     },
     {
       "name": "ssr-styles",
-      "start": 1796606012617,
-      "end": 1796606012617,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796606012618,
-      "end": 1796606012619,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796606012619,
-      "end": 1796606012619,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796606012619,
-      "end": 1796606012619,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796606012619,
-      "end": 1796606012620,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796606012620,
-      "end": 1796606012620,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796606012620,
-      "end": 1796606012620,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796606012620,
-      "end": 1796606012620,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796606012621,
-      "end": 1796606012621,
+      "start": 1796607775277,
+      "end": 1796607775277,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796606012621,
-      "end": 1796606012623,
+      "start": 1796607775277,
+      "end": 1796607775278,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796606012624,
-      "end": 1796606012672,
+      "start": 1796607775278,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "unctx:transform",
-      "start": 1796606012673,
-      "end": 1796606012673,
+      "start": 1796607775285,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796606012674,
-      "end": 1796606012675,
+      "start": 1796607775285,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796606012676,
-      "end": 1796606012678,
+      "start": 1796607775285,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796606012678,
-      "end": 1796606012693,
+      "start": 1796607775285,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796606012693,
-      "end": 1796606012700,
+      "start": 1796607775285,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796606012700,
-      "end": 1796606012705,
+      "start": 1796607775285,
+      "end": 1796607775285,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
-      "start": 1796606012705,
-      "end": 1796606012773,
+      "start": 1796607775285,
+      "end": 1796607775287,
       "order": "normal"
     },
     {
       "name": "vite:reporter",
-      "start": 1796606012774,
-      "end": 1796606012774,
+      "start": 1796607775287,
+      "end": 1796607775287,
       "order": "normal"
     }
   ]
