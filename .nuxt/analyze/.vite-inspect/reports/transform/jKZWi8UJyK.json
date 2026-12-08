@@ -4,220 +4,220 @@
     {
       "name": "virtual",
       "result": "import { default as _91slug_93gI2wEryxK4Meta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/[slug].vue?macro=true\";\nimport { default as indexQHGj8dzBtKMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/index.vue?macro=true\";\nimport { default as bookmarksu8gUrYHWZrMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/bookmarks.vue?macro=true\";\nimport { default as creditRz7QzVwJXHMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/credit.vue?macro=true\";\nimport { default as expense9HjscqAJolMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/expense.vue?macro=true\";\nimport { default as guideWbJRilOIrGMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/guide.vue?macro=true\";\nimport { default as incomeBKwqmHQZAxMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/income.vue?macro=true\";\nimport { default as index8spGUvPQJbMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/index.vue?macro=true\";\nimport { default as informationIctdoRlWvcMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/information.vue?macro=true\";\nimport { default as lab0dqvxDFtCWMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/lab.vue?macro=true\";\nimport { default as login13jgqxpdJBMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/login.vue?macro=true\";\nimport { default as penaltyzn1L7JSU4YMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/penalty.vue?macro=true\";\nimport { default as projectsFD5cJQqBWOMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/projects.vue?macro=true\";\nimport { default as _91id_93uy0aTCCuAHMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/sign/[id].vue?macro=true\";\nimport { default as signUpo6jgX2QeyvMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/signUp.vue?macro=true\";\nimport { default as tax_45managerZ3OEK7hafkMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax-manager.vue?macro=true\";\nimport { default as taxnFQvSwI0VWMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax.vue?macro=true\";\nimport { default as _91id_93itH1QnGRwdMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/[id].vue?macro=true\";\nimport { default as avatar_45printAV2ja7PmVvMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar-print.vue?macro=true\";\nimport { default as avatarhsQulolBoZMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar.vue?macro=true\";\nimport { default as city_45printVBu3uBOM1qMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city-print.vue?macro=true\";\nimport { default as citysiuaBbPDqBMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city.vue?macro=true\";\nimport { default as indexvYO9flDRkJMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/index.vue?macro=true\";\nimport { default as loginGK483fCRtoMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/login.vue?macro=true\";\nimport { default as printBo21sPAwvzMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/print.vue?macro=true\";\nimport { default as transferfForsTXrdNMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/transfer.vue?macro=true\";\nimport { default as whats_45in_45my_45bagOe1QeCvjnfMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/whats-in-my-bag.vue?macro=true\";\nexport default [\n  {\n    name: _91slug_93gI2wEryxK4Meta?.name ?? \"articles-slug\",\n    path: _91slug_93gI2wEryxK4Meta?.path ?? \"/articles/:slug()\",\n    meta: _91slug_93gI2wEryxK4Meta || {},\n    alias: _91slug_93gI2wEryxK4Meta?.alias || [],\n    redirect: _91slug_93gI2wEryxK4Meta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/[slug].vue\").then(m => m.default || m)\n  },\n  {\n    name: indexQHGj8dzBtKMeta?.name ?? \"articles\",\n    path: indexQHGj8dzBtKMeta?.path ?? \"/articles\",\n    meta: indexQHGj8dzBtKMeta || {},\n    alias: indexQHGj8dzBtKMeta?.alias || [],\n    redirect: indexQHGj8dzBtKMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/index.vue\").then(m => m.default || m)\n  },\n  {\n    name: bookmarksu8gUrYHWZrMeta?.name ?? \"bookmarks\",\n    path: bookmarksu8gUrYHWZrMeta?.path ?? \"/bookmarks\",\n    meta: bookmarksu8gUrYHWZrMeta || {},\n    alias: bookmarksu8gUrYHWZrMeta?.alias || [],\n    redirect: bookmarksu8gUrYHWZrMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/bookmarks.vue\").then(m => m.default || m)\n  },\n  {\n    name: creditRz7QzVwJXHMeta?.name ?? \"credit\",\n    path: creditRz7QzVwJXHMeta?.path ?? \"/credit\",\n    meta: creditRz7QzVwJXHMeta || {},\n    alias: creditRz7QzVwJXHMeta?.alias || [],\n    redirect: creditRz7QzVwJXHMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/credit.vue\").then(m => m.default || m)\n  },\n  {\n    name: expense9HjscqAJolMeta?.name ?? \"expense\",\n    path: expense9HjscqAJolMeta?.path ?? \"/expense\",\n    meta: expense9HjscqAJolMeta || {},\n    alias: expense9HjscqAJolMeta?.alias || [],\n    redirect: expense9HjscqAJolMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/expense.vue\").then(m => m.default || m)\n  },\n  {\n    name: guideWbJRilOIrGMeta?.name ?? \"guide\",\n    path: guideWbJRilOIrGMeta?.path ?? \"/guide\",\n    meta: guideWbJRilOIrGMeta || {},\n    alias: guideWbJRilOIrGMeta?.alias || [],\n    redirect: guideWbJRilOIrGMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/guide.vue\").then(m => m.default || m)\n  },\n  {\n    name: incomeBKwqmHQZAxMeta?.name ?? \"income\",\n    path: incomeBKwqmHQZAxMeta?.path ?? \"/income\",\n    meta: incomeBKwqmHQZAxMeta || {},\n    alias: incomeBKwqmHQZAxMeta?.alias || [],\n    redirect: incomeBKwqmHQZAxMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/income.vue\").then(m => m.default || m)\n  },\n  {\n    name: index8spGUvPQJbMeta?.name ?? \"index\",\n    path: index8spGUvPQJbMeta?.path ?? \"/\",\n    meta: index8spGUvPQJbMeta || {},\n    alias: index8spGUvPQJbMeta?.alias || [],\n    redirect: index8spGUvPQJbMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/index.vue\").then(m => m.default || m)\n  },\n  {\n    name: informationIctdoRlWvcMeta?.name ?? \"information\",\n    path: informationIctdoRlWvcMeta?.path ?? \"/information\",\n    meta: informationIctdoRlWvcMeta || {},\n    alias: informationIctdoRlWvcMeta?.alias || [],\n    redirect: informationIctdoRlWvcMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/information.vue\").then(m => m.default || m)\n  },\n  {\n    name: lab0dqvxDFtCWMeta?.name ?? \"lab\",\n    path: lab0dqvxDFtCWMeta?.path ?? \"/lab\",\n    meta: lab0dqvxDFtCWMeta || {},\n    alias: lab0dqvxDFtCWMeta?.alias || [],\n    redirect: lab0dqvxDFtCWMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/lab.vue\").then(m => m.default || m)\n  },\n  {\n    name: login13jgqxpdJBMeta?.name ?? \"login\",\n    path: login13jgqxpdJBMeta?.path ?? \"/login\",\n    meta: login13jgqxpdJBMeta || {},\n    alias: login13jgqxpdJBMeta?.alias || [],\n    redirect: login13jgqxpdJBMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/login.vue\").then(m => m.default || m)\n  },\n  {\n    name: penaltyzn1L7JSU4YMeta?.name ?? \"penalty\",\n    path: penaltyzn1L7JSU4YMeta?.path ?? \"/penalty\",\n    meta: penaltyzn1L7JSU4YMeta || {},\n    alias: penaltyzn1L7JSU4YMeta?.alias || [],\n    redirect: penaltyzn1L7JSU4YMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/penalty.vue\").then(m => m.default || m)\n  },\n  {\n    name: projectsFD5cJQqBWOMeta?.name ?? \"projects\",\n    path: projectsFD5cJQqBWOMeta?.path ?? \"/projects\",\n    meta: projectsFD5cJQqBWOMeta || {},\n    alias: projectsFD5cJQqBWOMeta?.alias || [],\n    redirect: projectsFD5cJQqBWOMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/projects.vue\").then(m => m.default || m)\n  },\n  {\n    name: _91id_93uy0aTCCuAHMeta?.name ?? \"sign-id\",\n    path: _91id_93uy0aTCCuAHMeta?.path ?? \"/sign/:id()\",\n    meta: _91id_93uy0aTCCuAHMeta || {},\n    alias: _91id_93uy0aTCCuAHMeta?.alias || [],\n    redirect: _91id_93uy0aTCCuAHMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/sign/[id].vue\").then(m => m.default || m)\n  },\n  {\n    name: signUpo6jgX2QeyvMeta?.name ?? \"signUp\",\n    path: signUpo6jgX2QeyvMeta?.path ?? \"/signUp\",\n    meta: signUpo6jgX2QeyvMeta || {},\n    alias: signUpo6jgX2QeyvMeta?.alias || [],\n    redirect: signUpo6jgX2QeyvMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/signUp.vue\").then(m => m.default || m)\n  },\n  {\n    name: tax_45managerZ3OEK7hafkMeta?.name ?? \"tax-manager\",\n    path: tax_45managerZ3OEK7hafkMeta?.path ?? \"/tax-manager\",\n    meta: tax_45managerZ3OEK7hafkMeta || {},\n    alias: tax_45managerZ3OEK7hafkMeta?.alias || [],\n    redirect: tax_45managerZ3OEK7hafkMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax-manager.vue\").then(m => m.default || m)\n  },\n  {\n    name: taxnFQvSwI0VWMeta?.name ?? \"tax\",\n    path: taxnFQvSwI0VWMeta?.path ?? \"/tax\",\n    meta: taxnFQvSwI0VWMeta || {},\n    alias: taxnFQvSwI0VWMeta?.alias || [],\n    redirect: taxnFQvSwI0VWMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax.vue\").then(m => m.default || m)\n  },\n  {\n    name: _91id_93itH1QnGRwdMeta?.name ?? \"teacher-id\",\n    path: _91id_93itH1QnGRwdMeta?.path ?? \"/teacher/:id()\",\n    meta: _91id_93itH1QnGRwdMeta || {},\n    alias: _91id_93itH1QnGRwdMeta?.alias || [],\n    redirect: _91id_93itH1QnGRwdMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/[id].vue\").then(m => m.default || m)\n  },\n  {\n    name: avatar_45printAV2ja7PmVvMeta?.name ?? \"teacher-avatar-print\",\n    path: avatar_45printAV2ja7PmVvMeta?.path ?? \"/teacher/avatar-print\",\n    meta: avatar_45printAV2ja7PmVvMeta || {},\n    alias: avatar_45printAV2ja7PmVvMeta?.alias || [],\n    redirect: avatar_45printAV2ja7PmVvMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar-print.vue\").then(m => m.default || m)\n  },\n  {\n    name: avatarhsQulolBoZMeta?.name ?? \"teacher-avatar\",\n    path: avatarhsQulolBoZMeta?.path ?? \"/teacher/avatar\",\n    meta: avatarhsQulolBoZMeta || {},\n    alias: avatarhsQulolBoZMeta?.alias || [],\n    redirect: avatarhsQulolBoZMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar.vue\").then(m => m.default || m)\n  },\n  {\n    name: city_45printVBu3uBOM1qMeta?.name ?? \"teacher-city-print\",\n    path: city_45printVBu3uBOM1qMeta?.path ?? \"/teacher/city-print\",\n    meta: city_45printVBu3uBOM1qMeta || {},\n    alias: city_45printVBu3uBOM1qMeta?.alias || [],\n    redirect: city_45printVBu3uBOM1qMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city-print.vue\").then(m => m.default || m)\n  },\n  {\n    name: citysiuaBbPDqBMeta?.name ?? \"teacher-city\",\n    path: citysiuaBbPDqBMeta?.path ?? \"/teacher/city\",\n    meta: citysiuaBbPDqBMeta || {},\n    alias: citysiuaBbPDqBMeta?.alias || [],\n    redirect: citysiuaBbPDqBMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city.vue\").then(m => m.default || m)\n  },\n  {\n    name: indexvYO9flDRkJMeta?.name ?? \"teacher\",\n    path: indexvYO9flDRkJMeta?.path ?? \"/teacher\",\n    meta: indexvYO9flDRkJMeta || {},\n    alias: indexvYO9flDRkJMeta?.alias || [],\n    redirect: indexvYO9flDRkJMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/index.vue\").then(m => m.default || m)\n  },\n  {\n    name: loginGK483fCRtoMeta?.name ?? \"teacher-login\",\n    path: loginGK483fCRtoMeta?.path ?? \"/teacher/login\",\n    meta: loginGK483fCRtoMeta || {},\n    alias: loginGK483fCRtoMeta?.alias || [],\n    redirect: loginGK483fCRtoMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/login.vue\").then(m => m.default || m)\n  },\n  {\n    name: printBo21sPAwvzMeta?.name ?? \"teacher-print\",\n    path: printBo21sPAwvzMeta?.path ?? \"/teacher/print\",\n    meta: printBo21sPAwvzMeta || {},\n    alias: printBo21sPAwvzMeta?.alias || [],\n    redirect: printBo21sPAwvzMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/print.vue\").then(m => m.default || m)\n  },\n  {\n    name: transferfForsTXrdNMeta?.name ?? \"transfer\",\n    path: transferfForsTXrdNMeta?.path ?? \"/transfer\",\n    meta: transferfForsTXrdNMeta || {},\n    alias: transferfForsTXrdNMeta?.alias || [],\n    redirect: transferfForsTXrdNMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/transfer.vue\").then(m => m.default || m)\n  },\n  {\n    name: whats_45in_45my_45bagOe1QeCvjnfMeta?.name ?? \"whats-in-my-bag\",\n    path: whats_45in_45my_45bagOe1QeCvjnfMeta?.path ?? \"/whats-in-my-bag\",\n    meta: whats_45in_45my_45bagOe1QeCvjnfMeta || {},\n    alias: whats_45in_45my_45bagOe1QeCvjnfMeta?.alias || [],\n    redirect: whats_45in_45my_45bagOe1QeCvjnfMeta?.redirect || undefined,\n    component: () => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/whats-in-my-bag.vue\").then(m => m.default || m)\n  }\n]",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877510,
+      "end": 1796735877511,
       "sourcemaps": null
     },
     {
       "name": "nuxt:layer-aliasing",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "pre"
     },
     {
       "name": "nuxt:server-devonly:transform",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "pre"
     },
     {
       "name": "content-slot",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "pre"
     },
     {
       "name": "fontaine-transform",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "pre"
     },
     {
       "name": "nuxt:client-fallback-auto-id",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "pre"
     },
     {
       "name": "vite:css",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "normal"
     },
     {
       "name": "vite:esbuild",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "normal"
     },
     {
       "name": "vite:json",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "normal"
     },
     {
       "name": "vite:worker",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "normal"
     },
     {
       "name": "vite:vue",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "normal"
     },
     {
       "name": "vite:vue-jsx",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877511,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877511,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "nuxt:remove-plugin-metadata",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "nuxt:chunk-error",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "nuxt:components:imports",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "replace",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "ssr-styles",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "vite:define",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "vite:css-post",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "vite:build-html",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877512,
+      "end": 1796735877512,
       "order": "normal"
     },
     {
       "name": "vite:worker-import-meta-url",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877513,
+      "end": 1796735877513,
       "order": "normal"
     },
     {
       "name": "vite:asset-import-meta-url",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877513,
+      "end": 1796735877513,
       "order": "normal"
     },
     {
       "name": "commonjs",
-      "start": 1796607778084,
-      "end": 1796607778084,
+      "start": 1796735877513,
+      "end": 1796735877513,
       "order": "normal"
     },
     {
       "name": "vite:dynamic-import-vars",
-      "start": 1796607778084,
-      "end": 1796607778085,
+      "start": 1796735877513,
+      "end": 1796735877513,
       "order": "normal"
     },
     {
       "name": "vite:import-glob",
-      "start": 1796607778085,
-      "end": 1796607778085,
+      "start": 1796735877514,
+      "end": 1796735877514,
       "order": "normal"
     },
     {
       "name": "nuxt:composable-keys",
-      "start": 1796607778085,
-      "end": 1796607778085,
+      "start": 1796735877514,
+      "end": 1796735877514,
       "order": "post"
     },
     {
       "name": "nuxt:imports-transform",
-      "start": 1796607778085,
-      "end": 1796607778090,
+      "start": 1796735877514,
+      "end": 1796735877523,
       "order": "post"
     },
     {
       "name": "unctx:transform",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877523,
+      "end": 1796735877523,
       "order": "post"
     },
     {
       "name": "nuxt:pages-macros-transform",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877523,
+      "end": 1796735877523,
       "order": "post"
     },
     {
       "name": "nuxt:runtime-paths-dep",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877524,
+      "end": 1796735877524,
       "order": "post"
     },
     {
       "name": "nuxt:route-injection-plugin",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877524,
+      "end": 1796735877524,
       "order": "post"
     },
     {
       "name": "nuxt:components-loader",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877524,
+      "end": 1796735877524,
       "order": "post"
     },
     {
       "name": "nuxt:tree-shake-composables:transform",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877524,
+      "end": 1796735877524,
       "order": "post"
     },
     {
       "name": "vite:build-import-analysis",
       "result": "import { __vitePreload } from \"\u0000vite/preload-helper.js\";import { default as _91slug_93gI2wEryxK4Meta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/[slug].vue?macro=true\";\nimport { default as indexQHGj8dzBtKMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/index.vue?macro=true\";\nimport { default as bookmarksu8gUrYHWZrMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/bookmarks.vue?macro=true\";\nimport { default as creditRz7QzVwJXHMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/credit.vue?macro=true\";\nimport { default as expense9HjscqAJolMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/expense.vue?macro=true\";\nimport { default as guideWbJRilOIrGMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/guide.vue?macro=true\";\nimport { default as incomeBKwqmHQZAxMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/income.vue?macro=true\";\nimport { default as index8spGUvPQJbMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/index.vue?macro=true\";\nimport { default as informationIctdoRlWvcMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/information.vue?macro=true\";\nimport { default as lab0dqvxDFtCWMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/lab.vue?macro=true\";\nimport { default as login13jgqxpdJBMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/login.vue?macro=true\";\nimport { default as penaltyzn1L7JSU4YMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/penalty.vue?macro=true\";\nimport { default as projectsFD5cJQqBWOMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/projects.vue?macro=true\";\nimport { default as _91id_93uy0aTCCuAHMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/sign/[id].vue?macro=true\";\nimport { default as signUpo6jgX2QeyvMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/signUp.vue?macro=true\";\nimport { default as tax_45managerZ3OEK7hafkMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax-manager.vue?macro=true\";\nimport { default as taxnFQvSwI0VWMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax.vue?macro=true\";\nimport { default as _91id_93itH1QnGRwdMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/[id].vue?macro=true\";\nimport { default as avatar_45printAV2ja7PmVvMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar-print.vue?macro=true\";\nimport { default as avatarhsQulolBoZMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar.vue?macro=true\";\nimport { default as city_45printVBu3uBOM1qMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city-print.vue?macro=true\";\nimport { default as citysiuaBbPDqBMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city.vue?macro=true\";\nimport { default as indexvYO9flDRkJMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/index.vue?macro=true\";\nimport { default as loginGK483fCRtoMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/login.vue?macro=true\";\nimport { default as printBo21sPAwvzMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/print.vue?macro=true\";\nimport { default as transferfForsTXrdNMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/transfer.vue?macro=true\";\nimport { default as whats_45in_45my_45bagOe1QeCvjnfMeta } from \"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/whats-in-my-bag.vue?macro=true\";\nexport default [\n  {\n    name: _91slug_93gI2wEryxK4Meta?.name ?? \"articles-slug\",\n    path: _91slug_93gI2wEryxK4Meta?.path ?? \"/articles/:slug()\",\n    meta: _91slug_93gI2wEryxK4Meta || {},\n    alias: _91slug_93gI2wEryxK4Meta?.alias || [],\n    redirect: _91slug_93gI2wEryxK4Meta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/[slug].vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: indexQHGj8dzBtKMeta?.name ?? \"articles\",\n    path: indexQHGj8dzBtKMeta?.path ?? \"/articles\",\n    meta: indexQHGj8dzBtKMeta || {},\n    alias: indexQHGj8dzBtKMeta?.alias || [],\n    redirect: indexQHGj8dzBtKMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/articles/index.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: bookmarksu8gUrYHWZrMeta?.name ?? \"bookmarks\",\n    path: bookmarksu8gUrYHWZrMeta?.path ?? \"/bookmarks\",\n    meta: bookmarksu8gUrYHWZrMeta || {},\n    alias: bookmarksu8gUrYHWZrMeta?.alias || [],\n    redirect: bookmarksu8gUrYHWZrMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/bookmarks.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: creditRz7QzVwJXHMeta?.name ?? \"credit\",\n    path: creditRz7QzVwJXHMeta?.path ?? \"/credit\",\n    meta: creditRz7QzVwJXHMeta || {},\n    alias: creditRz7QzVwJXHMeta?.alias || [],\n    redirect: creditRz7QzVwJXHMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/credit.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: expense9HjscqAJolMeta?.name ?? \"expense\",\n    path: expense9HjscqAJolMeta?.path ?? \"/expense\",\n    meta: expense9HjscqAJolMeta || {},\n    alias: expense9HjscqAJolMeta?.alias || [],\n    redirect: expense9HjscqAJolMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/expense.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: guideWbJRilOIrGMeta?.name ?? \"guide\",\n    path: guideWbJRilOIrGMeta?.path ?? \"/guide\",\n    meta: guideWbJRilOIrGMeta || {},\n    alias: guideWbJRilOIrGMeta?.alias || [],\n    redirect: guideWbJRilOIrGMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/guide.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: incomeBKwqmHQZAxMeta?.name ?? \"income\",\n    path: incomeBKwqmHQZAxMeta?.path ?? \"/income\",\n    meta: incomeBKwqmHQZAxMeta || {},\n    alias: incomeBKwqmHQZAxMeta?.alias || [],\n    redirect: incomeBKwqmHQZAxMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/income.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: index8spGUvPQJbMeta?.name ?? \"index\",\n    path: index8spGUvPQJbMeta?.path ?? \"/\",\n    meta: index8spGUvPQJbMeta || {},\n    alias: index8spGUvPQJbMeta?.alias || [],\n    redirect: index8spGUvPQJbMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/index.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: informationIctdoRlWvcMeta?.name ?? \"information\",\n    path: informationIctdoRlWvcMeta?.path ?? \"/information\",\n    meta: informationIctdoRlWvcMeta || {},\n    alias: informationIctdoRlWvcMeta?.alias || [],\n    redirect: informationIctdoRlWvcMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/information.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: lab0dqvxDFtCWMeta?.name ?? \"lab\",\n    path: lab0dqvxDFtCWMeta?.path ?? \"/lab\",\n    meta: lab0dqvxDFtCWMeta || {},\n    alias: lab0dqvxDFtCWMeta?.alias || [],\n    redirect: lab0dqvxDFtCWMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/lab.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: login13jgqxpdJBMeta?.name ?? \"login\",\n    path: login13jgqxpdJBMeta?.path ?? \"/login\",\n    meta: login13jgqxpdJBMeta || {},\n    alias: login13jgqxpdJBMeta?.alias || [],\n    redirect: login13jgqxpdJBMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/login.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: penaltyzn1L7JSU4YMeta?.name ?? \"penalty\",\n    path: penaltyzn1L7JSU4YMeta?.path ?? \"/penalty\",\n    meta: penaltyzn1L7JSU4YMeta || {},\n    alias: penaltyzn1L7JSU4YMeta?.alias || [],\n    redirect: penaltyzn1L7JSU4YMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/penalty.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: projectsFD5cJQqBWOMeta?.name ?? \"projects\",\n    path: projectsFD5cJQqBWOMeta?.path ?? \"/projects\",\n    meta: projectsFD5cJQqBWOMeta || {},\n    alias: projectsFD5cJQqBWOMeta?.alias || [],\n    redirect: projectsFD5cJQqBWOMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/projects.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: _91id_93uy0aTCCuAHMeta?.name ?? \"sign-id\",\n    path: _91id_93uy0aTCCuAHMeta?.path ?? \"/sign/:id()\",\n    meta: _91id_93uy0aTCCuAHMeta || {},\n    alias: _91id_93uy0aTCCuAHMeta?.alias || [],\n    redirect: _91id_93uy0aTCCuAHMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/sign/[id].vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: signUpo6jgX2QeyvMeta?.name ?? \"signUp\",\n    path: signUpo6jgX2QeyvMeta?.path ?? \"/signUp\",\n    meta: signUpo6jgX2QeyvMeta || {},\n    alias: signUpo6jgX2QeyvMeta?.alias || [],\n    redirect: signUpo6jgX2QeyvMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/signUp.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: tax_45managerZ3OEK7hafkMeta?.name ?? \"tax-manager\",\n    path: tax_45managerZ3OEK7hafkMeta?.path ?? \"/tax-manager\",\n    meta: tax_45managerZ3OEK7hafkMeta || {},\n    alias: tax_45managerZ3OEK7hafkMeta?.alias || [],\n    redirect: tax_45managerZ3OEK7hafkMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax-manager.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: taxnFQvSwI0VWMeta?.name ?? \"tax\",\n    path: taxnFQvSwI0VWMeta?.path ?? \"/tax\",\n    meta: taxnFQvSwI0VWMeta || {},\n    alias: taxnFQvSwI0VWMeta?.alias || [],\n    redirect: taxnFQvSwI0VWMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/tax.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: _91id_93itH1QnGRwdMeta?.name ?? \"teacher-id\",\n    path: _91id_93itH1QnGRwdMeta?.path ?? \"/teacher/:id()\",\n    meta: _91id_93itH1QnGRwdMeta || {},\n    alias: _91id_93itH1QnGRwdMeta?.alias || [],\n    redirect: _91id_93itH1QnGRwdMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/[id].vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: avatar_45printAV2ja7PmVvMeta?.name ?? \"teacher-avatar-print\",\n    path: avatar_45printAV2ja7PmVvMeta?.path ?? \"/teacher/avatar-print\",\n    meta: avatar_45printAV2ja7PmVvMeta || {},\n    alias: avatar_45printAV2ja7PmVvMeta?.alias || [],\n    redirect: avatar_45printAV2ja7PmVvMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar-print.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: avatarhsQulolBoZMeta?.name ?? \"teacher-avatar\",\n    path: avatarhsQulolBoZMeta?.path ?? \"/teacher/avatar\",\n    meta: avatarhsQulolBoZMeta || {},\n    alias: avatarhsQulolBoZMeta?.alias || [],\n    redirect: avatarhsQulolBoZMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/avatar.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: city_45printVBu3uBOM1qMeta?.name ?? \"teacher-city-print\",\n    path: city_45printVBu3uBOM1qMeta?.path ?? \"/teacher/city-print\",\n    meta: city_45printVBu3uBOM1qMeta || {},\n    alias: city_45printVBu3uBOM1qMeta?.alias || [],\n    redirect: city_45printVBu3uBOM1qMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city-print.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: citysiuaBbPDqBMeta?.name ?? \"teacher-city\",\n    path: citysiuaBbPDqBMeta?.path ?? \"/teacher/city\",\n    meta: citysiuaBbPDqBMeta || {},\n    alias: citysiuaBbPDqBMeta?.alias || [],\n    redirect: citysiuaBbPDqBMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/city.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: indexvYO9flDRkJMeta?.name ?? \"teacher\",\n    path: indexvYO9flDRkJMeta?.path ?? \"/teacher\",\n    meta: indexvYO9flDRkJMeta || {},\n    alias: indexvYO9flDRkJMeta?.alias || [],\n    redirect: indexvYO9flDRkJMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/index.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: loginGK483fCRtoMeta?.name ?? \"teacher-login\",\n    path: loginGK483fCRtoMeta?.path ?? \"/teacher/login\",\n    meta: loginGK483fCRtoMeta || {},\n    alias: loginGK483fCRtoMeta?.alias || [],\n    redirect: loginGK483fCRtoMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/login.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: printBo21sPAwvzMeta?.name ?? \"teacher-print\",\n    path: printBo21sPAwvzMeta?.path ?? \"/teacher/print\",\n    meta: printBo21sPAwvzMeta || {},\n    alias: printBo21sPAwvzMeta?.alias || [],\n    redirect: printBo21sPAwvzMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/teacher/print.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: transferfForsTXrdNMeta?.name ?? \"transfer\",\n    path: transferfForsTXrdNMeta?.path ?? \"/transfer\",\n    meta: transferfForsTXrdNMeta || {},\n    alias: transferfForsTXrdNMeta?.alias || [],\n    redirect: transferfForsTXrdNMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/transfer.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  },\n  {\n    name: whats_45in_45my_45bagOe1QeCvjnfMeta?.name ?? \"whats-in-my-bag\",\n    path: whats_45in_45my_45bagOe1QeCvjnfMeta?.path ?? \"/whats-in-my-bag\",\n    meta: whats_45in_45my_45bagOe1QeCvjnfMeta || {},\n    alias: whats_45in_45my_45bagOe1QeCvjnfMeta?.alias || [],\n    redirect: whats_45in_45my_45bagOe1QeCvjnfMeta?.redirect || undefined,\n    component: () => __vitePreload(() => import(\"/Users/jang-yeong-ug/Documents/project_jangmang/젤리/front/pages/whats-in-my-bag.vue\"),__VITE_IS_MODERN__?\"__VITE_PRELOAD__\":void 0,import.meta.url).then(m => m.default || m)\n  }\n]",
-      "start": 1796607778090,
-      "end": 1796607778090,
+      "start": 1796735877526,
+      "end": 1796735877527,
       "order": "normal",
       "sourcemaps": null
     },
     {
       "name": "vite:reporter",
-      "start": 1796607778091,
-      "end": 1796607778091,
+      "start": 1796735877528,
+      "end": 1796735877528,
       "order": "normal"
     }
   ]

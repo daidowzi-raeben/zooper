@@ -92,85 +92,75 @@ const placementMap = computed(() => {
 // 주요 대로: col in [7, 13, 22, 28], row in [7, 13, 22, 28]
 // 중앙 대형 분수 공원: col 14..21, row 14..21
 const BUILDINGS = [
-  // 핵심 랜드마크 (컨셉 B 중앙 분수 공원 기준 정확 배치)
-  { code: 'bank',           slot: 'bld_bank',       name: '젤리 중앙 은행 타워', col: 10, row: 11, maxStage: 5, img: '/city_b/bank_tower.png',      cardStart: 115, scale: 1.88, kind: 'bank',   entry: [13, 11] },
-  { code: 'store',          slot: 'bld_store',      name: '24H 편의점',          col: 10, row: 15, maxStage: 4, img: '/city_b/store_24h.png',       cardStart: 94,  scale: 1.48, kind: 'eat',    entry: [13, 15] },
-  { code: 'school',         slot: 'bld_school',     name: '우리반 스마트 학교',  col: 18, row: 10, maxStage: 5, img: '/city_b/school_campus.png',   cardStart: 110, scale: 1.88, kind: 'study',  entry: [18, 13] },
+  // 핵심 랜드마크 (컨셉 B 중앙 분수 공원 기준 정확 배치 · 출입구는 모두 보도블록 위!)
+  { code: 'bank',           slot: 'bld_bank',       name: '젤리 중앙 은행 타워', col: 10, row: 10, maxStage: 5, img: '/city_b/bank_tower.png',      cardStart: 115, scale: 1.88, kind: 'bank',   entry: [12, 10] },
+  { code: 'store',          slot: 'bld_store',      name: '24H 편의점',          col: 10, row: 15, maxStage: 4, img: '/city_b/store_24h.png',       cardStart: 94,  scale: 1.48, kind: 'eat',    entry: [12, 15] },
+  { code: 'school',         slot: 'bld_school',     name: '우리반 스마트 학교',  col: 18, row: 10, maxStage: 5, img: '/city_b/school_campus.png',   cardStart: 110, scale: 1.88, kind: 'study',  entry: [18, 12] },
   { code: 'plaza',          slot: 'bld_plaza',      name: '중앙 대형 분수 공원', col: 17.5, row: 17.5, maxStage: 5, img: '/city_b/fountain_grand.png', cardStart: 125, scale: 1.48, kind: 'photo', entry: [17, 19] },
-  { code: 'hall',           slot: 'bld_hall',       name: 'K-MART 학급회관',     col: 25, row: 18, maxStage: 5, img: '/city_b/kmart_hall.png',      cardStart: 120, scale: 1.72, kind: 'eat',    entry: [22, 18] },
-  { code: 'luxury_mansion', slot: 'bld_luxury',     name: '로열 한옥 대저택',    col: 4,  row: 18, maxStage: 5, img: '/city_b/luxury_mansion.png',  cardStart: 120, scale: 1.92, kind: 'luxury', entry: [7, 18] },
+  { code: 'hall',           slot: 'bld_hall',       name: 'K-MART 학급회관',     col: 25, row: 18, maxStage: 5, img: '/city_b/kmart_hall.png',      cardStart: 120, scale: 1.72, kind: 'eat',    entry: [23, 18] },
+  { code: 'luxury_mansion', slot: 'bld_luxury',     name: '로열 한옥 대저택',    col: 4,  row: 18, maxStage: 5, img: '/city_b/luxury_mansion.png',  cardStart: 120, scale: 1.92, kind: 'luxury', entry: [6, 18] },
   // 공원 주변 상권·공공시설 (컨셉 B 남서/남동/동측 상가 배치)
-  { code: 'clinic',         slot: 'bld_clinic',     name: '튼튼 보건소',         col: 10, row: 25, maxStage: 4, img: '/city_b/clinic_modern.png',   cardStart: 106, scale: 1.54, kind: 'study',  entry: [13, 25] },
-  { code: 'library',        slot: 'bld_library',    name: '지혜 도서관',         col: 18, row: 25, maxStage: 4, img: '/city_b/library_modern.png',  cardStart: 90,  scale: 1.58, kind: 'study',  entry: [18, 22] },
-  { code: 'bakery',         slot: 'bld_bakery',     name: '젤리 빵집',           col: 25, row: 14, maxStage: 4, img: '/city_b/bakery_street.png',   cardStart: 86,  scale: 1.42, kind: 'eat',    entry: [22, 14] },
-  { code: 'cafe',           slot: 'bld_cafe',       name: '달콤 카페',           col: 25, row: 25, maxStage: 4, img: '/city_b/cafe_street.png',     cardStart: 102, scale: 1.44, kind: 'eat',    entry: [22, 25] },
-  { code: 'stationery',     slot: 'bld_stationery', name: '문구점',              col: 10, row: 19, maxStage: 4, img: '/city_b/stationery_shop.png', cardStart: 98,  scale: 1.40, kind: 'eat',    entry: [13, 19] },
-  { code: 'house_1',        slot: 'bld_house_1',    name: '우리반 기숙사',       col: 25, row: 10, maxStage: 3, img: '/city_b/dorm_apt.png',        cardStart: 71,  scale: 1.58, kind: 'dorm',   entry: [22, 10] },
+  { code: 'clinic',         slot: 'bld_clinic',     name: '튼튼 보건소',         col: 10, row: 25, maxStage: 4, img: '/city_b/clinic_modern.png',   cardStart: 106, scale: 1.54, kind: 'study',  entry: [12, 25] },
+  { code: 'library',        slot: 'bld_library',    name: '지혜 도서관',         col: 18, row: 25, maxStage: 4, img: '/city_b/library_modern.png',  cardStart: 90,  scale: 1.58, kind: 'study',  entry: [18, 23] },
+  { code: 'bakery',         slot: 'bld_bakery',     name: '젤리 빵집',           col: 25, row: 14, maxStage: 4, img: '/city_b/bakery_street.png',   cardStart: 86,  scale: 1.42, kind: 'eat',    entry: [23, 14] },
+  { code: 'cafe',           slot: 'bld_cafe',       name: '달콤 카페',           col: 25, row: 25, maxStage: 4, img: '/city_b/cafe_street.png',     cardStart: 102, scale: 1.44, kind: 'eat',    entry: [23, 25] },
+  { code: 'stationery',     slot: 'bld_stationery', name: '문구점',              col: 10, row: 19, maxStage: 4, img: '/city_b/stationery_shop.png', cardStart: 98,  scale: 1.40, kind: 'eat',    entry: [12, 19] },
+  { code: 'house_1',        slot: 'bld_house_1',    name: '우리반 기숙사',       col: 25, row: 10, maxStage: 3, img: '/city_b/dorm_apt.png',        cardStart: 71,  scale: 1.58, kind: 'dorm',   entry: [23, 10] },
   // 공공·안전·문화·체육 시설
-  { code: 'police',         slot: 'bld_police',     name: '우리반 경찰서',       col: 4,  row: 14, maxStage: 4, img: '/city_b/police_station.png',  cardStart: 130, scale: 1.52, kind: 'study',  entry: [7, 14] },
-  { code: 'fire',           slot: 'bld_fire',       name: '119 소방서',          col: 31, row: 20, maxStage: 4, img: '/city_b/fire_station.png',    cardStart: 134, scale: 1.52, kind: 'study',  entry: [28, 20] },
-  { code: 'cinema',         slot: 'bld_cinema',     name: '젤리 시네마',         col: 25, row: 21, maxStage: 4, img: '/city_b/cinema_hall.png',     cardStart: 138, scale: 1.56, kind: 'photo',  entry: [22, 21] },
-  { code: 'restaurant',     slot: 'bld_restaurant', name: '젤리 맛집 타운',      col: 15, row: 25, maxStage: 4, img: '/city_b/restaurant_k.png',    cardStart: 142, scale: 1.42, kind: 'eat',    entry: [15, 22] },
-  { code: 'post',           slot: 'bld_post',       name: '우리반 우체국',       col: 21, row: 25, maxStage: 4, img: '/city_b/post_office.png',     cardStart: 146, scale: 1.46, kind: 'bank',   entry: [21, 22] },
-  { code: 'gym',            slot: 'bld_gym',        name: '스마트 실내 체육관',  col: 15, row: 31, maxStage: 4, img: '/city_b/gym_arena.png',       cardStart: 148, scale: 1.62, kind: 'photo',  entry: [15, 28] },
+  { code: 'police',         slot: 'bld_police',     name: '우리반 경찰서',       col: 4,  row: 14, maxStage: 4, img: '/city_b/police_station.png',  cardStart: 130, scale: 1.52, kind: 'study',  entry: [6, 14] },
+  { code: 'fire',           slot: 'bld_fire',       name: '119 소방서',          col: 31, row: 20, maxStage: 4, img: '/city_b/fire_station.png',    cardStart: 134, scale: 1.52, kind: 'study',  entry: [29, 20] },
+  { code: 'cinema',         slot: 'bld_cinema',     name: '젤리 시네마',         col: 25, row: 21, maxStage: 4, img: '/city_b/cinema_hall.png',     cardStart: 138, scale: 1.56, kind: 'photo',  entry: [23, 22] },
+  { code: 'restaurant',     slot: 'bld_restaurant', name: '젤리 맛집 타운',      col: 15, row: 25, maxStage: 4, img: '/city_b/restaurant_k.png',    cardStart: 142, scale: 1.42, kind: 'eat',    entry: [15, 23] },
+  { code: 'post',           slot: 'bld_post',       name: '우리반 우체국',       col: 21, row: 25, maxStage: 4, img: '/city_b/post_office.png',     cardStart: 146, scale: 1.46, kind: 'bank',   entry: [21, 23] },
+  { code: 'gym',            slot: 'bld_gym',        name: '스마트 실내 체육관',  col: 15, row: 31, maxStage: 4, img: '/city_b/gym_arena.png',       cardStart: 148, scale: 1.62, kind: 'photo',  entry: [15, 29] },
   // 주거·공방·온실
-  { code: 'house_2',        slot: 'bld_house_2',    name: '스카이 오피스',       col: 4,  row: 10, maxStage: 3, img: '/city_b/office_tall.png',     cardStart: 74,  scale: 1.54, kind: 'home',   entry: [7, 10] },
-  { code: 'house_3',        slot: 'bld_house_3',    name: '브릭 도시 아파트',    col: 4,  row: 25, maxStage: 3, img: '/city_b/apt_modern.png',      cardStart: 77,  scale: 1.46, kind: 'home',   entry: [7, 25] },
-  { code: 'craft_shop',     slot: 'bld_craft_shop', name: '작은 공방',           col: 31, row: 16, maxStage: 3, img: '/city_b/bakery_street.png',   cardStart: 80,  scale: 1.40, kind: 'home',   entry: [28, 16] },
-  { code: 'greenhouse',     slot: 'bld_greenhouse', name: '스마트 유리 온실',    col: 18, row: 31, maxStage: 3, img: '/city_b/greenhouse_sf.png',   cardStart: 83,  scale: 1.44, kind: 'photo',  entry: [18, 28] },
+  { code: 'house_2',        slot: 'bld_house_2',    name: '스카이 오피스',       col: 4,  row: 10, maxStage: 3, img: '/city_b/office_tall.png',     cardStart: 74,  scale: 1.54, kind: 'home',   entry: [6, 10] },
+  { code: 'house_3',        slot: 'bld_house_3',    name: '브릭 도시 아파트',    col: 4,  row: 25, maxStage: 3, img: '/city_b/apt_modern.png',      cardStart: 77,  scale: 1.46, kind: 'home',   entry: [6, 25] },
+  { code: 'craft_shop',     slot: 'bld_craft_shop', name: '작은 공방',           col: 31, row: 16, maxStage: 3, img: '/city_b/bakery_street.png',   cardStart: 80,  scale: 1.40, kind: 'home',   entry: [29, 16] },
+  { code: 'greenhouse',     slot: 'bld_greenhouse', name: '스마트 유리 온실',    col: 18, row: 31, maxStage: 3, img: '/city_b/greenhouse_sf.png',   cardStart: 83,  scale: 1.44, kind: 'photo',  entry: [18, 29] },
 ]
 
-// 컨셉 B 고밀도 도심 블록군 (빈 공터 없이 꽉 찬 대도시 스카이라인 & 상가열)
+// 컨셉 B 고밀도 도심 블록군 (모든 건물 간 3칸 이상 정밀 이격 · 겹침 0%)
 const SKYLINE_FILLERS = [
   // 북측 외곽 스카이라인 (row 4)
   { col: 4,  row: 4,  img: '/city_b/office_tall.png',     scale: 1.46 },
-  { col: 9,  row: 4,  img: '/city_b/apt_modern.png',      scale: 1.42 },
-  { col: 11, row: 4,  img: '/city_b/office_tall.png',     scale: 1.50 },
+  { col: 10, row: 4,  img: '/city_b/office_tall.png',     scale: 1.50 },
   { col: 15, row: 4,  img: '/city_b/bakery_street.png',   scale: 1.36 },
   { col: 18, row: 4,  img: '/city_b/apt_modern.png',      scale: 1.42 },
   { col: 21, row: 4,  img: '/city_b/cafe_street.png',     scale: 1.36 },
   { col: 25, row: 4,  img: '/city_b/office_tall.png',     scale: 1.48 },
-  { col: 30, row: 4,  img: '/city_b/apt_modern.png',      scale: 1.40 },
-  { col: 32, row: 4,  img: '/city_b/office_tall.png',     scale: 1.44 },
+  { col: 31, row: 4,  img: '/city_b/office_tall.png',     scale: 1.44 },
   // 서측 상가·주거열 (col 4)
   { col: 4,  row: 21, img: '/city_b/cafe_street.png',     scale: 1.38 },
   { col: 4,  row: 28, img: '/city_b/restaurant_k.png',    scale: 1.36 },
   { col: 4,  row: 31, img: '/city_b/office_tall.png',     scale: 1.44 },
-  // 내측 상가·오피스 밀도 보강
-  { col: 10, row: 9,  img: '/city_b/apt_modern.png',      scale: 1.38 },
+  // 내측 북부 상가 밀도 보강 (병원·은행·마트와 겹침 없는 위치만 유지)
   { col: 15, row: 10, img: '/city_b/stationery_shop.png', scale: 1.34 },
   { col: 21, row: 10, img: '/city_b/bakery_street.png',   scale: 1.34 },
-  { col: 27, row: 10, img: '/city_b/apt_modern.png',      scale: 1.40 },
-  { col: 27, row: 14, img: '/city_b/cafe_street.png',     scale: 1.34 },
-  { col: 27, row: 18, img: '/city_b/dorm_apt.png',        scale: 1.40 },
-  { col: 27, row: 25, img: '/city_b/restaurant_k.png',    scale: 1.36 },
-  { col: 9,  row: 25, img: '/city_b/bakery_street.png',   scale: 1.34 },
   // 동측 외곽 스카이라인 (col 31)
   { col: 31, row: 10, img: '/city_b/office_tall.png',     scale: 1.48 },
   { col: 31, row: 13, img: '/city_b/stationery_shop.png', scale: 1.34 },
   { col: 31, row: 25, img: '/city_b/apt_modern.png',      scale: 1.42 },
   { col: 31, row: 31, img: '/city_b/office_tall.png',     scale: 1.44 },
   // 남측 외곽 상가·주거열 (row 31)
-  { col: 9,  row: 31, img: '/city_b/cafe_street.png',     scale: 1.36 },
-  { col: 11, row: 31, img: '/city_b/apt_modern.png',      scale: 1.40 },
+  { col: 10, row: 31, img: '/city_b/apt_modern.png',      scale: 1.40 },
   { col: 21, row: 31, img: '/city_b/dorm_apt.png',        scale: 1.42 },
   { col: 25, row: 31, img: '/city_b/bakery_street.png',   scale: 1.36 },
-  { col: 27, row: 31, img: '/city_b/apt_modern.png',      scale: 1.38 },
 ]
 
-// 100% 스마트팜 규격 Blender 소품 (벚꽃나무·가로수·화단·벤치·LED가로등·버스정류장)
+// 100% 스마트팜 규격 Blender 소품 (모든 보도블록·횡단보도 보행로를 막지 않도록 정밀 배치!)
 const PROPS = [
   // 중앙 분수 공원 4분면 벤치
-  { col: 15, row: 15, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 북서 벤치', entry: [15, 16] },
-  { col: 20, row: 15, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 북동 벤치', entry: [20, 16] },
-  { col: 15, row: 20, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 남서 벤치', entry: [15, 19] },
-  { col: 20, row: 20, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 남동 벤치', entry: [20, 19] },
-  // 스마트 버스정류장 4곳
-  { col: 12, row: 14, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [13, 14] },
-  { col: 23, row: 14, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [22, 14] },
-  { col: 14, row: 23, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [14, 22] },
-  { col: 14, row: 12, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [14, 13] },
-  // 모던 LED 가로등 (교차로·대로변)
+  { col: 15, row: 15, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 북서 벤치', entry: [16, 15] },
+  { col: 20, row: 15, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 북동 벤치', entry: [19, 15] },
+  { col: 15, row: 20, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 남서 벤치', entry: [16, 20] },
+  { col: 20, row: 20, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 남동 벤치', entry: [19, 20] },
+  // 스마트 버스정류장 4곳 (대로변 정류장 포켓 · 보행로 우회 가능)
+  { col: 11, row: 17, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [12, 17] },
+  { col: 24, row: 16, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [23, 16] },
+  { col: 14, row: 24, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [14, 23] },
+  { col: 14, row: 11, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [14, 12] },
+  // 모던 LED 가로등 (교차로·공원 코너)
   { col: 14, row: 14, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 21, row: 14, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 14, row: 21, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
@@ -179,97 +169,77 @@ const PROPS = [
   { col: 27, row: 8,  img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 8,  row: 27, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 27, row: 27, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
-  // 컨셉 B 시그니처 벚꽃나무 (은행·보건소·K-MART·대로변·대저택 포인트)
-  { col: 12, row: 11, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 12, row: 12, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 12, row: 24, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 12, row: 26, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 23, row: 19, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 8,  row: 18, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 23, row: 11, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 6,  row: 16, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 20, row: 29, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  // 황금 은행나무 (대로변·광장 가을빛 포인트)
-  { col: 8,  row: 11, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 8,  row: 24, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 27, row: 11, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 27, row: 24, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 15, row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 21, row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 12, row: 29, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 24, row: 29, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  // 상록 소나무·측백나무 (공원·학교·체육관·온실 주변)
-  { col: 15, row: 12, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 21, row: 12, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 6,  row: 20, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 14, row: 29, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 17, row: 29, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 29, row: 14, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 29, row: 21, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 6,  row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 29, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  // 중앙 공원 4코너 가로수 + 화단 + 튤립 꽃밭 + 생울타리
+  // 컨셉 B 시그니처 벚꽃나무 (보행로 안쪽 녹지 포켓 배치 · 도로/보행로 미차단)
+  { col: 11, row: 17, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 9,  row: 23, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 11, row: 27, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 26, row: 23, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 9,  row: 17, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 26, row: 8,  img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 5,  row: 16, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 20, row: 30, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  // 황금 은행나무 (대로변 녹지 포켓)
+  { col: 9,  row: 9,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 9,  row: 27, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 26, row: 9,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 26, row: 27, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 16, row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 20, row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 12, row: 30, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 23, row: 30, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  // 상록 소나무·측백나무
+  { col: 14, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 21, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 5,  row: 20, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 14, row: 30, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 17, row: 30, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 30, row: 14, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 30, row: 21, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 5,  row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 30, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  // 중앙 공원 4분면 가로수 + 화단 + 튤립 꽃밭 (십자 산책로 & 횡단보도 출구 100% 개방!)
   { col: 15, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 20, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 14, row: 15, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 21, row: 15, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 15, row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 20, row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 16, row: 14, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 19, row: 14, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 16, row: 21, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 19, row: 21, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 14, row: 16, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 14, row: 19, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 21, row: 16, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 21, row: 19, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  // 중앙공원 내부 4분면 야생화·튤립 꽃밭 & 생울타리
-  { col: 16, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 19, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 16, row: 19, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 19, row: 19, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 15, row: 16, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 20, row: 16, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 15, row: 19, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 20, row: 19, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  // 도심 전역 포켓 잔디 화단 · 생울타리 · 꽃밭 (건물 사이 & 대로변 꾸밈)
-  { col: 12, row: 16, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 12, row: 18, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 12, row: 20, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 23, row: 16, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 23, row: 21, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 23, row: 24, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 16, row: 12, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 19, row: 12, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 16, row: 23, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 19, row: 23, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 9,  row: 12, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 9,  row: 23, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 26, row: 12, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 26, row: 23, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 6,  row: 12, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
-  { col: 6,  row: 23, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 29, row: 12, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 29, row: 24, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
+  { col: 14, row: 20, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
+  { col: 21, row: 20, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
+  { col: 15, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
+  { col: 20, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
+  { col: 15, row: 19, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
+  { col: 20, row: 19, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
+  // 도심 전역 포켓 잔디 화단 · 생울타리 · 꽃밭 (보행로 방해 없이 블록 안쪽 꾸밈)
+  { col: 10, row: 17, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
+  { col: 11, row: 21, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 24, row: 16, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 26, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
+  { col: 17, row: 8,  img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
+  { col: 19, row: 8,  img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
+  { col: 17, row: 27, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
+  { col: 20, row: 27, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 5,  row: 12, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
+  { col: 5,  row: 23, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 30, row: 12, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 30, row: 23, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
   { col: 11, row: 6,  img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 16, row: 6,  img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 17, row: 6,  img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
   { col: 20, row: 6,  img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
   { col: 24, row: 6,  img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
-  { col: 16, row: 29, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 19, row: 29, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  { col: 10, row: 29, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
+  { col: 11, row: 29, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
   { col: 26, row: 29, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  // 외곽 대로변 푸른 가로수
-  { col: 8,  row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 8,  row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 27, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 27, row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 8,  row: 6,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 27, row: 6,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 8,  row: 29, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 27, row: 29, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 14, row: 6,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 23, row: 6,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  // 외곽 대로변 푸른 가로수 (보행로·차도 미차단)
+  { col: 9,  row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 9,  row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 26, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 26, row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 8,  row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 27, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 8,  row: 30, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 27, row: 30, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 14, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 23, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
 ]
 
 // ---------------------------------------------------------------------------
@@ -360,9 +330,13 @@ const isDormBuilt = computed(() => {
   return dorm ? isBuildingVisible(dorm) : false
 })
 
-// 도로 & 광장 & 도심 포켓 녹지 판별 (4줄 가로/세로 대로)
+// 도로 & 횡단보도 & 광장 & 도심 포켓 녹지 판별 (4줄 가로/세로 대로)
 const ROAD_LINES = [7, 13, 22, 28]
+const CROSS_POS = [6, 8, 12, 16, 19, 23, 27, 29]
 const isRoadTile = (c, r) => ROAD_LINES.includes(c) || ROAD_LINES.includes(r)
+const isCrossY = (c, r) => ROAD_LINES.includes(c) && !ROAD_LINES.includes(r) && CROSS_POS.includes(r)
+const isCrossX = (c, r) => ROAD_LINES.includes(r) && !ROAD_LINES.includes(c) && CROSS_POS.includes(c)
+const isCrosswalkTile = (c, r) => isCrossY(c, r) || isCrossX(c, r)
 const isPlazaTile = (c, r) => c >= 14 && c <= 21 && r >= 14 && r <= 21
 const isPocketGreenTile = (c, r) => {
   if (isRoadTile(c, r) || isPlazaTile(c, r)) return false
@@ -377,50 +351,74 @@ const isPocketGreenTile = (c, r) => {
   return false
 }
 
-// 실시간 활성 장애물 Set (오브젝트 끄면 즉시 통과 가능, 켜면 회피!)
+// 실시간 활성 장애물 Set (건물 3x3 · 분수대 2x2 · 주변빌딩 3x3 · 소품 1x1 — 오브젝트 끄면 즉시 통과, 켜면 절대 회피!)
 const activeBlockedSet = computed(() => {
   const set = new Set()
   if (viewMode.value === 'empty') return set
   for (const b of BUILDINGS) {
     if (!isBuildingVisible(b)) continue
+    if (b.code === 'plaza') {
+      // 중앙 분수대 (17.5, 17.5) 정수 4칸 차단
+      for (const cc of [17, 18]) {
+        for (const rr of [17, 18]) set.add(`${cc},${rr}`)
+      }
+      continue
+    }
+    const bc = Math.round(b.col)
+    const br = Math.round(b.row)
     for (let dc = -1; dc <= 1; dc++) {
       for (let dr = -1; dr <= 1; dr++) {
-        const cc = b.col + dc
-        const rr = b.row + dr
-        if (!ROAD_LINES.includes(cc) && !ROAD_LINES.includes(rr)) {
-          set.add(`${cc},${rr}`)
-        }
+        const cc = bc + dc
+        const rr = br + dr
+        if (!isRoadTile(cc, rr)) set.add(`${cc},${rr}`)
       }
     }
   }
   if (layerToggle.value.skyline) {
     for (const f of SKYLINE_FILLERS) {
+      const fc = Math.round(f.col)
+      const fr = Math.round(f.row)
       for (let dc = -1; dc <= 1; dc++) {
         for (let dr = -1; dr <= 1; dr++) {
-          const cc = f.col + dc
-          const rr = f.row + dr
-          if (!ROAD_LINES.includes(cc) && !ROAD_LINES.includes(rr)) {
-            set.add(`${cc},${rr}`)
-          }
+          const cc = fc + dc
+          const rr = fr + dr
+          if (!isRoadTile(cc, rr)) set.add(`${cc},${rr}`)
         }
       }
     }
   }
   for (const p of PROPS) {
     if (!layerToggle.value[p.group]) continue
-    set.add(`${p.col},${p.row}`)
+    set.add(`${Math.round(p.col)},${Math.round(p.row)}`)
   }
   return set
 })
 
+// 학생 보행 가능 타일 판별:
+// 1) 차도(isRoadTile)는 절대 보행 금지 (단, 횡단보도 타일만 수직 횡단 허용!)
+// 2) 건물·나무·화단·벤치·가로등·분수대 등 활성 오브젝트 절대 통과 금지!
 const isWalkable = (c, r) => {
-  if (c < 2 || c >= GRID_SIZE - 2 || r < 2 || r >= GRID_SIZE - 2) return false
-  if (viewMode.value === 'empty' || !layerToggle.value.roads) return true
+  if (c < 3 || c >= GRID_SIZE - 3 || r < 3 || r >= GRID_SIZE - 3) return false
+  if (viewMode.value === 'empty') return true
   if (activeBlockedSet.value.has(`${c},${r}`)) return false
-  return isRoadTile(c, r) || isPlazaTile(c, r)
+  if (layerToggle.value.roads && isRoadTile(c, r)) {
+    return isCrosswalkTile(c, r)
+  }
+  return true
 }
 
-// 지면 도로/광장/포켓녹지 타일 (Blender 2:1 아이소메트릭 아스팔트 + 중앙공원 + 도심 잔디 화단)
+// 횡단보도 직교 횡단 전용 규칙: 차도 방향으로 절대 꺾지 않고 횡단보도만 직진 횡단!
+const canStep = (c1, r1, c2, r2) => {
+  if (!isWalkable(c2, r2)) return false
+  if (viewMode.value === 'empty' || !layerToggle.value.roads) return true
+  const dc = c2 - c1
+  const dr = r2 - r1
+  if (isCrossY(c2, r2) || isCrossY(c1, r1)) return dc !== 0 && dr === 0
+  if (isCrossX(c2, r2) || isCrossX(c1, r1)) return dr !== 0 && dc === 0
+  return true
+}
+
+// 지면 도로/광장/포켓녹지 타일 (Blender 2:1 아이소메트릭 아스팔트 + 4대로 횡단보도 + 중앙공원 + 도심 잔디 화단)
 const groundTiles = computed(() => {
   if (viewMode.value === 'empty') return []
   const arr = []
@@ -435,11 +433,9 @@ const groundTiles = computed(() => {
       if (road) {
         const isC = ROAD_LINES.includes(c)
         const isR = ROAD_LINES.includes(r)
-        const isCrossC = isC && (r === 16 || r === 19)
-        const isCrossR = isR && (c === 16 || c === 19)
         if (isC && isR) src = '/city_b/road_inter.png'
-        else if (isCrossC) src = '/city_b/road_cross_y.png'
-        else if (isCrossR) src = '/city_b/road_cross_x.png'
+        else if (isCrossY(c, r)) src = '/city_b/road_cross_y.png'
+        else if (isCrossX(c, r)) src = '/city_b/road_cross_x.png'
         else if (isC) src = '/city_b/road_y.png'
         else src = '/city_b/road_x.png'
       } else if (plaza) {
@@ -461,23 +457,49 @@ const groundTiles = computed(() => {
   return arr
 })
 
-const walkableList = []
-for (let r = 4; r < GRID_SIZE - 4; r++) {
-  for (let c = 4; c < GRID_SIZE - 4; c++) {
-    if (isRoadTile(c, r) || isPlazaTile(c, r)) walkableList.push([c, r])
+// 안전한 보도블록/공원 보행 후보지 (차도 및 장애물 제외)
+const getSafeSidewalkList = () => {
+  const out = []
+  for (let r = 5; r < GRID_SIZE - 5; r++) {
+    for (let c = 5; c < GRID_SIZE - 5; c++) {
+      if (!isRoadTile(c, r) && isWalkable(c, r)) out.push([c, r])
+    }
   }
+  return out.length > 0 ? out : [[17, 19]]
 }
 
+// 목표 지점이 장애물/차도라면 가장 가까운 보행 가능 보도 타일로 보정
+const resolveNearestWalkable = (tc, tr) => {
+  const rc = Math.round(tc)
+  const rr = Math.round(tr)
+  if (!isRoadTile(rc, rr) && isWalkable(rc, rr)) return [rc, rr]
+  for (let rad = 1; rad <= 3; rad++) {
+    for (let dc = -rad; dc <= rad; dc++) {
+      for (let dr = -rad; dr <= rad; dr++) {
+        if (Math.abs(dc) !== rad && Math.abs(dr) !== rad) continue
+        const nc = rc + dc
+        const nr = rr + dr
+        if (!isRoadTile(nc, nr) && isWalkable(nc, nr)) return [nc, nr]
+      }
+    }
+  }
+  return null
+}
+
+// 100% 장애물·차도 회피 + 횡단보도 전용 BFS 경로탐색 (직선 관통 폴백 제거!)
 const findGridPath = (sc, sr, ec, er) => {
-  if (sc === ec && sr === er) return [[ec, er]]
+  const target = resolveNearestWalkable(ec, er)
+  if (!target) return []
+  const [tc, tr] = target
+  if (sc === tc && sr === tr) return [[tc, tr]]
   const startKey = `${sc},${sr}`
-  const endKey = `${ec},${er}`
+  const endKey = `${tc},${tr}`
   const q = [[sc, sr]]
   const parent = new Map([[startKey, null]])
   const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]]
   let steps = 0
 
-  while (q.length > 0 && steps < 900) {
+  while (q.length > 0 && steps < 3200) {
     steps++
     const [cc, cr] = q.shift()
     for (const [dc, dr] of dirs) {
@@ -485,7 +507,7 @@ const findGridPath = (sc, sr, ec, er) => {
       const nr = cr + dr
       const nk = `${nc},${nr}`
       if (parent.has(nk)) continue
-      if (!isWalkable(nc, nr) && nk !== endKey) continue
+      if (!canStep(cc, cr, nc, nr)) continue
       parent.set(nk, [cc, cr])
       if (nk === endKey) {
         const path = []
@@ -499,7 +521,7 @@ const findGridPath = (sc, sr, ec, er) => {
       q.push([nc, nr])
     }
   }
-  return [[ec, er]]
+  return []
 }
 
 // ---------------------------------------------------------------------------
@@ -539,7 +561,8 @@ const initAgents = (students) => {
       next.push(prev)
       return
     }
-    const [sc, sr] = walkableList[(i * 7) % walkableList.length]
+    const safeList = getSafeSidewalkList()
+    const [sc, sr] = safeList[(i * 7) % safeList.length]
     const pt = isoToScreen(sc, sr)
     next.push({
       idx: s.idx,
@@ -573,17 +596,20 @@ const initAgents = (students) => {
 
 const routeToTile = (agent, tc, tr) => {
   const gridPath = findGridPath(agent.col, agent.row, tc, tr)
+  if (!gridPath || gridPath.length <= 1) {
+    agent.path = []
+    agent.targetX = agent.x
+    agent.targetY = agent.y
+    return false
+  }
   const wps = gridPath.slice(1).map(([c, r]) => {
     const p = isoToScreen(c, r)
     return { col: c, row: r, x: p.x, y: p.y }
   })
-  if (wps.length === 0) {
-    const p = isoToScreen(tc, tr)
-    wps.push({ col: tc, row: tr, x: p.x, y: p.y })
-  }
   agent.path = wps
   agent.targetX = wps[0].x
   agent.targetY = wps[0].y
+  return true
 }
 
 const assignNextBehavior = (agent, allAgents) => {
@@ -613,13 +639,13 @@ const assignNextBehavior = (agent, allAgents) => {
   if (r < 0.56) {
     const spot = pickRandom([
       { entry: [17, 19], label: '중앙 분수대' },
-      { entry: [18, 19], label: '하트 포토존' },
-      { entry: [7, 18],  label: '초호화 대저택 앞' },
+      { entry: [18, 19], label: '중앙 공원 산책로' },
+      { entry: [6, 18],  label: '로열 한옥 대저택 앞' },
     ])
     agent.state = 'photo'
     routeToTile(agent, spot.entry[0], spot.entry[1])
     agent.stateTimer = 4 + Math.random() * 3
-    agent.bubble = pickRandom(['📸 찰칵! 인생샷!', '✨ 하나 둘 셋 김치!', '🏰 대저택 멋지다!'])
+    agent.bubble = pickRandom(['📸 찰칵! 인생샷!', '✨ 하나 둘 셋 김치!', '🏯 한옥 대저택 멋지다!'])
     agent._flashed = false
     return
   }
@@ -627,7 +653,7 @@ const assignNextBehavior = (agent, allAgents) => {
     const cands = allAgents.filter(a => a.idx !== agent.idx && !a.buddyIdx && a.state === 'walk' && !a.inDorm && !a.sleeping)
     if (cands.length > 0) {
       const buddy = pickRandom(cands)
-      const [dc, dr] = pickRandom(walkableList)
+      const [dc, dr] = pickRandom(getSafeSidewalkList())
       agent.state = 'buddy'
       buddy.state = 'buddy'
       agent.buddyIdx = buddy.idx
@@ -649,7 +675,7 @@ const assignNextBehavior = (agent, allAgents) => {
     agent.bubble = sb.kind === 'bank' ? '💰 젤리 은행 저축 완료!' : '📖 오늘의 독서왕!'
     return
   }
-  const [dc, dr] = pickRandom(walkableList)
+  const [dc, dr] = pickRandom(getSafeSidewalkList())
   agent.state = 'walk'
   routeToTile(agent, dc, dr)
   agent.stateTimer = 3 + Math.random() * 3
@@ -677,7 +703,8 @@ const tick = (ts) => {
         if (!a.inDorm && a.state !== 'go_dorm') {
           a.state = 'go_dorm'
           a.bubble = '🌙 기숙사로 가자~'
-          routeToTile(a, 13, 25)
+          const dormBld = BUILDINGS.find(b => b.code === 'house_1')
+          routeToTile(a, dormBld ? dormBld.entry[0] : 23, dormBld ? dormBld.entry[1] : 10)
         }
       } else {
         a.inDorm = false
@@ -702,6 +729,16 @@ const tick = (ts) => {
     }
 
     if (a.inDorm) continue
+
+    // 실시간 장애물·차도 재검사: 오브젝트 ON으로 앞길이 막히면 즉시 우회!
+    if (a.path && a.path.length > 0 && !canStep(a.col, a.row, a.path[0].col, a.path[0].row)) {
+      a.path = []
+      a.targetX = a.x
+      a.targetY = a.y
+      a.isMoving = false
+      a.walkFrame = 0
+      a.stateTimer = 0.1
+    }
 
     const dx = a.targetX - a.x
     const dy = a.targetY - a.y
