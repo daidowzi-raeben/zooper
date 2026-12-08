@@ -26,6 +26,12 @@ const isoToScreen = (col, row) => ({
   y: ORIGIN_Y + (col + row) * (TILE_H / 2),
 })
 
+const screenToIso = (x, y) => {
+  const a = (x - ORIGIN_X) / (TILE_W / 2)
+  const b = (y - ORIGIN_Y) / (TILE_H / 2)
+  return { col: (a + b) / 2, row: (b - a) / 2 }
+}
+
 // Camera (Zoom 0.22x ~ 2.2x + Drag Pan + Student Follow)
 const viewportEl = ref(null)
 const camX = ref(ORIGIN_X)
@@ -148,18 +154,18 @@ const SKYLINE_FILLERS = [
   { col: 25, row: 31, img: '/city_b/bakery_street.png',   scale: 1.36 },
 ]
 
-// 100% 스마트팜 규격 Blender 소품 (모든 보도블록·횡단보도 보행로를 막지 않도록 정밀 배치!)
+// 100% 스마트팜 규격 Blender 소품 (건물·소품·차도 겹침 0건 · 모든 보행로/횡단보도 개방!)
 const PROPS = [
   // 중앙 분수 공원 4분면 벤치
   { col: 15, row: 15, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 북서 벤치', entry: [16, 15] },
   { col: 20, row: 15, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 북동 벤치', entry: [19, 15] },
   { col: 15, row: 20, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 남서 벤치', entry: [16, 20] },
   { col: 20, row: 20, img: '/city_b/park_bench.png', group: 'street', kind: 'bench', label: '중앙공원 남동 벤치', entry: [19, 20] },
-  // 스마트 버스정류장 4곳 (대로변 정류장 포켓 · 보행로 우회 가능)
+  // 스마트 버스정류장 4곳 (건물·나무와 겹침 0건, 보도블록 포켓 배치)
   { col: 11, row: 17, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [12, 17] },
   { col: 24, row: 16, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [23, 16] },
-  { col: 14, row: 24, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [14, 23] },
-  { col: 14, row: 11, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [14, 12] },
+  { col: 12, row: 27, img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [12, 26] },
+  { col: 12, row: 8,  img: '/city_b/bus_stop.png', group: 'street', kind: 'bus', entry: [12, 9] },
   // 모던 LED 가로등 (교차로·공원 코너)
   { col: 14, row: 14, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 21, row: 14, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
@@ -169,19 +175,17 @@ const PROPS = [
   { col: 27, row: 8,  img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 8,  row: 27, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
   { col: 27, row: 27, img: '/city_b/street_lamp.png', group: 'street', kind: 'lamp' },
-  // 컨셉 B 시그니처 벚꽃나무 (보행로 안쪽 녹지 포켓 배치 · 도로/보행로 미차단)
-  { col: 11, row: 17, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  // 컨셉 B 시그니처 벚꽃나무 (건물 3x3 밖 녹지 포켓 배치)
   { col: 9,  row: 23, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
   { col: 11, row: 27, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
   { col: 26, row: 23, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
   { col: 9,  row: 17, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
   { col: 26, row: 8,  img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
   { col: 5,  row: 16, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
-  { col: 20, row: 30, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
+  { col: 12, row: 21, img: '/city_b/tree_cherry.png', group: 'nature', kind: 'tree' },
   // 황금 은행나무 (대로변 녹지 포켓)
-  { col: 9,  row: 9,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
+  { col: 9,  row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
   { col: 9,  row: 27, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
-  { col: 26, row: 9,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
   { col: 26, row: 27, img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
   { col: 16, row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
   { col: 20, row: 8,  img: '/city_b/tree_autumn.png', group: 'nature', kind: 'tree' },
@@ -190,13 +194,10 @@ const PROPS = [
   // 상록 소나무·측백나무
   { col: 14, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
   { col: 21, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 5,  row: 20, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 14, row: 30, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 17, row: 30, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 30, row: 14, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
-  { col: 30, row: 21, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
   { col: 5,  row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
   { col: 30, row: 8,  img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 29, row: 26, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
+  { col: 6,  row: 29, img: '/city_b/tree_pine.png', group: 'nature', kind: 'pine' },
   // 중앙 공원 4분면 가로수 + 화단 + 튤립 꽃밭 (십자 산책로 & 횡단보도 출구 100% 개방!)
   { col: 15, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 20, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
@@ -210,10 +211,9 @@ const PROPS = [
   { col: 20, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
   { col: 15, row: 19, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
   { col: 20, row: 19, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
-  // 도심 전역 포켓 잔디 화단 · 생울타리 · 꽃밭 (보행로 방해 없이 블록 안쪽 꾸밈)
+  // 도심 전역 포켓 잔디 화단 · 생울타리 · 꽃밭 (건물·보행로 겹침 0건)
   { col: 10, row: 17, img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
   { col: 11, row: 21, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 24, row: 16, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
   { col: 26, row: 16, img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
   { col: 17, row: 8,  img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
   { col: 19, row: 8,  img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
@@ -221,7 +221,6 @@ const PROPS = [
   { col: 20, row: 27, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
   { col: 5,  row: 12, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
   { col: 5,  row: 23, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  { col: 30, row: 12, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
   { col: 30, row: 23, img: '/city_b/flower_bed.png', group: 'nature', kind: 'flower' },
   { col: 11, row: 6,  img: '/city_b/flower_patch.png', group: 'nature', kind: 'patch' },
   { col: 17, row: 6,  img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
@@ -229,17 +228,14 @@ const PROPS = [
   { col: 24, row: 6,  img: '/city_b/bush_hedge.png', group: 'nature', kind: 'hedge' },
   { col: 11, row: 29, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
   { col: 26, row: 29, img: '/city_b/grass_tuft.png', group: 'nature', kind: 'grass' },
-  // 외곽 대로변 푸른 가로수 (보행로·차도 미차단)
-  { col: 9,  row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  // 외곽 대로변 푸른 가로수 (건물·보행로·차도 겹침 0건)
   { col: 9,  row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 26, row: 14, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 26, row: 21, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 8,  row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 27, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 8,  row: 30, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 27, row: 30, img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
-  { col: 14, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
   { col: 23, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
+  { col: 12, row: 5,  img: '/city_b/tree_green.png', group: 'nature', kind: 'tree' },
 ]
 
 // ---------------------------------------------------------------------------
@@ -275,42 +271,103 @@ const OUTER_CW  = [[7, 7],   [28, 7],  [28, 28], [7, 28]]
 const OUTER_CCW = [[7, 7],   [7, 28],  [28, 28], [28, 7]]
 
 const vehicles = ref([
-  { id: 'v1', prefix: 'veh_bus',    route: INNER_CW,  seg: 0, t: 0.15, speed: 1.55, size: 112, x: 0, y: 0, dir: 'SE', z: 100 },
-  { id: 'v2', prefix: 'veh_school', route: INNER_CCW, seg: 1, t: 0.45, speed: 1.45, size: 104, x: 0, y: 0, dir: 'SE', z: 100 },
-  { id: 'v3', prefix: 'veh_ev',     route: INNER_CW,  seg: 2, t: 0.55, speed: 2.10, size: 90,  x: 0, y: 0, dir: 'NW', z: 100 },
-  { id: 'v4', prefix: 'veh_truck',  route: INNER_CCW, seg: 3, t: 0.25, speed: 1.65, size: 100, x: 0, y: 0, dir: 'NW', z: 100 },
-  { id: 'v5', prefix: 'veh_bus',    route: OUTER_CW,  seg: 0, t: 0.35, speed: 1.75, size: 112, x: 0, y: 0, dir: 'SE', z: 100 },
-  { id: 'v6', prefix: 'veh_ev',     route: OUTER_CCW, seg: 1, t: 0.65, speed: 2.25, size: 90,  x: 0, y: 0, dir: 'SE', z: 100 },
-  { id: 'v7', prefix: 'veh_school', route: OUTER_CW,  seg: 2, t: 0.20, speed: 1.55, size: 104, x: 0, y: 0, dir: 'NW', z: 100 },
-  { id: 'v8', prefix: 'veh_truck',  route: OUTER_CCW, seg: 3, t: 0.75, speed: 1.80, size: 100, x: 0, y: 0, dir: 'NW', z: 100 },
+  { id: 'v1', prefix: 'veh_bus',    route: INNER_CW,  seg: 0, t: 0.15, speed: 1.55, size: 112, x: 0, y: 0, curC: 14, curR: 13, dir: 'SE', z: 100, stopped: false },
+  { id: 'v2', prefix: 'veh_school', route: INNER_CCW, seg: 1, t: 0.45, speed: 1.45, size: 104, x: 0, y: 0, curC: 17, curR: 22, dir: 'SE', z: 100, stopped: false },
+  { id: 'v3', prefix: 'veh_ev',     route: INNER_CW,  seg: 2, t: 0.55, speed: 2.10, size: 90,  x: 0, y: 0, curC: 17, curR: 22, dir: 'NW', z: 100, stopped: false },
+  { id: 'v4', prefix: 'veh_truck',  route: INNER_CCW, seg: 3, t: 0.25, speed: 1.65, size: 100, x: 0, y: 0, curC: 20, curR: 13, dir: 'NW', z: 100, stopped: false },
+  { id: 'v5', prefix: 'veh_bus',    route: OUTER_CW,  seg: 0, t: 0.35, speed: 1.75, size: 112, x: 0, y: 0, curC: 14, curR: 7,  dir: 'SE', z: 100, stopped: false },
+  { id: 'v6', prefix: 'veh_ev',     route: OUTER_CCW, seg: 1, t: 0.65, speed: 2.25, size: 90,  x: 0, y: 0, curC: 20, curR: 28, dir: 'SE', z: 100, stopped: false },
+  { id: 'v7', prefix: 'veh_school', route: OUTER_CW,  seg: 2, t: 0.20, speed: 1.55, size: 104, x: 0, y: 0, curC: 24, curR: 28, dir: 'NW', z: 100, stopped: false },
+  { id: 'v8', prefix: 'veh_truck',  route: OUTER_CCW, seg: 3, t: 0.75, speed: 1.80, size: 100, x: 0, y: 0, curC: 12, curR: 7,  dir: 'NW', z: 100, stopped: false },
 ])
 
 const updateVehicles = (dt) => {
   if (viewMode.value === 'empty' || !layerToggle.value.roads || !layerToggle.value.vehicles) return
+  // 현재 도로/횡단보도 근처에 있는 학생 실시간 좌표 수집
+  const activeStudents = agents.value
+    .filter(a => !a.inDorm && !a.sleeping)
+    .map(a => {
+      const iso = screenToIso(a.x, a.y)
+      return { col: iso.col, row: iso.row, nextCol: a.path?.[0]?.col ?? a.col, nextRow: a.path?.[0]?.row ?? a.row }
+    })
+
   for (const v of vehicles.value) {
     const p0 = v.route[v.seg]
     const p1 = v.route[(v.seg + 1) % v.route.length]
     const dc = p1[0] - p0[0]
     const dr = p1[1] - p0[1]
     const segLen = Math.max(1, Math.hypot(dc, dr))
-    v.t += (v.speed * dt) / segLen
-    if (v.t >= 1) {
-      v.t -= 1
-      v.seg = (v.seg + 1) % v.route.length
+    const dirC = dc / segLen
+    const dirR = dr / segLen
+
+    // 우측통행 차선 오프셋 (+0.22 타일)
+    let offC = 0, offR = 0
+    if (dc > 0) { v.dir = 'SE'; offR = 0.22 }
+    else if (dc < 0) { v.dir = 'NW'; offR = -0.22 }
+    else if (dr > 0) { v.dir = 'SW'; offC = -0.22 }
+    else { v.dir = 'NE'; offC = 0.22 }
+
+    const curC = p0[0] + dc * v.t + offC
+    const curR = p0[1] + dr * v.t + offR
+
+    // 1) 횡단보도 학생 양보 정지 (학생이 전방 횡단보도를 건너거나 진입 중이면 즉시 정지!)
+    let shouldStop = false
+    for (const st of activeStudents) {
+      const fwd = (st.col - curC) * dirC + (st.row - curR) * dirR
+      const lat = Math.abs((st.col - curC) * dirR - (st.row - curR) * dirC)
+      if (fwd > 0.15 && fwd < 2.25 && lat < 1.15) {
+        shouldStop = true
+        break
+      }
+      // 학생의 다음 칸이 바로 앞 횡단보도인 경우 미리 서행 정지
+      const nfwd = (st.nextCol - curC) * dirC + (st.nextRow - curR) * dirR
+      const nlat = Math.abs((st.nextCol - curC) * dirR - (st.nextRow - curR) * dirC)
+      if (nfwd > 0.15 && nfwd < 1.85 && nlat < 0.85 && isCrosswalkTile(st.nextCol, st.nextRow)) {
+        shouldStop = true
+        break
+      }
     }
+
+    // 2) 차량 간 안전거리 유지 (앞차가 멈추거나 교차로 충돌 위험 시 함께 정지 · 차량끼리 겹침 0%!)
+    if (!shouldStop) {
+      for (const o of vehicles.value) {
+        if (o === v) continue
+        const fwd = (o.curC - curC) * dirC + (o.curR - curR) * dirR
+        const lat = Math.abs((o.curC - curC) * dirR - (o.curR - curR) * dirC)
+        if (fwd > 0.05 && fwd < 2.15 && lat < 0.72) {
+          shouldStop = true
+          break
+        }
+        // 교차로 직교 충돌 방지 (교차로 근접 시 ID 우선순위 양보)
+        const dist = Math.hypot(o.curC - curC, o.curR - curR)
+        if (dist < 1.55 && fwd > 0.0 && v.id > o.id) {
+          shouldStop = true
+          break
+        }
+      }
+    }
+
+    v.stopped = shouldStop
+    if (!shouldStop) {
+      v.t += (v.speed * dt) / segLen
+      if (v.t >= 1) {
+        v.t -= 1
+        v.seg = (v.seg + 1) % v.route.length
+      }
+    }
+
     const a0 = v.route[v.seg]
     const a1 = v.route[(v.seg + 1) % v.route.length]
     const dCol = a1[0] - a0[0]
     const dRow = a1[1] - a0[1]
-    // 우측통행 차선 오프셋 (+0.20 타일)
-    let offC = 0, offR = 0
-    if (dCol > 0) { v.dir = 'SE'; offR = 0.20 }
-    else if (dCol < 0) { v.dir = 'NW'; offR = -0.20 }
-    else if (dRow > 0) { v.dir = 'SW'; offC = -0.20 }
-    else { v.dir = 'NE'; offC = 0.20 }
-    const curC = a0[0] + dCol * v.t + offC
-    const curR = a0[1] + dRow * v.t + offR
-    const pos = isoToScreen(curC, curR)
+    let fOffC = 0, fOffR = 0
+    if (dCol > 0) { v.dir = 'SE'; fOffR = 0.22 }
+    else if (dCol < 0) { v.dir = 'NW'; fOffR = -0.22 }
+    else if (dRow > 0) { v.dir = 'SW'; fOffC = -0.22 }
+    else { v.dir = 'NE'; fOffC = 0.22 }
+    v.curC = a0[0] + dCol * v.t + fOffC
+    v.curR = a0[1] + dRow * v.t + fOffR
+    const pos = isoToScreen(v.curC, v.curR)
     v.x = pos.x
     v.y = pos.y
     v.z = Math.floor(pos.y) + 2
