@@ -56,19 +56,6 @@ const resolveImg = (url) => {
     : `${hostUrl}${url}`
 }
 
-const walk8Src = computed(() => {
-  const g = isFemale.value ? 'female' : 'male'
-  const d = (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'
-  const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8
-  return `/avatar/walk8/${g}_${d}_${f}.png`
-})
-
-const sitSrc = computed(() => {
-  const g = isFemale.value ? 'female' : 'male'
-  const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
-  return `/avatar/sit/${g}_${f}.png`
-})
-
 const hasCustomEquipped = computed(() =>
   Boolean(
     props.equipped?.hair?.image_url ||
@@ -76,6 +63,27 @@ const hasCustomEquipped = computed(() =>
     props.equipped?.acc?.image_url
   )
 )
+
+const isWizard3D = computed(() =>
+  props.size === 'sm' &&
+  Boolean(
+    props.equipped?.outfit?.image_url?.includes('wizard') ||
+    props.equipped?.hair?.image_url?.includes('twintail')
+  )
+)
+
+const walk8Src = computed(() => {
+  const g = isWizard3D.value ? 'wizard' : (isFemale.value ? 'female' : 'male')
+  const d = (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'
+  const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8
+  return `/avatar/walk8/${g}_${d}_${f}.png`
+})
+
+const sitSrc = computed(() => {
+  const g = isWizard3D.value ? 'wizard' : (isFemale.value ? 'female' : 'male')
+  const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
+  return `/avatar/sit/${g}_${f}.png`
+})
 
 const baseSrc = computed(() => {
   const g = isFemale.value ? 'female' : 'male'
@@ -132,8 +140,8 @@ const accSrc = computed(() =>
       <span class="absolute -top-2 right-1 text-[11px] font-black text-sky-200 animate-pulse drop-shadow">Zzz</span>
     </div>
 
-    <!-- 2. 벤치 앉기 2프레임 모션 (기본 아바타) -->
-    <template v-else-if="sitting && !hasCustomEquipped">
+    <!-- 2. 벤치 앉기 2프레임 모션 (스마트팜 3D 기본 + 라봉이 마법사 3D 세트) -->
+    <template v-else-if="sitting && (!hasCustomEquipped || isWizard3D)">
       <img
         :src="sitSrc"
         :alt="isFemale ? '여학생 벤치 앉기' : '남학생 벤치 앉기'"
@@ -141,15 +149,23 @@ const accSrc = computed(() =>
       />
     </template>
 
-    <!-- 3. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 (기본 아바타) -->
+    <!-- 3. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 (기본 + 라봉이 마법사 3D 세트) -->
     <img
-      v-else-if="walking && !hasCustomEquipped"
+      v-else-if="walking && (!hasCustomEquipped || isWizard3D)"
       :src="walk8Src"
       :alt="isFemale ? '여학생 걷기' : '남학생 걷기'"
       class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
     />
 
-    <!-- 4. 커스텀 아이템 착용(걷기·앉기·정지 상시 표시) 및 기본 정지 4단 레이어 -->
+    <!-- 4. 라봉이 마법사 3D 정지 포즈 (도시 내 걷기·앉기와 100% 동일 3D 화풍 유지) -->
+    <img
+      v-else-if="isWizard3D"
+      src="/avatar/sit/wizard_idle.png"
+      alt="마법사 로브 아바타"
+      class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
+    />
+
+    <!-- 5. 기타 커스텀 아이템 착용 및 드레스룸 4단 레이어 -->
     <div v-else :class="['relative w-full h-full transition-transform duration-75', customMotionClass]">
       <img
         :src="baseSrc"
