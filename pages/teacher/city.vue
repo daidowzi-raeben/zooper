@@ -641,6 +641,9 @@ const initAgents = (students) => {
       isMoving: false,
       sleeping: false,
       inDorm: false,
+      sitBench: null,
+      isSeated: false,
+      sitPhase: Math.random() * 2,
       state: 'walk',
       stateTimer: 0.5 + Math.random() * 2.5,
       bubble: '',
@@ -669,20 +672,39 @@ const routeToTile = (agent, tc, tr) => {
   return true
 }
 
+const releaseBench = (agent) => {
+  if (agent.isSeated) {
+    const exitPt = isoToScreen(agent.col, agent.row)
+    agent.x = exitPt.x
+    agent.y = exitPt.y
+    agent.targetX = exitPt.x
+    agent.targetY = exitPt.y
+  }
+  agent.sitBench = null
+  agent.isSeated = false
+}
+
 const assignNextBehavior = (agent, allAgents) => {
+  releaseBench(agent)
   if (agent.buddyIdx) {
     const old = allAgents.find(a => a.idx === agent.buddyIdx)
     if (old && old.buddyIdx === agent.idx) old.buddyIdx = null
     agent.buddyIdx = null
   }
   const r = Math.random()
-  if (r < 0.18) {
-    const bench = pickRandom(PROPS.filter(p => p.kind === 'bench'))
-    agent.state = 'sit'
-    routeToTile(agent, bench.entry[0], bench.entry[1])
-    agent.stateTimer = 5 + Math.random() * 4
-    agent.bubble = pickRandom(['🪑 벤치에서 휴식~', '☁️ 바람 시원해!', '🎵 잠깐 쉬자'])
-    return
+  if (r < 0.18 && layerToggle.street) {
+    const occupiedKeys = new Set(allAgents.filter(a => a.sitBench).map(a => a.sitBench.key))
+    const freeBenches = PROPS.filter(p => p.kind === 'bench' && !occupiedKeys.has(`${p.col},${p.row}`))
+    if (freeBenches.length > 0) {
+      const bench = pickRandom(freeBenches)
+      agent.state = 'sit'
+      agent.sitBench = { col: bench.col, row: bench.row, key: `${bench.col},${bench.row}` }
+      agent.isSeated = false
+      routeToTile(agent, bench.entry[0], bench.entry[1])
+      agent.stateTimer = 6 + Math.random() * 5
+      agent.bubble = pickRandom(['🪑 벤치에서 휴식~', '☁️ 바람 시원해!', '🎵 잠깐 쉬자'])
+      return
+    }
   }
   if (r < 0.38) {
     const eatBld = pickRandom(BUILDINGS.filter(b => b.kind === 'eat'))
@@ -755,6 +777,7 @@ const tick = (ts) => {
   for (let i = 0; i < list.length; i++) {
     const a = list[i]
     if (nightNow) {
+      if (a.sitBench || a.isSeated) releaseBench(a)
       if (dormReady) {
         a.sleeping = false
         if (!a.inDorm && a.state !== 'go_dorm') {
@@ -832,6 +855,22 @@ const tick = (ts) => {
       a.isMoving = false
       a.walkFrame = 0
       if (a.state === 'go_dorm') { a.inDorm = true; a.bubble = ''; continue }
+      if (a.state === 'sit' && a.sitBench) {
+        if (!layerToggle.street) {
+          releaseBench(a)
+          assignNextBehavior(a, list)
+          continue
+        }
+        const bp = isoToScreen(a.sitBench.col, a.sitBench.row)
+        a.x = bp.x - 3
+        a.y = bp.y + 6
+        a.targetX = a.x
+        a.targetY = a.y
+        a.isSeated = true
+        a.direction = 'SW'
+        a.facingLeft = false
+        a.sitPhase = (a.sitPhase || 0) + dt * 2.2
+      }
       if (a.state === 'photo' && !a._flashed) {
         a._flashed = true
         triggerFlash(a.x, a.y - 38)
@@ -1206,7 +1245,9 @@ onUnmounted(() => {
             left: agent.x + 'px',
             top: agent.y + 'px',
             transform: 'translate(-50%, -88%)',
-            zIndex: Math.floor(agent.y) + 25
+            zIndex: agent.isSeated && agent.sitBench
+              ? Math.floor(isoToScreen(agent.sitBench.col, agent.sitBench.row).y) + 4
+              : Math.floor(agent.y) + 25
           }"
         >
           <div
@@ -1232,7 +1273,9 @@ onUnmounted(() => {
             :style="{
               transform: agent.sleeping
                 ? 'translateY(14px)'
-                : `translateY(${agent.state === 'sit' && !agent.isMoving ? 6 : 0}px) scaleX(${agent.isMoving && agent.facingLeft ? -1 : 1})`
+                : agent.isSeated
+                  ? 'translateY(0px)'
+                  : `scaleX(${agent.isMoving && agent.facingLeft ? -1 : 1})`
             }"
           >
             <div class="w-[82px] h-[82px] relative">
@@ -1243,11 +1286,13 @@ onUnmounted(() => {
                 :walk-frame="agent.walkFrame"
                 :direction="agent.direction"
                 :sleeping="agent.sleeping"
+                :sitting="agent.isSeated"
+                :sit-frame="Math.floor(agent.sitPhase || 0) % 2"
                 size="sm"
                 class="!w-full !h-full"
               />
             </div>
-            <div v-if="!agent.sleeping" class="h-2.5 bg-black/30 rounded-full blur-[2px] mx-auto -mt-2" :style="{ width: agent.isMoving ? '36px' : '44px' }"></div>
+            <div v-if="!agent.sleeping && !agent.isSeated" class="h-2.5 bg-black/30 rounded-full blur-[2px] mx-auto -mt-2" :style="{ width: agent.isMoving ? '36px' : '44px' }"></div>
           </div>
         </div>
 

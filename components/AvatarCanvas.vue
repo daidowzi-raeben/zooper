@@ -30,6 +30,14 @@ const props = defineProps({
   sleeping: {
     type: Boolean,
     default: false
+  },
+  sitting: {
+    type: Boolean,
+    default: false
+  },
+  sitFrame: {
+    type: Number,
+    default: 0 // 0..1 gentle seated foot swing
   }
 })
 
@@ -53,6 +61,12 @@ const walk8Src = computed(() => {
   const d = (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'
   const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8
   return `/avatar/walk8/${g}_${d}_${f}.png`
+})
+
+const sitSrc = computed(() => {
+  const g = isFemale.value ? 'female' : 'male'
+  const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
+  return `/avatar/sit/${g}_${f}.png`
 })
 
 const baseSrc = computed(() => (isFemale.value ? '/avatar/base_female.png' : '/avatar/base_male.png'))
@@ -90,7 +104,22 @@ const accSrc = computed(() =>
       <span class="absolute -top-2 right-1 text-[11px] font-black text-sky-200 animate-pulse drop-shadow">Zzz</span>
     </div>
 
-    <!-- 2. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 -->
+    <!-- 2. 벤치 앉기 2프레임 모션 (무릎 굽힘 + 발 흔들기) -->
+    <template v-else-if="sitting">
+      <img
+        :src="sitSrc"
+        :alt="isFemale ? '여학생 벤치 앉기' : '남학생 벤치 앉기'"
+        class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
+      />
+      <img
+        v-if="accSrc"
+        :src="accSrc"
+        :alt="equipped?.acc?.item_name || '악세사리'"
+        class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-20 -translate-y-1.5"
+      />
+    </template>
+
+    <!-- 3. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 -->
     <img
       v-else-if="walking"
       :src="walk8Src"
