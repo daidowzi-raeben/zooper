@@ -1096,7 +1096,7 @@ const onSelectSchool = (school) => {
           class="rounded-xl px-4 py-2 shadow-sm border-gray-200" />
         <UButton v-if="teacherInfo?.mb_email === 'admin@korea.kr'" label="아바타 아이템 관리" icon="i-heroicons-sparkles"
           color="amber" to="/teacher/avatar" class="rounded-xl px-5 py-2 shadow-md shadow-amber-100 font-bold" />
-        <UButton v-if="teacherInfo?.mb_email === 'admin@korea.kr'" label="우리반 도시 (1920×1080)" icon="i-heroicons-building-office-2"
+        <UButton v-if="['admin@korea.kr', 'sunnyc11@korea.kr'].includes(teacherInfo?.mb_email)" label="우리반 도시 (1920×1080)" icon="i-heroicons-building-office-2"
           color="emerald" @click="openClassCity" class="rounded-xl px-5 py-2 shadow-md shadow-emerald-100 font-bold" />
       </div>
 
