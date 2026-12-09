@@ -69,7 +69,35 @@ const sitSrc = computed(() => {
   return `/avatar/sit/${g}_${f}.png`
 })
 
-const baseSrc = computed(() => (isFemale.value ? '/avatar/base_female.png' : '/avatar/base_male.png'))
+const hasCustomEquipped = computed(() =>
+  Boolean(
+    props.equipped?.hair?.image_url ||
+    props.equipped?.outfit?.image_url ||
+    props.equipped?.acc?.image_url
+  )
+)
+
+const baseSrc = computed(() => {
+  const g = isFemale.value ? 'female' : 'male'
+  if (props.walking) {
+    const step = ((Math.floor(props.walkFrame) % 4) + 4) % 4
+    if (step === 0) return `/avatar/base_${g}_walk1.png`
+    if (step === 2) return `/avatar/base_${g}_walk2.png`
+  }
+  return `/avatar/base_${g}.png`
+})
+
+const customMotionClass = computed(() => {
+  if (props.walking) {
+    const step = ((Math.floor(props.walkFrame) % 4) + 4) % 4
+    return (step === 0 || step === 2) ? '-translate-y-[2px]' : 'translate-y-0'
+  }
+  if (props.sitting) {
+    const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
+    return f === 0 ? 'translate-y-[2px] scale-y-[0.94]' : 'translate-y-[3px] scale-y-[0.94]'
+  }
+  return ''
+})
 const outfitSrc = computed(() =>
   props.equipped?.outfit?.image_url
     ? resolveImg(props.equipped.outfit.image_url)
@@ -104,31 +132,25 @@ const accSrc = computed(() =>
       <span class="absolute -top-2 right-1 text-[11px] font-black text-sky-200 animate-pulse drop-shadow">Zzz</span>
     </div>
 
-    <!-- 2. 벤치 앉기 2프레임 모션 (무릎 굽힘 + 발 흔들기) -->
-    <template v-else-if="sitting">
+    <!-- 2. 벤치 앉기 2프레임 모션 (기본 아바타) -->
+    <template v-else-if="sitting && !hasCustomEquipped">
       <img
         :src="sitSrc"
         :alt="isFemale ? '여학생 벤치 앉기' : '남학생 벤치 앉기'"
         class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
       />
-      <img
-        v-if="accSrc"
-        :src="accSrc"
-        :alt="equipped?.acc?.item_name || '악세사리'"
-        class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-20 -translate-y-1.5"
-      />
     </template>
 
-    <!-- 3. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 -->
+    <!-- 3. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 (기본 아바타) -->
     <img
-      v-else-if="walking"
+      v-else-if="walking && !hasCustomEquipped"
       :src="walk8Src"
       :alt="isFemale ? '여학생 걷기' : '남학생 걷기'"
       class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
     />
 
-    <!-- 3. 정지 시 정면 4단 커스텀 레이어 (베이스 + 의상 + 헤어 + 악세사리) -->
-    <template v-else>
+    <!-- 4. 커스텀 아이템 착용(걷기·앉기·정지 상시 표시) 및 기본 정지 4단 레이어 -->
+    <div v-else :class="['relative w-full h-full transition-transform duration-75', customMotionClass]">
       <img
         :src="baseSrc"
         :alt="isFemale ? '여학생 아바타' : '남학생 아바타'"
@@ -150,7 +172,7 @@ const accSrc = computed(() =>
         :alt="equipped?.acc?.item_name || '악세사리'"
         class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-30"
       />
-    </template>
+    </div>
   </div>
 </template>
 
