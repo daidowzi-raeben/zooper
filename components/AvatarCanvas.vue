@@ -38,6 +38,10 @@ const props = defineProps({
   sitFrame: {
     type: Number,
     default: 0 // 0..1 gentle seated foot swing
+  },
+  mirrorX: {
+    type: Boolean,
+    default: false
   }
 })
 
@@ -56,77 +60,110 @@ const resolveImg = (url) => {
     : `${hostUrl}${url}`
 }
 
-const hasCustomEquipped = computed(() =>
-  Boolean(
-    props.equipped?.hair?.image_url ||
-    props.equipped?.outfit?.image_url ||
-    props.equipped?.acc?.image_url
-  )
-)
+// 10종 전체 JE_AVATAR_ITEM 3D 스마트팜 모듈러 키 매핑
+const resolveOutfitKey = (url) => {
+  const u = String(url || '')
+  if (u.includes('hoodie_mint')) return 'hoodie_mint'
+  if (u.includes('wizard_robe')) return 'wizard_robe'
+  if (u.includes('overall_denim')) return 'overall_denim'
+  return isFemale.value ? 'default_female' : 'default_male'
+}
 
-const isWizard3D = computed(() =>
-  props.size === 'sm' &&
-  Boolean(
-    props.equipped?.outfit?.image_url?.includes('wizard') ||
-    props.equipped?.hair?.image_url?.includes('twintail')
-  )
-)
+const resolveHairKey = (url) => {
+  const u = String(url || '')
+  if (u.includes('spiky_gold')) return 'spiky_gold'
+  if (u.includes('twintail_pink')) return 'twintail_pink'
+  if (u.includes('bob_navy')) return 'bob_navy'
+  return isFemale.value ? 'default_female' : 'default_male'
+}
 
-const walk8Src = computed(() => {
-  const g = isWizard3D.value ? 'wizard' : (isFemale.value ? 'female' : 'male')
-  const d = (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'
-  const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8
-  return `/avatar/walk8/${g}_${d}_${f}.png`
+const resolveAccKey = (url) => {
+  const u = String(url || '')
+  if (u.includes('crown_gold')) return 'crown_gold'
+  if (u.includes('glasses_round')) return 'glasses_round'
+  if (u.includes('cap_red')) return 'cap_red'
+  if (u.includes('ribbon_pink')) return 'ribbon_pink'
+  return ''
+}
+
+// 신규 사용자가 직접 업로드한 미등록 커스텀 PNG가 있는지 확인
+const hasUnknownCustomUrl = computed(() => {
+  const h = props.equipped?.hair?.image_url
+  const o = props.equipped?.outfit?.image_url
+  const a = props.equipped?.acc?.image_url
+  if (h && !['spiky_gold', 'twintail_pink', 'bob_navy'].some(k => h.includes(k))) return true
+  if (o && !['hoodie_mint', 'wizard_robe', 'overall_denim'].some(k => o.includes(k))) return true
+  if (a && !['crown_gold', 'glasses_round', 'cap_red', 'ribbon_pink'].some(k => a.includes(k))) return true
+  return false
 })
 
-const sitSrc = computed(() => {
-  const g = isWizard3D.value ? 'wizard' : (isFemale.value ? 'female' : 'male')
-  const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
-  return `/avatar/sit/${g}_${f}.png`
+const angleTag = computed(() => {
+  if (props.sitting) return 'sit'
+  return (props.direction === 'NE' || props.direction === 'NW') ? 'ne' : 'se'
 })
 
-const baseSrc = computed(() => {
-  const g = isFemale.value ? 'female' : 'male'
-  if (props.walking) {
-    const step = ((Math.floor(props.walkFrame) % 4) + 4) % 4
-    if (step === 0) return `/avatar/base_${g}_walk1.png`
-    if (step === 2) return `/avatar/base_${g}_walk2.png`
+const modBodySrc = computed(() => {
+  const bKey = resolveOutfitKey(props.equipped?.outfit?.image_url)
+  if (props.sitting) {
+    const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
+    return `/avatar/mod/body_${bKey}_sit_${f}.png`
   }
-  return `/avatar/base_${g}.png`
+  if (props.walking) {
+    const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8
+    return `/avatar/mod/body_${bKey}_walk_${angleTag.value}_${f}.png`
+  }
+  if (angleTag.value === 'ne') {
+    return `/avatar/mod/body_${bKey}_walk_ne_0.png`
+  }
+  return `/avatar/mod/body_${bKey}_idle.png`
 })
 
-const customMotionClass = computed(() => {
+const modHairSrc = computed(() => {
+  const hKey = resolveHairKey(props.equipped?.hair?.image_url)
+  return `/avatar/mod/hair_${hKey}_${angleTag.value}.png`
+})
+
+const modAccSrc = computed(() => {
+  const aKey = resolveAccKey(props.equipped?.acc?.image_url)
+  return aKey ? `/avatar/mod/acc_${aKey}_${angleTag.value}.png` : ''
+})
+
+// 3D 걷기/앉기 바운스에 맞춘 헤어·악세사리 레이어 정밀 수직 동기화
+const headBobStyle = computed(() => {
   if (props.walking) {
-    const step = ((Math.floor(props.walkFrame) % 4) + 4) % 4
-    return (step === 0 || step === 2) ? '-translate-y-[2px]' : 'translate-y-0'
+    const f = ((Math.floor(props.walkFrame) % 8) + 8) % 8
+    const bobMap = [0, -1, -2, -1, 0, -1, -2, -1]
+    return { transform: `translateY(${bobMap[f]}%)` }
   }
   if (props.sitting) {
     const f = ((Math.floor(props.sitFrame) % 2) + 2) % 2
-    return f === 0 ? 'translate-y-[2px] scale-y-[0.94]' : 'translate-y-[3px] scale-y-[0.94]'
+    return { transform: f === 1 ? 'translateY(-1%)' : 'translateY(0%)' }
   }
-  return ''
+  return {}
 })
-const outfitSrc = computed(() =>
+
+// 미등록 커스텀 PNG 폴백용 2D 4단 레이어
+const base2DSrc = computed(() => (isFemale.value ? '/avatar/base_female.png' : '/avatar/base_male.png'))
+const outfit2DSrc = computed(() =>
   props.equipped?.outfit?.image_url
     ? resolveImg(props.equipped.outfit.image_url)
-    : isFemale.value
-      ? '/avatar/outfit_female_default.png'
-      : '/avatar/outfit_male_default.png'
+    : isFemale.value ? '/avatar/outfit_female_default.png' : '/avatar/outfit_male_default.png'
 )
-const hairSrc = computed(() =>
+const hair2DSrc = computed(() =>
   props.equipped?.hair?.image_url
     ? resolveImg(props.equipped.hair.image_url)
-    : isFemale.value
-      ? '/avatar/hair_female_default.png'
-      : '/avatar/hair_male_default.png'
+    : isFemale.value ? '/avatar/hair_female_default.png' : '/avatar/hair_male_default.png'
 )
-const accSrc = computed(() =>
+const acc2DSrc = computed(() =>
   props.equipped?.acc?.image_url ? resolveImg(props.equipped.acc.image_url) : ''
 )
 </script>
 
 <template>
-  <div :class="['relative select-none flex items-center justify-center', sizeClass]">
+  <div
+    :class="['relative select-none flex items-center justify-center', sizeClass]"
+    :style="mirrorX ? { transform: 'scaleX(-1)' } : undefined"
+  >
     <!-- 1. 침낭 취침 모션 (기숙사 미건설 야간) -->
     <div v-if="sleeping" class="relative w-full h-full flex items-end justify-center">
       <svg viewBox="0 0 64 40" class="pixel-art w-full h-11 drop-shadow-md">
@@ -140,55 +177,35 @@ const accSrc = computed(() =>
       <span class="absolute -top-2 right-1 text-[11px] font-black text-sky-200 animate-pulse drop-shadow">Zzz</span>
     </div>
 
-    <!-- 2. 벤치 앉기 2프레임 모션 (스마트팜 3D 기본 + 라봉이 마법사 3D 세트) -->
-    <template v-else-if="sitting && (!hasCustomEquipped || isWizard3D)">
-      <img
-        :src="sitSrc"
-        :alt="isFemale ? '여학생 벤치 앉기' : '남학생 벤치 앉기'"
-        class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
-      />
+    <!-- 2. 미등록 신규 업로드 PNG 폴백 (2D 4단 레이어) -->
+    <template v-else-if="hasUnknownCustomUrl">
+      <img :src="base2DSrc" alt="아바타 베이스" class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-0 drop-shadow-md" />
+      <img :src="outfit2DSrc" alt="의상" class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10" />
+      <img :src="hair2DSrc" alt="헤어" class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-20" />
+      <img v-if="acc2DSrc" :src="acc2DSrc" alt="악세사리" class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-30" />
     </template>
 
-    <!-- 3. 스마트팜 표준 8프레임 아이소메트릭 걷기 스프라이트 (기본 + 라봉이 마법사 3D 세트) -->
-    <img
-      v-else-if="walking && (!hasCustomEquipped || isWizard3D)"
-      :src="walk8Src"
-      :alt="isFemale ? '여학생 걷기' : '남학생 걷기'"
-      class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
-    />
-
-    <!-- 4. 라봉이 마법사 3D 정지 포즈 (도시 내 걷기·앉기와 100% 동일 3D 화풍 유지) -->
-    <img
-      v-else-if="isWizard3D"
-      src="/avatar/sit/wizard_idle.png"
-      alt="마법사 로브 아바타"
-      class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10 drop-shadow-md"
-    />
-
-    <!-- 5. 기타 커스텀 아이템 착용 및 드레스룸 4단 레이어 -->
-    <div v-else :class="['relative w-full h-full transition-transform duration-75', customMotionClass]">
+    <!-- 3. 스마트팜 3D 모듈러 풀모션 (10종 전체 아이템 × SE/SW/NE/NW 8프레임 걷기 + 벤치 앉기 + 정지) -->
+    <template v-else>
       <img
-        :src="baseSrc"
+        :src="modBodySrc"
         :alt="isFemale ? '여학생 아바타' : '남학생 아바타'"
         class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-0 drop-shadow-md"
       />
       <img
-        :src="outfitSrc"
-        :alt="equipped?.outfit?.item_name || '기본 의상'"
+        :src="modHairSrc"
+        :alt="equipped?.hair?.item_name || '헤어'"
+        :style="headBobStyle"
         class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-10"
       />
       <img
-        :src="hairSrc"
-        :alt="equipped?.hair?.item_name || '기본 헤어'"
+        v-if="modAccSrc"
+        :src="modAccSrc"
+        :alt="equipped?.acc?.item_name || '악세사리'"
+        :style="headBobStyle"
         class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-20"
       />
-      <img
-        v-if="accSrc"
-        :src="accSrc"
-        :alt="equipped?.acc?.item_name || '악세사리'"
-        class="pixel-art absolute inset-0 w-full h-full object-contain pointer-events-none z-30"
-      />
-    </div>
+    </template>
   </div>
 </template>
 
