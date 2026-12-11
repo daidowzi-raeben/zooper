@@ -3,7 +3,7 @@
     <!-- 1. Navigation -->
     <nav class="fixed top-0 w-full z-[100] bg-white/70 backdrop-blur-xl border-b border-gray-100">
       <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
-        <div class="flex items-center gap-3">
+        <button type="button" @click="scrollToTop" class="flex items-center gap-3 text-left cursor-pointer">
           <div
             class="w-12 h-12 bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-blue-200">
             <UIcon name="i-heroicons-building-library-solid" class="w-7 h-7" />
@@ -12,16 +12,33 @@
             <span class="text-xl font-[900] tracking-tighter text-gray-900 leading-none">JELLY</span>
             <span class="text-[10px] font-black uppercase tracking-widest text-blue-600">Economy System</span>
           </div>
+        </button>
+        <div class="hidden md:flex items-center gap-2 text-sm font-bold">
+          <a
+            v-for="item in navItems"
+            :key="item.id"
+            :href="`#${item.id}`"
+            @click.prevent="scrollToSection(item.id)"
+            :class="[
+              'relative px-3.5 py-2 rounded-xl transition-all duration-200',
+              activeSection === item.id
+                ? 'text-blue-600 bg-blue-50/90 font-black'
+                : 'text-gray-500 hover:text-gray-900 hover:bg-gray-100/70'
+            ]"
+          >
+            {{ item.label }}
+            <span
+              v-if="activeSection === item.id"
+              class="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-5 h-0.5 rounded-full bg-blue-600"
+            ></span>
+          </a>
         </div>
-        <div class="hidden md:flex items-center gap-10 text-sm font-bold text-gray-500">
-          <a href="#philosophy" class="hover:text-blue-600 transition">경제 교육</a>
-          <a href="#city-builder" class="hover:text-blue-600 transition text-indigo-600">도시 건설</a>
-          <a href="#features" class="hover:text-blue-600 transition">주요 기능</a>
-          <a href="#roles" class="hover:text-blue-600 transition">직업 시스템</a>
-          <a href="#kiosk" class="hover:text-blue-600 transition">키오스크</a>
+        <div class="flex items-center gap-2.5">
+          <UButton to="/guide" label="사용 가이드" color="gray" variant="soft"
+            class="rounded-full px-5 py-2.5 font-black hover:scale-105 transition active:scale-95" />
+          <UButton to="/login" label="시작하기" color="black" variant="solid"
+            class="rounded-full px-6 py-2.5 font-black shadow-xl hover:scale-105 transition active:scale-95" />
         </div>
-        <UButton to="/guide" label="사용 가이드" color="black" variant="solid"
-          class="rounded-full px-8 py-3 font-black shadow-xl hover:scale-105 transition active:scale-95" />
       </div>
     </nav>
 
@@ -456,7 +473,7 @@
     </section>
 
     <!-- 7. Benefit & Real Cases -->
-    <section class="py-24 px-6 bg-gradient-to-b from-blue-50 to-white text-center">
+    <section id="cases" class="py-24 px-6 bg-gradient-to-b from-blue-50 to-white text-center">
       <div class="max-w-4xl mx-auto space-y-12">
         <h2 class="text-4xl font-black text-gray-900">현직 선생님들이 젤리를 사랑하는 이유</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
@@ -561,6 +578,58 @@
 </template>
 
 <script setup>
+import { ref, onMounted, onUnmounted } from 'vue'
+
+const navItems = [
+  { id: 'philosophy', label: '경제 교육' },
+  { id: 'city-builder', label: '도시 건설' },
+  { id: 'features', label: '주요 기능' },
+  { id: 'roles', label: '직업 시스템' },
+  { id: 'kiosk', label: '키오스크' },
+  { id: 'cases', label: '도입 후기' },
+]
+
+const activeSection = ref('')
+
+const updateActiveSection = () => {
+  if (typeof window === 'undefined') return
+  const scrollPos = window.scrollY + 140
+  if (window.scrollY < 260) {
+    activeSection.value = ''
+    return
+  }
+  let current = ''
+  for (const item of navItems) {
+    const el = document.getElementById(item.id)
+    if (el && el.offsetTop <= scrollPos) {
+      current = item.id
+    }
+  }
+  activeSection.value = current
+}
+
+const scrollToSection = (id) => {
+  activeSection.value = id
+  const el = document.getElementById(id)
+  if (el) {
+    window.scrollTo({ top: el.offsetTop - 84, behavior: 'smooth' })
+  }
+}
+
+const scrollToTop = () => {
+  activeSection.value = ''
+  window.scrollTo({ top: 0, behavior: 'smooth' })
+}
+
+onMounted(() => {
+  updateActiveSection()
+  window.addEventListener('scroll', updateActiveSection, { passive: true })
+})
+
+onUnmounted(() => {
+  window.removeEventListener('scroll', updateActiveSection)
+})
+
 useHead({
   title: '젤리 경제 - 우리 교실의 완벽한 경제 자치 시스템 (JELLY)',
   meta: [
@@ -585,8 +654,7 @@ useHead({
   ]
 })
 const scrollToFeatures = () => {
-  const el = document.getElementById('features')
-  if (el) window.scrollTo({ top: el.offsetTop - 100, behavior: 'smooth' })
+  scrollToSection('city-builder')
 }
 </script>
 
