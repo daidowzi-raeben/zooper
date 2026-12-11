@@ -15,6 +15,7 @@
         </div>
         <div class="hidden md:flex items-center gap-10 text-sm font-bold text-gray-500">
           <a href="#philosophy" class="hover:text-blue-600 transition">경제 교육</a>
+          <a href="#city-builder" class="hover:text-blue-600 transition text-indigo-600">도시 건설</a>
           <a href="#features" class="hover:text-blue-600 transition">주요 기능</a>
           <a href="#roles" class="hover:text-blue-600 transition">직업 시스템</a>
           <a href="#kiosk" class="hover:text-blue-600 transition">키오스크</a>
@@ -61,8 +62,8 @@
               class="absolute -inset-4 bg-blue-500/20 rounded-[4rem] blur-3xl opacity-50 group-hover:opacity-100 transition duration-1000">
             </div>
             <img
-              src="/preview.jpg"
-              alt="Jelly Economy Hero" class="relative z-10 w-full h-auto rounded-[3rem] shadow-2xl" />
+              src="/info/hero_jelly_city.jpg"
+              alt="젤리 학급 경제 대도시 전경" class="relative z-10 w-full h-auto rounded-[3rem] shadow-2xl border-4 border-white/80" />
           </div>
         </div>
       </div>
@@ -106,12 +107,83 @@
         <div class="flex-1 relative">
           <div class="relative rounded-[48px] overflow-hidden shadow-[0_40px_80px_-15px_rgba(0,0,0,0.1)] group">
             <img
-              src="/preview.jpg"
-              alt="Learning Economics"
-              class="w-full h-auto object-cover transform group-hover:scale-110 transition duration-[2s]" />
+              src="/info/philosophy_classroom_economy.jpg"
+              alt="QR 카드로 교실 경제를 배우는 초등학생들"
+              class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-[2s]" />
             <div
               class="absolute inset-x-8 bottom-8 p-8 bg-black/30 backdrop-blur-md rounded-3xl border border-white/20 text-center text-white">
               <p class="text-lg font-bold">"돈의 가치를 아는 아이들은<br />더 넓은 세상을 설계합니다."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.5 Class City Builder Section (NEW) -->
+    <section id="city-builder" class="py-28 px-6 bg-gradient-to-b from-indigo-50/70 via-sky-50/50 to-white border-b border-gray-100">
+      <div class="max-w-7xl mx-auto space-y-16">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+          <div class="flex-1 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-indigo-100 text-indigo-700 rounded-full text-xs font-black uppercase tracking-widest">
+              <span>NEW · Class City Builder</span>
+            </div>
+            <h2 class="text-4xl md:text-5xl font-[950] text-gray-900 leading-tight">
+              우리 반이 함께 짓는<br />
+              <span class="bg-gradient-to-r from-indigo-600 to-sky-500 bg-clip-text text-transparent">살아있는 픽셀 대도시</span>
+            </h2>
+            <p class="text-lg text-gray-600 font-medium leading-relaxed">
+              칭찬·저축·학급 미션 보상으로 받는 <strong class="text-gray-900 font-black">명함 규격 실물 QR 건물 카드(150장)</strong>를 스캔하면,
+              우리 반만의 36×36 아이소메트릭 대도시에 건물이 단계별로 완공되고 학생들의 <strong class="text-gray-900 font-black">3D 픽셀 아바타</strong>가 직접 살아 움직입니다.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-5 bg-white rounded-3xl border border-indigo-100 shadow-sm">
+                <p class="text-sm font-black text-indigo-700 mb-1">🏗️ 150장 협동 건설 & 기여도 랭킹</p>
+                <p class="text-xs text-gray-500 font-medium leading-relaxed">토지 → 뼈대 → 외벽 → 완공까지 학급 친구들이 힘을 모아 22종의 랜드마크 건물을 완성합니다.</p>
+              </div>
+              <div class="p-5 bg-white rounded-3xl border border-sky-100 shadow-sm">
+                <p class="text-sm font-black text-sky-700 mb-1">✨ 나만의 3D 픽셀 아바타 생활</p>
+                <p class="text-xs text-gray-500 font-medium leading-relaxed">헤어·의상·악세사리 QR 아이템을 장착하고 공원 벤치 휴식, 간식, 사진 촬영, 야간 기숙사 취침까지 즐깁니다.</p>
+              </div>
+              <div class="p-5 bg-white rounded-3xl border border-emerald-100 shadow-sm">
+                <p class="text-sm font-black text-emerald-700 mb-1">🚦 교실 TV 실시간 시뮬레이션</p>
+                <p class="text-xs text-gray-500 font-medium leading-relaxed">횡단보도 차량 양보, 낮·노을·밤 시간 변화, 학생 클릭 카메라 추적까지 교실 전자칠판(1920×1080)에 최적화되어 있습니다.</p>
+              </div>
+              <div class="p-5 bg-white rounded-3xl border border-amber-100 shadow-sm">
+                <p class="text-sm font-black text-amber-700 mb-1">🪪 명함 사이즈 QR 일괄 인쇄</p>
+                <p class="text-xs text-gray-500 font-medium leading-relaxed">A4 용지 1장에 10장씩 명함 크기(90×50mm)로 건물·아바타 QR 카드를 바로 출력해 보상 카드로 활용할 수 있습니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측: 실제 3D 픽셀 건물 & 아바타 쇼케이스 -->
+          <div class="flex-1 w-full max-w-xl">
+            <div class="bg-white rounded-[36px] p-6 shadow-2xl border border-indigo-100 space-y-5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-black text-indigo-600 uppercase tracking-widest">Actual 3D Pixel Assets</span>
+                <span class="text-xs font-bold text-gray-400">22종 건물 · 10종 아바타 아이템</span>
+              </div>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="bg-gradient-to-b from-sky-50 to-white rounded-2xl p-4 border border-sky-100 flex flex-col items-center text-center">
+                  <img src="/city_b/bank_tower.png" alt="젤리 중앙 은행 타워" class="pixel-art w-28 h-28 object-contain" />
+                  <p class="text-sm font-black text-gray-800 mt-2">젤리 중앙 은행 타워</p>
+                  <p class="text-[11px] text-gray-400 font-bold">저축·금융의 중심 랜드마크</p>
+                </div>
+                <div class="bg-gradient-to-b from-amber-50 to-white rounded-2xl p-4 border border-amber-100 flex flex-col items-center text-center">
+                  <img src="/city_b/luxury_mansion.png" alt="로열 한옥 대저택" class="pixel-art w-28 h-28 object-contain" />
+                  <p class="text-sm font-black text-gray-800 mt-2">로열 한옥 대저택</p>
+                  <p class="text-[11px] text-gray-400 font-bold">한국 전통 미학 전설 건축물</p>
+                </div>
+                <div class="bg-gradient-to-b from-emerald-50 to-white rounded-2xl p-4 border border-emerald-100 flex flex-col items-center text-center">
+                  <img src="/city_b/school_campus.png" alt="우리반 스마트 학교" class="pixel-art w-28 h-28 object-contain" />
+                  <p class="text-sm font-black text-gray-800 mt-2">우리반 스마트 학교</p>
+                  <p class="text-[11px] text-gray-400 font-bold">학급 공동체 핵심 캠퍼스</p>
+                </div>
+                <div class="bg-gradient-to-b from-purple-50 to-white rounded-2xl p-4 border border-purple-100 flex flex-col items-center text-center">
+                  <img src="/city_b/dorm_apt.png" alt="우리반 기숙사" class="pixel-art w-28 h-28 object-contain" />
+                  <p class="text-sm font-black text-gray-800 mt-2">우리반 학생 기숙사</p>
+                  <p class="text-[11px] text-gray-400 font-bold">밤이 되면 친구들이 모여 취침</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -167,9 +239,9 @@
               </p>
             </div>
             <img
-              src="/avatar.png"
-              alt="Jelly Card Design"
-              class="absolute -right-20 -bottom-20 w-64 h-auto opacity-10 group-hover:opacity-30 group-hover:-translate-y-10 group-hover:-translate-x-10 transition duration-1000 rotate-12" />
+              src="/city_b/bank_tower.png"
+              alt="Jelly City Building"
+              class="pixel-art absolute -right-12 -bottom-12 w-52 h-auto opacity-15 group-hover:opacity-35 group-hover:-translate-y-6 group-hover:-translate-x-6 transition duration-1000 rotate-6" />
           </div>
 
           <!-- Feature 4 -->
@@ -494,15 +566,15 @@ useHead({
   meta: [
     { 
       name: 'description', 
-      content: 'QR 실물 카드로 즐기는 프리미엄 교실 경제 자치 시스템 젤리(JELLY). 학급 화폐, 저축, 직업, 신용 관리까지 한 번에! 초등학교 경제 교육을 가장 재미있고 혁신적으로 운영하는 비결.' 
+      content: 'QR 실물 카드로 즐기는 프리미엄 교실 경제 자치 & 학급 픽셀 대도시 건설 시스템 젤리(JELLY). 학급 화폐, 저축, 직업, 신용 관리, 3D 픽셀 아바타 도시 건설까지 한 번에!' 
     },
     {
       name: 'keywords',
-      content: '학급경제, 교실경제, 학급화폐, 경제교육, 젤리경쟁, 학교경제, 초등경제교육, 직업교육, 신용관리, 선생님로그, 에듀테크, 꿀팁, 교실자치'
+      content: '학급경제, 교실경제, 학급화폐, 경제교육, 학급도시건설, 픽셀아바타, 젤리경제, 학교경제, 초등경제교육, 직업교육, 신용관리, 에듀테크, 교실자치'
     },
-    { property: 'og:title', content: '젤리 경제 - 우리 교실의 완벽한 경제 자치 시스템' },
-    { property: 'og:description', content: 'QR 카드 한 장으로 시작하는 새로운 교실 경제 경험. 아이들이 꿈을 키우는 경제 습관을 기릅니다.' },
-    { property: 'og:image', content: '/preview.jpg' },
+    { property: 'og:title', content: '젤리 경제 - 교실을 살아있는 경제 도시로 (JELLY)' },
+    { property: 'og:description', content: 'QR 카드 한 장으로 시작하는 교실 경제 자치와 우리 반 픽셀 대도시 건설! 아이들이 꿈을 키우는 경제 습관을 기릅니다.' },
+    { property: 'og:image', content: 'https://school-os.net/info/hero_jelly_city.jpg' },
     { property: 'og:url', content: 'https://school-os.net/information' },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: '젤리 경제(JELLY)' },
@@ -523,6 +595,11 @@ const scrollToFeatures = () => {
 
 .font-outfit {
   font-family: 'Outfit', 'Pretendard', sans-serif;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
 @keyframes spin-slow {
