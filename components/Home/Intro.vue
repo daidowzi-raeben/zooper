@@ -123,6 +123,98 @@ const isAvatarQrModalOpen = ref(false)
 const manualQrCode = ref('')
 const isEquippingQr = ref(false)
 
+// 학생 아바타 꾸미기(미리보기 & 우리반 도시 즉시 적용) 모달 상태
+const isAvatarClosetOpen = ref(false)
+const closetItems = ref([])
+const closetTab = ref('hair') // hair | outfit | acc
+const closetGender = ref('남')
+const closetTryOn = ref({ hair: null, outfit: null, acc: null })
+const closetMotion = ref('walk') // idle | walk | sit
+const closetAnimFrame = ref(0)
+const isSavingCloset = ref(false)
+let closetAnimTimer = null
+
+const resolveAvatarPartImg = (url) => {
+  if (!url) return ''
+  return url.startsWith('http') || url.startsWith('data:') || url.startsWith('/') ? url : `${hostUrl}${url}`
+}
+
+const filteredClosetItems = computed(() =>
+  closetItems.value.filter(it =>
+    it.category === closetTab.value &&
+    (it.gender === 'all' || it.gender === closetGender.value)
+  )
+)
+
+const openAvatarCloset = async () => {
+  if (!student.value?.idnt_code) return
+  closetGender.value = avatarState.value?.gender === '여' ? '여' : '남'
+  closetTryOn.value = {
+    hair: avatarState.value?.equipped?.hair || null,
+    outfit: avatarState.value?.equipped?.outfit || null,
+    acc: avatarState.value?.equipped?.acc || null,
+  }
+  closetMotion.value = 'walk'
+  isAvatarClosetOpen.value = true
+  if (closetItems.value.length === 0) {
+    const res = await apiPost('avatar.php', {
+      mode: 'studentListItems',
+      idnt_code: student.value.idnt_code
+    })
+    if (res.result === 'SUCCESS') {
+      closetItems.value = res.data || []
+    }
+  }
+}
+
+const toggleClosetItem = (cat, item) => {
+  if (closetTryOn.value[cat]?.idx === item?.idx) {
+    closetTryOn.value[cat] = null
+  } else {
+    closetTryOn.value[cat] = item
+  }
+}
+
+const applyClosetToCity = async () => {
+  if (!student.value?.idnt_code || isSavingCloset.value) return
+  isSavingCloset.value = true
+  try {
+    const res = await apiPost('avatar.php', {
+      mode: 'studentEquipPreview',
+      idnt_code: student.value.idnt_code,
+      gender: closetGender.value,
+      hair_item_idx: closetTryOn.value.hair?.idx || 0,
+      outfit_item_idx: closetTryOn.value.outfit?.idx || 0,
+      acc_item_idx: closetTryOn.value.acc?.idx || 0,
+    })
+    if (res.result === 'SUCCESS' && res.data) {
+      avatarState.value = res.data
+      isAvatarClosetOpen.value = false
+      toast.add({ title: res.message || '우리반 도시 아바타에 적용되었어요!', color: 'green' })
+    } else {
+      toast.add({ title: res.message || '적용에 실패했습니다.', color: 'red' })
+    }
+  } finally {
+    isSavingCloset.value = false
+  }
+}
+
+watch(isAvatarClosetOpen, (open) => {
+  if (open) {
+    if (!closetAnimTimer) {
+      closetAnimTimer = setInterval(() => {
+        closetAnimFrame.value = (closetAnimFrame.value + 1) % 8
+      }, 130)
+    }
+  } else if (closetAnimTimer) {
+    clearInterval(closetAnimTimer)
+    closetAnimTimer = null
+  }
+})
+onUnmounted(() => {
+  if (closetAnimTimer) clearInterval(closetAnimTimer)
+})
+
 const fetchAvatar = async () => {
   if (!isAvatarFeatureEnabled.value || !student.value?.idnt_code) return
   const res = await apiPost('avatar.php', {
@@ -623,8 +715,18 @@ watch([amount, selectedDepositIdx], () => {
         <!-- 프로필 섹션 -->
         <div v-if="isAvatarFeatureEnabled" class="mb-5 flex flex-col items-center gap-3 w-full">
           <div class="bg-white/15 backdrop-blur-md rounded-[32px] p-4 border border-white/25 shadow-xl flex flex-col items-center">
-            <AvatarCanvas :gender="avatarState.gender" :equipped="avatarState.equipped" size="md" />
-            <div class="flex items-center gap-2 mt-2">
+            <button
+              type="button"
+              @click="openAvatarCloset"
+              class="relative group cursor-pointer rounded-3xl p-1 transition-transform hover:scale-105 active:scale-95"
+              title="아바타를 눌러 아이템 착용해보기"
+            >
+              <AvatarCanvas :gender="avatarState.gender" :equipped="avatarState.equipped" size="md" />
+              <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-0.5 rounded-full bg-white text-indigo-700 text-[10px] font-black shadow-md border border-indigo-100">
+                눌러서 꾸미기 ✨
+              </span>
+            </button>
+            <div class="flex items-center gap-2 mt-4">
               <div class="flex bg-black/20 p-0.5 rounded-full">
                 <button
                   @click="changeAvatarGender('남')"
@@ -636,11 +738,18 @@ watch([amount, selectedDepositIdx], () => {
                 >여</button>
               </div>
               <button
+                @click="openAvatarCloset"
+                class="px-3.5 py-1.5 rounded-full bg-white text-indigo-700 hover:bg-indigo-50 text-[11px] font-black shadow flex items-center gap-1 transition-all active:scale-95"
+              >
+                <span class="i-heroicons-sparkles w-3.5 h-3.5" />
+                옷장 꾸미기
+              </button>
+              <button
                 @click="isAvatarQrModalOpen = true"
-                class="px-3.5 py-1.5 rounded-full bg-amber-400 hover:bg-amber-300 text-amber-950 text-[11px] font-black shadow flex items-center gap-1 transition-all active:scale-95"
+                class="px-3 py-1.5 rounded-full bg-amber-400 hover:bg-amber-300 text-amber-950 text-[11px] font-black shadow flex items-center gap-1 transition-all active:scale-95"
               >
                 <span class="i-heroicons-qr-code w-3.5 h-3.5" />
-                QR 아이템 장착
+                QR 장착
               </button>
             </div>
           </div>
@@ -1126,6 +1235,133 @@ watch([amount, selectedDepositIdx], () => {
         </div>
       </div>
     </UModal>
+
+    <!-- ✨ 학생 아바타 아이템 착용 & 우리반 도시 즉시 적용 모달 -->
+    <UModal v-model="isAvatarClosetOpen" :ui="{ width: 'sm:max-w-lg' }">
+      <div class="p-5 space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="text-lg font-black text-gray-800">내 아바타 꾸미기 ✨</h3>
+            <p class="text-[11px] text-gray-500 font-bold">아이템을 입어보고 적용하면 선생님 우리반 도시에도 바로 반영돼요!</p>
+          </div>
+          <UButton icon="i-heroicons-x-mark" color="gray" variant="ghost" @click="isAvatarClosetOpen = false" />
+        </div>
+
+        <!-- 3D 라이브 미리보기 스테이지 -->
+        <div class="bg-gradient-to-b from-sky-50 via-indigo-50 to-emerald-50 rounded-3xl p-4 border border-indigo-100 flex flex-col items-center">
+          <div class="flex items-center justify-between w-full mb-2">
+            <div class="flex gap-1">
+              <button
+                type="button"
+                @click="closetGender = '남'"
+                :class="['px-3 py-1 rounded-full text-xs font-black transition', closetGender === '남' ? 'bg-blue-600 text-white shadow' : 'bg-white text-gray-500']"
+              >남학생</button>
+              <button
+                type="button"
+                @click="closetGender = '여'"
+                :class="['px-3 py-1 rounded-full text-xs font-black transition', closetGender === '여' ? 'bg-pink-500 text-white shadow' : 'bg-white text-gray-500']"
+              >여학생</button>
+            </div>
+            <div class="flex gap-1">
+              <button
+                v-for="m in [{ id: 'idle', label: '정지' }, { id: 'walk', label: '걷기' }, { id: 'sit', label: '벤치' }]"
+                :key="m.id"
+                type="button"
+                @click="closetMotion = m.id"
+                :class="['px-2.5 py-1 rounded-full text-[11px] font-black transition', closetMotion === m.id ? 'bg-indigo-600 text-white shadow' : 'bg-white text-gray-500']"
+              >{{ m.label }}</button>
+            </div>
+          </div>
+
+          <div class="relative w-40 h-40 rounded-2xl bg-white/80 border border-white shadow-inner flex items-center justify-center overflow-hidden">
+            <img
+              v-if="closetMotion === 'sit'"
+              src="/city_b/park_bench.png"
+              alt="벤치"
+              class="pixel-art absolute w-28 h-28 object-contain translate-y-3 opacity-95 pointer-events-none"
+            />
+            <AvatarCanvas
+              :gender="closetGender"
+              :equipped="closetTryOn"
+              :walking="closetMotion === 'walk'"
+              :walk-frame="closetAnimFrame"
+              :sitting="closetMotion === 'sit'"
+              :sit-frame="Math.floor(closetAnimFrame / 4) % 2"
+              direction="SE"
+              size="md"
+              class="relative z-10"
+            />
+          </div>
+
+          <div class="flex flex-wrap justify-center gap-1.5 mt-2.5 text-[10px] font-black">
+            <span class="px-2 py-0.5 rounded-full bg-white text-gray-700 border">헤어: {{ closetTryOn.hair?.item_name || '기본' }}</span>
+            <span class="px-2 py-0.5 rounded-full bg-white text-gray-700 border">의상: {{ closetTryOn.outfit?.item_name || '기본' }}</span>
+            <span class="px-2 py-0.5 rounded-full bg-white text-gray-700 border">악세사리: {{ closetTryOn.acc?.item_name || '없음' }}</span>
+          </div>
+        </div>
+
+        <!-- 카테고리 탭 -->
+        <div class="grid grid-cols-3 gap-1.5 bg-gray-100 p-1 rounded-2xl">
+          <button
+            v-for="tab in [{ id: 'hair', label: '헤어' }, { id: 'outfit', label: '의상' }, { id: 'acc', label: '악세사리' }]"
+            :key="tab.id"
+            type="button"
+            @click="closetTab = tab.id"
+            :class="['py-2 rounded-xl text-xs font-black transition', closetTab === tab.id ? 'bg-white text-indigo-700 shadow-sm' : 'text-gray-500']"
+          >{{ tab.label }}</button>
+        </div>
+
+        <!-- 아이템 선택 그리드 -->
+        <div class="grid grid-cols-3 gap-2 max-h-56 overflow-y-auto pr-1">
+          <button
+            type="button"
+            @click="closetTryOn[closetTab] = null"
+            :class="[
+              'p-2.5 rounded-2xl border-2 flex flex-col items-center justify-center gap-1 transition min-h-[84px]',
+              !closetTryOn[closetTab] ? 'border-indigo-500 bg-indigo-50 text-indigo-800' : 'border-gray-100 bg-gray-50 text-gray-500'
+            ]"
+          >
+            <span class="text-lg">🔄</span>
+            <span class="text-[11px] font-black">{{ closetTab === 'acc' ? '미착용' : '기본 스타일' }}</span>
+          </button>
+
+          <button
+            v-for="it in filteredClosetItems"
+            :key="it.idx"
+            type="button"
+            @click="toggleClosetItem(closetTab, it)"
+            :class="[
+              'p-2 rounded-2xl border-2 flex flex-col items-center justify-center gap-1 transition text-center',
+              closetTryOn[closetTab]?.idx === it.idx
+                ? 'border-indigo-500 bg-indigo-50 shadow-sm'
+                : 'border-gray-100 bg-white hover:border-indigo-200'
+            ]"
+          >
+            <img :src="resolveAvatarPartImg(it.image_url)" :alt="it.item_name" class="pixel-art w-12 h-12 object-contain" />
+            <span class="text-[10.5px] font-black text-gray-800 leading-tight line-clamp-1 w-full">{{ it.item_name }}</span>
+          </button>
+        </div>
+
+        <!-- 하단 액션 -->
+        <div class="flex items-center gap-2 pt-2 border-t border-gray-100">
+          <UButton
+            label="초기화"
+            color="gray"
+            variant="soft"
+            class="rounded-xl font-bold px-4"
+            @click="closetTryOn = { hair: null, outfit: null, acc: null }"
+          />
+          <UButton
+            label="적용하기 (우리반 도시 반영)"
+            icon="i-heroicons-check-circle"
+            color="indigo"
+            :loading="isSavingCloset"
+            class="flex-1 justify-center rounded-xl font-black py-2.5"
+            @click="applyClosetToCity"
+          />
+        </div>
+      </div>
+    </UModal>
   </div>
 </template>
 
@@ -1144,5 +1380,10 @@ watch([amount, selectedDepositIdx], () => {
 
 .animate-typing {
   animation: typing 1s ease-out forwards;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 </style>
