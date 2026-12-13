@@ -1215,7 +1215,7 @@ watch([amount, selectedDepositIdx], () => {
     </UModal>
 
     <!-- 🃏 아바타 QR 아이템 장착 모달 -->
-    <UModal v-model="isAvatarQrModalOpen">
+    <UModal v-model="isAvatarQrModalOpen" :ui="{ wrapper: 'relative z-[200]' }">
       <div class="p-6 space-y-5">
         <div class="flex items-center justify-between">
           <div>
@@ -1237,8 +1237,8 @@ watch([amount, selectedDepositIdx], () => {
     </UModal>
 
     <!-- ✨ 학생 아바타 아이템 착용 & 우리반 도시 즉시 적용 모달 -->
-    <UModal v-model="isAvatarClosetOpen" :ui="{ width: 'sm:max-w-lg' }">
-      <div class="p-5 space-y-4">
+    <UModal v-model="isAvatarClosetOpen" :ui="{ wrapper: 'relative z-[200]', width: 'sm:max-w-lg' }">
+      <div class="p-5 space-y-3.5 max-h-[88vh] flex flex-col">
         <div class="flex items-center justify-between">
           <div>
             <h3 class="text-lg font-black text-gray-800">내 아바타 꾸미기 ✨</h3>
@@ -1312,7 +1312,7 @@ watch([amount, selectedDepositIdx], () => {
         </div>
 
         <!-- 아이템 선택 그리드 -->
-        <div class="grid grid-cols-3 gap-2 max-h-56 overflow-y-auto pr-1">
+        <div class="grid grid-cols-3 gap-2 max-h-44 overflow-y-auto pr-1 flex-1">
           <button
             type="button"
             @click="closetTryOn[closetTab] = null"

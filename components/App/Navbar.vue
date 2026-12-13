@@ -1,5 +1,5 @@
 <template>
-  <div class="fixed bottom-6 left-0 right-0 z-[100] px-6">
+  <div class="fixed bottom-6 left-0 right-0 z-40 px-6">
     <nav class="mx-auto max-w-lg">
       <ul class="flex items-center justify-around px-4 py-3 bg-white/80 backdrop-blur-2xl rounded-[32px] shadow-2xl shadow-indigo-200/50 border border-white/50 ring-1 ring-black/5">
         <li v-for="item in items" :key="item.path" class="flex-1">
