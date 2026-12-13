@@ -7,8 +7,6 @@ import axios from 'axios'
 const router = useRouter()
 const toast = useToast()
 
-const ALLOWED_EMAILS = ['admin@korea.kr', 'sunnyc11@korea.kr']
-
 const teacherInfo = ref(null)
 const isLoading = ref(true)
 const items = ref([])
@@ -68,9 +66,7 @@ const rarityOptions = [
   { label: '전설 (Legend)', value: 'legend' }
 ]
 
-const isAllowed = computed(() =>
-  ALLOWED_EMAILS.includes((teacherInfo.value?.mb_email || '').toLowerCase())
-)
+const isAllowed = computed(() => Boolean(teacherInfo.value))
 
 const hairItems = computed(() => items.value.filter(i => i.category === 'hair'))
 const outfitItems = computed(() => items.value.filter(i => i.category === 'outfit'))
@@ -188,17 +184,15 @@ const fetchAll = async () => {
     const tRes = await apiPost('teacher.php', { mode: 'teacherInfo', idnt_code: tCode })
     if (tRes.result === 'SUCCESS') {
       teacherInfo.value = tRes.data
-      if (ALLOWED_EMAILS.includes((tRes.data.mb_email || '').toLowerCase())) {
-        const listRes = await apiPost('avatar.php', { mode: 'listItems', t_idnt_code: tCode })
-        if (listRes.result === 'SUCCESS') {
-          items.value = listRes.data || []
-        }
-        await fetchStudents()
-        // 착용 중인 학생(예: 라봉이)이 있으면 자동으로 초기 미리보기에 불러오기
-        const dressed = classStudents.value.find(s => s.equipped?.hair || s.equipped?.outfit || s.equipped?.acc)
-        if (dressed) {
-          loadStudentIntoPreview(dressed.idx)
-        }
+      const listRes = await apiPost('avatar.php', { mode: 'listItems', t_idnt_code: tCode })
+      if (listRes.result === 'SUCCESS') {
+        items.value = listRes.data || []
+      }
+      await fetchStudents()
+      // 착용 중인 학생(예: 라봉이)이 있으면 자동으로 초기 미리보기에 불러오기
+      const dressed = classStudents.value.find(s => s.equipped?.hair || s.equipped?.outfit || s.equipped?.acc)
+      if (dressed) {
+        loadStudentIntoPreview(dressed.idx)
       }
     }
   } finally {
@@ -327,8 +321,8 @@ onUnmounted(() => {
         <div>
           <div class="flex items-center gap-2">
             <UButton icon="i-heroicons-arrow-left" color="gray" variant="ghost" to="/teacher" />
-            <h1 class="text-2xl font-black text-gray-800">아바타 아이템 & 실시간 착용 미리보기</h1>
-            <UBadge color="purple" variant="soft" label="3D 모션 테스트 지원" />
+            <h1 class="text-2xl font-black text-gray-800">아바타 아이템 & 실시간 착용 미리보기 (예정)</h1>
+            <UBadge color="amber" variant="soft" label="내년 정식 오픈 예정" />
           </div>
           <p class="text-sm text-gray-500 ml-10 mt-1">헤어·의상·악세사리를 조합해 4방향 걷기와 벤치 앉기 모션을 바로 미리보고 학생에게 적용할 수 있습니다.</p>
         </div>

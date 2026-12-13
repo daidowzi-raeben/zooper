@@ -113,7 +113,7 @@ const fetchStudentInfo = async () => {
   }
 }
 
-const isAvatarFeatureEnabled = computed(() => student.value?.teacher_email === 'admin@korea.kr')
+const isAvatarFeatureEnabled = computed(() => Boolean(student.value))
 const avatarState = ref({
   gender: '남',
   equipped: { hair: null, outfit: null, acc: null },

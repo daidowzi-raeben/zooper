@@ -5,7 +5,6 @@ import { apiPost, hostUrl } from '@/common/api'
 
 const route = useRoute()
 const idnt_code = route.query.idnt_code
-const ALLOWED_EMAILS = ['admin@korea.kr', 'sunnyc11@korea.kr']
 
 const teacherInfo = ref(null)
 const items = ref([])
@@ -35,7 +34,7 @@ onMounted(async () => {
   }
   try {
     const tRes = await apiPost('teacher.php', { mode: 'teacherInfo', idnt_code: tCode })
-    if (tRes.result === 'SUCCESS' && ALLOWED_EMAILS.includes((tRes.data.mb_email || '').toLowerCase())) {
+    if (tRes.result === 'SUCCESS' && tRes.data) {
       teacherInfo.value = tRes.data
       const listRes = await apiPost('avatar.php', { mode: 'listItems', t_idnt_code: tCode })
       if (listRes.result === 'SUCCESS') {
