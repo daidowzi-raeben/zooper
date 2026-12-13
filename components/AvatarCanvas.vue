@@ -60,30 +60,38 @@ const resolveImg = (url) => {
     : `${hostUrl}${url}`
 }
 
-// 10종 전체 JE_AVATAR_ITEM 3D 스마트팜 모듈러 키 매핑
+// 30종 전체 JE_AVATAR_ITEM 3D 스마트팜 모듈러 키 매핑
+const OUTFIT_KEYS = [
+  'hoodie_mint', 'wizard_robe', 'overall_denim',
+  'soccer_kit', 'police_m', 'astronaut_m', 'varsity_m',
+  'hanbok_f', 'sailor_f', 'strawberry_f', 'idol_f',
+]
+const HAIR_KEYS = [
+  'spiky_gold', 'twintail_pink', 'bob_navy',
+  'blue_sport', 'silver_wave', 'flame_spiky',
+  'mint_long', 'lavender_bun', 'gold_princess',
+]
+const ACC_KEYS = [
+  'crown_gold', 'glasses_round', 'cap_red', 'ribbon_pink',
+  'headphones_m', 'sunglasses_m', 'explorer_hat',
+  'tiara_f', 'beret_f', 'flower_crown',
+]
+
 const resolveOutfitKey = (url) => {
   const u = String(url || '')
-  if (u.includes('hoodie_mint')) return 'hoodie_mint'
-  if (u.includes('wizard_robe')) return 'wizard_robe'
-  if (u.includes('overall_denim')) return 'overall_denim'
-  return isFemale.value ? 'default_female' : 'default_male'
+  const matched = OUTFIT_KEYS.find(k => u.includes(k))
+  return matched || (isFemale.value ? 'default_female' : 'default_male')
 }
 
 const resolveHairKey = (url) => {
   const u = String(url || '')
-  if (u.includes('spiky_gold')) return 'spiky_gold'
-  if (u.includes('twintail_pink')) return 'twintail_pink'
-  if (u.includes('bob_navy')) return 'bob_navy'
-  return isFemale.value ? 'default_female' : 'default_male'
+  const matched = HAIR_KEYS.find(k => u.includes(k))
+  return matched || (isFemale.value ? 'default_female' : 'default_male')
 }
 
 const resolveAccKey = (url) => {
   const u = String(url || '')
-  if (u.includes('crown_gold')) return 'crown_gold'
-  if (u.includes('glasses_round')) return 'glasses_round'
-  if (u.includes('cap_red')) return 'cap_red'
-  if (u.includes('ribbon_pink')) return 'ribbon_pink'
-  return ''
+  return ACC_KEYS.find(k => u.includes(k)) || ''
 }
 
 // 신규 사용자가 직접 업로드한 미등록 커스텀 PNG가 있는지 확인
@@ -91,9 +99,9 @@ const hasUnknownCustomUrl = computed(() => {
   const h = props.equipped?.hair?.image_url
   const o = props.equipped?.outfit?.image_url
   const a = props.equipped?.acc?.image_url
-  if (h && !['spiky_gold', 'twintail_pink', 'bob_navy'].some(k => h.includes(k))) return true
-  if (o && !['hoodie_mint', 'wizard_robe', 'overall_denim'].some(k => o.includes(k))) return true
-  if (a && !['crown_gold', 'glasses_round', 'cap_red', 'ribbon_pink'].some(k => a.includes(k))) return true
+  if (h && !HAIR_KEYS.some(k => h.includes(k))) return true
+  if (o && !OUTFIT_KEYS.some(k => o.includes(k))) return true
+  if (a && !ACC_KEYS.some(k => a.includes(k))) return true
   return false
 })
 
